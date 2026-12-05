@@ -1,0 +1,49 @@
+name: Aggiorna dati LBA
+
+# Ogni giorno alle 05:30 UTC controlla se ci sono partite nuove (turni nel weekend e infrasettimanali).
+# Si puo' lanciare anche a mano: scheda "Actions" -> "Aggiorna dati LBA" -> "Run workflow".
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica questo repository
+        uses: actions/checkout@v4
+
+      - name: Scarica lo scraper LBA (BasketballScrapeR)
+        uses: actions/checkout@v4
+        with:
+          repository: francescoolivo/BasketballScrapeR
+          path: scraper
+
+      - name: Prepara l'ambiente dello scraper
+        uses: conda-incubator/setup-miniconda@v3
+        with:
+          environment-file: scraper/environment.yml
+          activate-environment: BasketballScrapeR
+
+      - name: Scarica la stagione 2026-2027
+        shell: bash -el {0}
+        run: |
+          cd scraper
+          python run.py -l LBA -s 2026-2027 -o ../raw
+
+      - name: Converti nei file dell'app
+        shell: bash -el {0}
+        run: |
+          pip install pandas numpy
+          python scripts/build_data.py --raw raw --out data
+
+      - name: Salva se ci sono novita'
+        run: |
+          git config user.name "lba-bot"
+          git config user.email "lba-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Dati aggiornati" && git push)

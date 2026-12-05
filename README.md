@@ -1,0 +1,38 @@
+# LBA 2026/27 · Statistiche avanzate
+
+App Streamlit per la sola Serie A di basket (LBA), stagione 2026/27.
+
+**Pagine:** Panoramica · Giocatore · Squadra · Mappe di tiro · Quintetti · Metrics Lab · Turno per turno · Dati e Glossario.
+
+Finché in `data/` non ci sono i dati reali, l'app mostra un **campionato demo inventato** (con un avviso a sinistra), così puoi provarla subito.
+
+## Come metterla online (senza terminale)
+
+1. **GitHub**: crea un account su github.com, poi *New repository* (pubblico). Premi *Add file → Upload files* e trascina dentro **tutto il contenuto di questa cartella** (comprese `.github`, `lba`, `pages`, `scripts`, `data`). *Commit changes*.
+2. **Streamlit**: vai su share.streamlit.io, accedi con GitHub, *Create app* → scegli il repository, branch `main`, file `app.py` → *Deploy*. Ottieni un link pubblico.
+3. **Aggiornamento automatico**: nel repository apri la scheda *Actions*, abilita i workflow, apri *Aggiorna dati LBA* → *Run workflow*. Da quel momento gira ogni giorno alle 05:30 UTC, scarica le partite nuove con lo scraper open source [BasketballScrapeR](https://github.com/francescoolivo/BasketballScrapeR), converte i dati e salva in `data/`. Streamlit si aggiorna da solo a ogni salvataggio.
+
+## ⚠ Cosa non è stato verificato
+
+La sandbox in cui è stata costruita l'app non può raggiungere il sito della LBA, quindi:
+
+- **Lo scraper e i nomi delle sue colonne non sono stati provati.** `scripts/build_data.py` cerca ogni colonna con più nomi possibili e, se qualcosa manca, si ferma dicendo cosa. Se succede, incolla le prime righe dei CSV dello scraper e si corregge in pochi minuti (dizionario `ALIASES`).
+- **Le coordinate dei tiri** possono usare un sistema diverso dal campo FIBA in metri: la pagina *Dati e Glossario → Calibra le coordinate* le sistema con pochi clic.
+- Tutto il resto (calcoli, grafici, pagine) è stato provato sui dati demo: box score, possessi e quintetti tornano tra loro (punti, minuti, +/-).
+
+## Formato dei dati (cartella `data/`)
+
+`games.csv`, `boxscores.csv`, `pbp.csv` (opzionale: senza, mappe/quintetti/clutch si disattivano). Colonne esatte nella pagina *Dati e Glossario*.
+
+## Metrics Lab
+
+Scegli le metriche (anche le nuove ★), assegna i pesi, scegli come renderle confrontabili (z-score, percentile, min-max) e ottieni la classifica con il contributo di ogni metrica. Pesi normalizzati a 100%; le metriche "meno è meglio" sono invertite da sole. Le ricette si salvano/caricano in JSON.
+
+## Prova in locale (facoltativo)
+
+```
+pip install -r requirements.txt
+python -m lba.demo          # rigenera i dati demo
+streamlit run app.py
+python tests/smoke_pages.py # prova tutte le pagine senza browser
+```
