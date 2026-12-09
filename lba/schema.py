@@ -75,3 +75,6 @@ def coerce_pbp(pbp: pd.DataFrame) -> pd.DataFrame:
         p[c] = p[c].fillna("").astype(str)
     p["points"] = p["points"].fillna(0)
     return p
+
+
+TEAM_ROW = "(Squadra)"   # riga del box con rimbalzi/palle perse di squadra (non e' un giocatore)

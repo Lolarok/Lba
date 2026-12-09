@@ -1,10 +1,10 @@
 name: Aggiorna dati LBA
 
-# Ogni giorno alle 05:30 UTC controlla se ci sono partite nuove (turni nel weekend e infrasettimanali).
+# Scarica i CSV pubblici di martinig94/lba-2627-data (raccolti da loro ogni mattina) e li converte.
 # Si puo' lanciare anche a mano: scheda "Actions" -> "Aggiorna dati LBA" -> "Run workflow".
 on:
   schedule:
-    - cron: "30 5 * * *"
+    - cron: "30 7 * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,33 +14,20 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - name: Scarica questo repository
-        uses: actions/checkout@v4
-
-      - name: Scarica lo scraper LBA (BasketballScrapeR)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          repository: francescoolivo/BasketballScrapeR
-          path: scraper
-
-      - name: Prepara l'ambiente dello scraper
-        uses: conda-incubator/setup-miniconda@v3
-        with:
-          environment-file: scraper/environment.yml
-          activate-environment: BasketballScrapeR
-
-      - name: Scarica la stagione 2026-2027
-        shell: bash -el {0}
+          python-version: "3.12"
+      - name: Scarica i dati sorgente
         run: |
-          cd scraper
-          python run.py -l LBA -s 2026-2027 -o ../raw
-
+          mkdir -p raw
+          for f in games box_scores pbp starter_overrides; do
+            curl -fsSL "https://raw.githubusercontent.com/martinig94/lba-2627-data/master/data/$f.csv" -o "raw/$f.csv" || [ "$f" = starter_overrides ]
+          done
       - name: Converti nei file dell'app
-        shell: bash -el {0}
         run: |
           pip install pandas numpy
-          python scripts/build_data.py --raw raw --out data
-
+          python scripts/build_data_martinig.py --src raw --out data
       - name: Salva se ci sono novita'
         run: |
           git config user.name "lba-bot"

@@ -58,6 +58,7 @@ def build(d: Path, xy_cfg: dict | None = None) -> dict:
     tg = bm.team_games(box, games)
     team = bm.team_advanced(tg)
     player = bm.player_advanced(box, tg, team)
+    box = box[box["player"] != S.TEAM_ROW]
     out = dict(games=games, box=box, tg=tg, has_pbp=pbp is not None, config=cfg, xy=xy)
 
     shots = ps = lineups = pairs = zone_table = None

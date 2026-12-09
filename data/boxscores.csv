@@ -1,0 +1,1611 @@
+game_id,team,player,starter,min,pts,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,ast,tov,stl,blk,pf,fd,blka,pm
+25600,Armani Olimpia Milano,Jason Burnell,1,26.0,20,4,7,3,6,3,4,4,6,3,1,0,1,2,5,0,9.0
+25600,Armani Olimpia Milano,R.J. Cole,0,24.0,11,1,4,3,4,0,0,0,0,1,0,0,0,5,1,0,4.0
+25600,Armani Olimpia Milano,Moses Wright,1,22.0,16,6,13,0,0,4,4,5,2,2,3,0,0,3,6,2,13.0
+25600,Armani Olimpia Milano,Ousmane Diop,0,13.0,5,2,6,0,0,1,2,4,1,3,1,0,0,4,1,1,-4.0
+25600,Armani Olimpia Milano,Stefano Tonut,1,16.0,0,0,1,0,1,0,0,2,5,3,1,0,0,1,0,0,-3.0
+25600,Armani Olimpia Milano,Leandro Bolmaro,0,25.0,11,4,5,0,2,3,4,0,5,2,3,0,0,1,2,0,4.0
+25600,Armani Olimpia Milano,Darius Thompson,1,18.0,9,1,3,1,2,4,4,3,0,1,0,2,0,3,2,0,1.0
+25600,Armani Olimpia Milano,Giampaolo Ricci,0,14.0,2,1,1,0,2,0,0,1,5,0,0,1,1,2,1,0,-4.0
+25600,Armani Olimpia Milano,Diego Flaccadori,0,11.0,2,1,4,0,0,0,2,0,0,0,0,0,0,0,1,1,-7.0
+25600,Armani Olimpia Milano,Devon Hall,1,26.0,7,1,3,1,4,2,2,0,3,2,2,1,1,2,2,0,12.0
+25600,Armani Olimpia Milano,Nicola Akele,0,5.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-5.0
+25600,Pallacanestro Trieste,Colbey Ross,1,27.0,17,1,4,4,5,3,4,0,1,7,1,2,0,5,8,0,14.0
+25600,Pallacanestro Trieste,Abramo Canka,0,4.0,2,1,1,0,0,0,1,0,1,0,1,0,0,0,1,0,-1.0
+25600,Pallacanestro Trieste,Lodovico Deangeli,1,34.0,8,1,2,2,5,0,0,1,1,2,2,0,1,4,1,0,-13.0
+25600,Pallacanestro Trieste,Langston Galloway,1,30.0,14,3,11,2,8,2,2,3,3,1,2,3,1,0,2,2,-6.0
+25600,Pallacanestro Trieste,Michele Ruzzier,0,21.0,8,0,0,1,4,5,6,1,1,2,0,0,0,2,3,0,-9.0
+25600,Pallacanestro Trieste,Francesco Candussi,1,31.0,13,3,4,1,4,4,4,2,4,0,1,1,0,3,4,0,-5.0
+25600,Pallacanestro Trieste,Lajae Jones,0,19.0,10,2,4,2,5,0,0,1,2,0,2,0,2,5,0,0,13.0
+25600,Pallacanestro Trieste,Sean Mcdermott,1,32.0,7,2,4,1,5,0,1,1,6,0,0,1,0,2,4,1,-6.0
+25600,Pallacanestro Trieste,Davide Paiano,0,2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-7.0
+25601,Bertram Derthona Tortona,Prentiss Hubb,1,26.0,13,2,5,2,5,3,3,0,1,8,2,1,0,0,3,0,-1.0
+25601,Bertram Derthona Tortona,Justin Gorham,1,31.0,14,6,6,0,1,2,2,0,3,2,2,0,1,2,2,0,9.0
+25601,Bertram Derthona Tortona,Andrea Pecchia,0,18.0,2,1,2,0,0,0,0,0,2,1,0,1,0,2,0,0,-2.0
+25601,Bertram Derthona Tortona,Amar Alibegovic,0,19.0,10,4,5,0,1,2,3,0,2,1,3,0,0,3,3,0,3.0
+25601,Bertram Derthona Tortona,Giordano Bortolani,0,18.0,13,3,4,2,4,1,2,0,1,0,0,1,0,2,2,0,1.0
+25601,Bertram Derthona Tortona,Dominik Olejniczak,1,24.0,11,4,6,0,0,3,4,2,3,1,1,2,0,1,3,0,7.0
+25601,Bertram Derthona Tortona,Dante Maddox,1,25.0,23,5,5,4,6,1,3,0,4,2,1,0,0,1,4,0,3.0
+25601,Bertram Derthona Tortona,Giulio Gazzotti,0,2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5.0
+25601,Bertram Derthona Tortona,Karim Jallow,1,23.0,5,2,4,0,0,1,1,2,1,2,1,0,0,3,4,1,6.0
+25601,Bertram Derthona Tortona,Aljami Durham,0,14.0,10,3,3,1,1,1,1,0,3,4,2,0,0,4,1,0,9.0
+25601,Tezenis Verona,Federico Poser,0,21.0,9,4,11,0,0,1,2,4,1,0,0,0,0,4,1,0,-9.0
+25601,Tezenis Verona,C.J. Massinburg,1,32.0,17,5,9,1,4,4,6,2,0,7,1,2,0,1,6,0,-11.0
+25601,Tezenis Verona,Mike Tobey,1,29.0,19,5,6,3,5,0,0,6,5,4,1,1,0,3,2,0,2.0
+25601,Tezenis Verona,Andrea Loro,1,21.0,8,1,2,2,6,0,0,1,1,1,0,0,0,3,0,0,-9.0
+25601,Tezenis Verona,Lorenzo Ambrosin,0,18.0,11,1,3,3,7,0,0,0,0,0,1,0,0,1,0,0,-2.0
+25601,Tezenis Verona,Malick Mane El Hadji Maodo,0,2.0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,-5.0
+25601,Tezenis Verona,Federico Zampini,1,36.0,15,6,9,0,4,3,3,2,2,3,2,2,0,1,6,1,-3.0
+25601,Tezenis Verona,Rj Melendez,0,15.0,4,2,3,0,0,0,0,0,0,0,0,0,1,5,0,0,1.0
+25601,Tezenis Verona,Jermaine Samuels,1,26.0,10,3,7,0,4,4,6,1,4,2,3,1,0,4,3,0,-4.0
+25602,Nutribullet Treviso Basket,Alessandro Cappelletti,0,24.0,15,4,8,1,2,4,4,0,5,9,1,0,0,2,2,0,8.0
+25602,Nutribullet Treviso Basket,Chico Carter,1,24.0,3,0,1,1,1,0,0,2,1,3,0,0,0,2,2,0,2.0
+25602,Nutribullet Treviso Basket,Brekkott Chapman,1,28.0,6,1,2,0,3,4,10,0,2,3,1,1,2,3,8,0,16.0
+25602,Nutribullet Treviso Basket,Dewayne Russell,1,28.0,20,6,10,2,5,2,2,0,1,7,2,3,0,1,2,2,13.0
+25602,Nutribullet Treviso Basket,Federico Miaschi,0,7.0,0,0,1,0,2,0,0,0,0,0,0,0,0,1,0,0,-2.0
+25602,Nutribullet Treviso Basket,Ike Anigbogu,1,20.0,13,4,5,0,0,5,7,0,4,0,1,0,0,4,6,0,10.0
+25602,Nutribullet Treviso Basket,Gregorio Allinei,0,6.0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,6.0
+25602,Nutribullet Treviso Basket,Matteo Chillo,0,13.0,6,0,1,2,3,0,0,2,1,0,0,0,0,2,0,0,-5.0
+25602,Nutribullet Treviso Basket,Jp Macura,1,31.0,31,8,10,2,6,9,11,2,2,1,1,5,0,0,5,0,20.0
+25602,Nutribullet Treviso Basket,Valentine Chery,0,19.0,15,7,8,0,0,1,1,1,3,0,1,0,0,5,2,0,7.0
+25602,BC Roma,Niccolò Mannion,1,28.0,11,1,3,2,8,3,4,1,2,7,0,0,0,3,5,1,-24.0
+25602,BC Roma,Paul Watson,0,16.0,13,1,1,3,6,2,7,1,0,1,2,0,0,5,5,0,0.0
+25602,BC Roma,Corey Davis,0,24.0,8,3,4,0,4,2,2,1,1,4,1,2,0,2,2,0,-2.0
+25602,BC Roma,Giovanni Emejuru,0,11.0,0,0,1,0,0,0,0,0,3,0,1,1,0,1,0,0,-8.0
+25602,BC Roma,Trentyn Flowers,0,5.0,2,0,0,0,1,2,2,0,1,1,0,0,0,1,1,0,3.0
+25602,BC Roma,Erik Stevenson,0,24.0,11,1,2,3,7,0,0,0,2,3,1,2,0,3,0,0,1.0
+25602,BC Roma,Gerald Ayayi,1,31.0,17,6,8,1,2,2,2,3,3,4,2,1,0,4,5,0,-12.0
+25602,BC Roma,Arturs Strautins,1,26.0,12,2,6,2,6,2,2,3,3,2,2,0,0,3,1,1,-8.0
+25602,BC Roma,Marko Simonovic,1,25.0,20,8,10,1,2,1,2,2,6,0,3,0,2,4,2,0,-10.0
+25602,BC Roma,Andrea Mezzanotte,1,9.0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,-12.0
+25602,BC Roma,Mike Iuzzolino,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3.0
+25603,Umana Reyer Venezia,Octavio Maretto,0,9.0,3,1,1,0,1,1,2,1,1,0,1,0,0,0,1,0,-9.0
+25603,Umana Reyer Venezia,Leonardo Candi,1,25.0,14,1,1,4,6,0,0,0,2,1,2,2,0,1,2,0,15.0
+25603,Umana Reyer Venezia,Ky Bowman,0,25.0,4,2,4,0,2,0,0,2,2,1,2,0,0,2,0,0,-9.0
+25603,Umana Reyer Venezia,Enoch Boakye,0,20.0,7,3,7,0,0,1,2,4,5,0,0,0,0,0,1,0,-8.0
+25603,Umana Reyer Venezia,Jordan Parks,1,23.0,3,1,2,0,1,1,3,0,5,2,0,0,0,0,4,0,12.0
+25603,Umana Reyer Venezia,Glynn Watson,1,24.0,11,3,4,1,4,2,3,0,2,6,1,2,0,3,3,0,12.0
+25603,Umana Reyer Venezia,Erick Green,0,14.0,10,2,2,2,4,0,0,0,1,1,0,0,0,3,0,0,15.0
+25603,Umana Reyer Venezia,Kyle Wiltjer,1,27.0,16,6,11,1,5,1,1,2,2,4,3,0,0,3,4,0,20.0
+25603,Umana Reyer Venezia,Sasha Grant,0,13.0,5,1,3,1,2,0,0,0,3,1,0,1,0,0,1,0,-8.0
+25603,Umana Reyer Venezia,Amedeo Tessitori,1,20.0,12,5,5,0,0,2,2,1,4,4,2,2,2,2,2,0,20.0
+25603,Acqua S.Bernardo Cantù,Savion Flagg,1,28.0,7,2,5,1,4,0,0,2,0,4,4,2,0,1,0,0,0.0
+25603,Acqua S.Bernardo Cantù,Hassani Gravett,1,19.0,10,2,4,1,4,3,3,0,2,1,2,0,0,2,2,0,-19.0
+25603,Acqua S.Bernardo Cantù,Leonardo Okeke,0,5.0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,0,-1.0
+25603,Acqua S.Bernardo Cantù,Riccardo Moraschini,0,19.0,8,1,4,2,3,0,0,0,5,1,1,1,0,0,0,0,5.0
+25603,Acqua S.Bernardo Cantù,Simone Ventura,0,8.0,5,1,2,1,1,0,0,0,1,0,0,0,0,0,0,0,5.0
+25603,Acqua S.Bernardo Cantù,Isaiah Miles,1,18.0,0,0,1,0,2,0,0,1,1,1,1,0,0,3,3,0,-20.0
+25603,Acqua S.Bernardo Cantù,Chad Brown,1,18.0,13,5,7,0,0,3,4,1,3,0,2,0,0,5,2,0,-18.0
+25603,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,23.0,8,1,5,2,3,0,0,1,2,2,0,0,0,3,0,1,3.0
+25603,Acqua S.Bernardo Cantù,Davide Moretti,0,20.0,11,0,2,3,5,2,2,1,1,3,1,0,0,0,4,0,3.0
+25603,Acqua S.Bernardo Cantù,Liam Udom,0,19.0,0,0,3,0,0,0,0,1,2,2,1,0,0,1,0,0,-5.0
+25603,Acqua S.Bernardo Cantù,Semaj Christon,1,23.0,11,5,9,0,1,1,2,1,1,2,0,2,0,2,3,1,-13.0
+25604,Maxima Roma,Miro Bilan,1,26.0,18,5,7,0,0,8,8,6,4,1,0,0,0,0,9,0,-13.0
+25604,Maxima Roma,Aaron Holiday,1,28.0,10,0,5,2,6,4,4,2,2,6,4,1,0,4,4,1,-17.0
+25604,Maxima Roma,Hunter Tyson,0,8.0,5,1,2,1,2,0,0,0,1,0,1,0,0,1,0,0,-6.0
+25604,Maxima Roma,Mirza Alibegovic,0,30.0,15,0,2,1,3,12,12,0,4,2,2,0,0,1,6,0,-3.0
+25604,Maxima Roma,Brynton Lemar,0,18.0,8,0,4,2,5,2,2,0,0,1,2,0,0,1,3,0,-14.0
+25604,Maxima Roma,Giovanni Veronesi,1,12.0,0,0,1,0,2,0,0,0,0,0,2,0,1,3,1,0,-3.0
+25604,Maxima Roma,Federico Bonaccini,0,11.0,5,1,1,1,1,0,0,0,1,2,1,1,0,3,1,0,0.0
+25604,Maxima Roma,Carl Wheatle,1,21.0,0,0,2,0,1,0,0,0,1,0,2,0,0,2,1,0,-17.0
+25604,Maxima Roma,Gora Camara,0,11.0,4,2,2,0,0,0,0,0,0,0,1,0,0,1,1,0,-2.0
+25604,Maxima Roma,Matt Ryan,1,13.0,2,1,2,0,2,0,0,0,0,0,1,0,0,3,1,0,-15.0
+25604,Maxima Roma,John Brown,0,22.0,8,2,3,0,2,4,4,3,4,1,1,4,0,3,2,0,-5.0
+25604,Napoli Basketball,Marco Spissu,0,17.0,1,0,0,0,2,1,1,0,2,8,2,0,0,3,1,0,7.0
+25604,Napoli Basketball,Zac Seljaas,1,19.0,2,1,2,0,2,0,0,1,2,0,1,0,0,4,2,0,13.0
+25604,Napoli Basketball,Jeff Dowtin,1,29.0,19,6,7,2,6,1,1,0,4,7,1,0,0,2,3,0,15.0
+25604,Napoli Basketball,Leonardo Faggian,0,10.0,5,1,2,1,4,0,0,1,0,1,2,1,0,0,1,0,-1.0
+25604,Napoli Basketball,John Petrucelli,0,23.0,11,2,4,1,2,4,6,0,0,3,1,1,0,3,6,0,2.0
+25604,Napoli Basketball,Assane Sankare,0,6.0,3,0,1,1,1,0,0,0,1,0,2,0,0,1,1,0,3.0
+25604,Napoli Basketball,Jack White,0,24.0,7,2,4,1,2,0,0,3,1,1,1,1,0,4,0,0,-1.0
+25604,Napoli Basketball,Markel Brown,1,22.0,14,1,1,4,6,0,0,1,4,1,2,3,0,4,2,0,9.0
+25604,Napoli Basketball,Andrej Jakimovski,1,24.0,16,2,6,3,4,3,4,0,2,2,3,0,0,2,4,1,26.0
+25604,Napoli Basketball,Kaleb Tarczewski,1,9.0,4,2,2,0,0,0,0,1,1,1,0,0,0,2,1,0,11.0
+25604,Napoli Basketball,Guglielmo Caruso,0,17.0,12,4,4,1,1,1,2,1,5,0,1,0,1,4,1,0,11.0
+25605,UNA Hotels Reggio Emilia,Jaylen Barford,1,32.0,22,3,9,4,11,4,6,1,5,2,3,1,0,1,4,0,-5.0
+25605,UNA Hotels Reggio Emilia,Rob Edwards,0,18.0,4,1,3,0,1,2,2,0,1,1,3,0,0,2,1,0,-2.0
+25605,UNA Hotels Reggio Emilia,Jt Thor,0,26.0,10,3,5,1,5,1,2,1,3,2,1,1,1,2,1,0,-3.0
+25605,UNA Hotels Reggio Emilia,Riccardo Rossato,0,26.0,16,2,5,4,7,0,0,2,1,2,4,2,0,4,2,0,-6.0
+25605,UNA Hotels Reggio Emilia,Riccardo Visconti,1,7.0,3,0,1,1,1,0,0,0,0,0,0,0,0,1,1,0,-5.0
+25605,UNA Hotels Reggio Emilia,Lorenzo Uglietti,0,15.0,2,1,2,0,1,0,0,0,2,3,2,2,0,4,1,0,2.0
+25605,UNA Hotels Reggio Emilia,Luca Severini,1,25.0,10,2,3,2,4,0,0,0,1,2,1,1,0,2,0,0,6.0
+25605,UNA Hotels Reggio Emilia,Jaime Echenique,0,15.0,4,2,2,0,0,0,2,1,2,1,1,0,0,3,4,0,-5.0
+25605,UNA Hotels Reggio Emilia,Derek Ogbeide,1,11.0,2,1,1,0,0,0,0,2,4,1,1,1,0,4,0,0,-6.0
+25605,UNA Hotels Reggio Emilia,Speedy Smith,1,25.0,5,0,1,1,6,2,2,1,2,6,2,1,0,2,3,0,-1.0
+25605,Dolomiti Energia Trentino,Darius Brown,1,27.0,9,2,5,1,4,2,2,2,1,4,1,1,0,2,3,0,12.0
+25605,Dolomiti Energia Trentino,Charles Brown,1,25.0,9,1,1,1,6,4,5,0,6,5,5,2,0,3,6,0,8.0
+25605,Dolomiti Energia Trentino,Alessandro Bertini,0,17.0,7,2,2,1,3,0,0,1,4,1,1,1,0,3,1,0,-4.0
+25605,Dolomiti Energia Trentino,Cheickh Niang,0,15.0,3,0,1,1,4,0,0,0,1,0,1,0,0,1,1,0,-1.0
+25605,Dolomiti Energia Trentino,Quincy Olivari,1,29.0,23,3,6,5,12,2,2,0,7,2,2,1,0,2,3,0,5.0
+25605,Dolomiti Energia Trentino,Toto Forray,0,7.0,0,0,0,0,0,0,0,0,0,2,1,1,0,0,1,0,-5.0
+25605,Dolomiti Energia Trentino,Selom Mawugbe,1,23.0,4,1,2,0,0,2,2,2,1,0,1,1,0,3,1,0,9.0
+25605,Dolomiti Energia Trentino,Isaiah Bigelow,0,21.0,13,0,1,1,4,10,12,1,6,1,4,0,0,2,6,1,5.0
+25605,Dolomiti Energia Trentino,Jordan Bayehe,1,29.0,11,3,4,1,3,2,2,2,1,1,2,0,0,1,2,0,2.0
+25605,Dolomiti Energia Trentino,Josè Alfred Medina Bouza,0,7.0,4,0,0,1,2,1,2,0,0,0,1,0,0,0,1,0,-6.0
+25606,Openjobmetis Varese,Davide Alviti,1,24.0,14,2,2,3,3,1,2,1,3,3,1,1,0,3,4,0,-4.0
+25606,Openjobmetis Varese,David Duke,1,25.0,6,2,6,0,2,2,3,0,0,3,4,4,0,4,3,2,-8.0
+25606,Openjobmetis Varese,Mauro Villa,0,7.0,2,1,2,0,1,0,2,2,0,1,0,0,0,1,1,0,-9.0
+25606,Openjobmetis Varese,Stefan Nikolic,1,26.0,6,3,3,0,0,0,0,1,0,2,1,1,1,0,0,0,-14.0
+25606,Openjobmetis Varese,Hunter Hale,1,29.0,14,2,12,2,10,4,5,0,1,2,4,2,1,3,3,2,-20.0
+25606,Openjobmetis Varese,Matteo Librizzi,0,18.0,7,1,2,1,6,2,2,0,2,2,3,1,0,1,6,0,-12.0
+25606,Openjobmetis Varese,Nate Renfro,1,23.0,8,4,5,0,0,0,0,3,2,1,1,2,1,2,0,0,-16.0
+25606,Openjobmetis Varese,Ismael Kamagate,0,11.0,5,2,2,0,0,1,2,2,4,1,2,0,0,4,1,0,-7.0
+25606,Openjobmetis Varese,Robert Kangur,0,1.0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,2.0
+25606,Openjobmetis Varese,Isaiah Roby,0,14.0,2,1,2,0,3,0,0,1,0,0,1,0,0,4,1,0,-10.0
+25606,Openjobmetis Varese,Maximilian Ladurner,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0
+25606,Openjobmetis Varese,Iris Ikangi,0,21.0,5,1,2,1,5,0,0,0,1,2,0,0,0,4,0,0,-8.0
+25606,Virtus Costa Bologna,Trent Frazier,1,22.0,7,2,2,1,3,0,0,0,0,5,3,0,0,2,1,0,13.0
+25606,Virtus Costa Bologna,Marcus Carr,1,21.0,11,3,6,1,2,2,2,0,4,6,1,1,0,1,5,1,10.0
+25606,Virtus Costa Bologna,Davide Casarin,0,9.0,2,0,1,0,0,2,2,0,0,1,3,0,0,5,1,0,9.0
+25606,Virtus Costa Bologna,Kessler Edwards,1,23.0,12,3,3,2,4,0,0,0,6,0,0,1,0,0,0,0,12.0
+25606,Virtus Costa Bologna,Tommaso Baldasso,0,22.0,17,4,5,1,8,6,7,2,3,2,0,2,0,2,5,1,13.0
+25606,Virtus Costa Bologna,Matteo Baiocchi,0,1.0,1,0,0,0,0,1,2,0,0,0,0,1,0,1,1,0,-2.0
+25606,Virtus Costa Bologna,Derrick Alston,1,21.0,17,3,5,2,6,5,5,1,4,2,3,0,0,1,3,1,12.0
+25606,Virtus Costa Bologna,Daniel Hackett,0,20.0,6,0,0,1,2,3,4,3,3,3,1,0,0,3,3,0,7.0
+25606,Virtus Costa Bologna,Francesco Ferrari,0,5.0,4,2,3,0,0,0,1,0,0,1,0,0,0,0,1,0,-2.0
+25606,Virtus Costa Bologna,Aliou Diarra,0,15.0,2,0,1,0,0,2,2,1,4,0,3,0,1,1,3,0,-1.0
+25606,Virtus Costa Bologna,Bo Klintman,0,21.0,7,3,3,0,2,1,4,1,4,1,3,3,2,2,2,0,8.0
+25606,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,20.0,4,2,3,0,0,0,0,2,2,2,2,3,1,1,2,0,24.0
+25607,APU Old Wild West Udine,Joseph Mobio,1,18.0,4,2,2,0,4,0,0,0,3,0,0,3,1,1,0,0,13.0
+25607,APU Old Wild West Udine,Skylar Spencer,0,19.0,4,2,2,0,0,0,0,3,6,1,1,2,2,1,0,0,24.0
+25607,APU Old Wild West Udine,Zan Sisko,1,26.0,9,3,4,1,2,0,0,3,3,9,3,0,0,2,2,0,21.0
+25607,APU Old Wild West Udine,Lorenzo Bucarelli,0,12.0,0,0,2,0,4,0,0,1,0,2,0,1,0,2,0,0,0.0
+25607,APU Old Wild West Udine,Eimantas Bendzius,0,19.0,15,0,3,3,5,6,6,0,2,0,1,0,0,1,4,1,15.0
+25607,APU Old Wild West Udine,Raequan Battle,1,29.0,18,6,9,2,5,0,0,2,3,2,3,2,0,1,2,0,31.0
+25607,APU Old Wild West Udine,Nick Mcglynn,1,21.0,14,5,7,1,1,1,1,1,3,0,2,1,0,3,1,0,0.0
+25607,APU Old Wild West Udine,Andrea Calzavara,0,17.0,6,3,5,0,1,0,0,0,1,5,2,1,0,4,3,1,7.0
+25607,APU Old Wild West Udine,Matteo Cavallero,0,11.0,0,0,1,0,1,0,0,1,2,1,1,0,1,0,0,0,-11.0
+25607,APU Old Wild West Udine,Denzel Valentine,1,28.0,17,1,2,5,9,0,0,0,6,2,3,1,0,1,1,1,20.0
+25607,Longobardi Scafati Basket,Alessandro Lever,0,23.0,8,1,3,2,5,0,0,1,5,2,2,0,0,3,0,1,-11.0
+25607,Longobardi Scafati Basket,Antonio Iannuzzi,0,6.0,2,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0.0
+25607,Longobardi Scafati Basket,Charlie Edward Moore,1,25.0,7,3,6,0,2,1,2,1,1,7,5,2,0,2,4,0,-15.0
+25607,Longobardi Scafati Basket,Marco Ceron,0,12.0,0,0,0,0,2,0,0,1,3,1,0,0,0,1,0,0,-2.0
+25607,Longobardi Scafati Basket,Garrett Nevels,1,32.0,12,4,7,1,4,1,1,0,2,1,2,2,0,2,2,0,-17.0
+25607,Longobardi Scafati Basket,Mezie Offurum,1,30.0,12,3,7,2,3,0,0,0,3,1,3,2,0,3,3,1,-13.0
+25607,Longobardi Scafati Basket,Rodney Mcgruder,1,24.0,7,1,5,1,4,2,4,1,1,1,1,0,0,0,4,0,-17.0
+25607,Longobardi Scafati Basket,Ze'Rik Onyema,1,25.0,11,5,7,0,0,1,2,2,1,1,1,2,3,1,2,0,-26.0
+25607,Longobardi Scafati Basket,Bruno Mascolo,0,23.0,4,1,8,0,2,2,2,2,3,2,2,1,0,0,1,2,-19.0
+25368,Virtus Costa Bologna,Trent Frazier,0,21.0,16,5,5,1,4,3,4,0,0,1,0,0,0,1,4,0,0.0
+25368,Virtus Costa Bologna,Marcus Carr,1,25.0,21,5,10,1,3,8,9,0,3,13,1,0,0,1,6,0,26.0
+25368,Virtus Costa Bologna,Davide Casarin,0,10.0,0,0,1,0,1,0,0,0,0,3,3,0,0,2,0,0,-7.0
+25368,Virtus Costa Bologna,Wendell Moore,1,20.0,8,1,3,1,3,3,3,1,4,4,2,0,0,3,4,0,-1.0
+25368,Virtus Costa Bologna,Kessler Edwards,0,20.0,5,1,2,1,3,0,0,0,6,1,0,1,0,2,0,0,6.0
+25368,Virtus Costa Bologna,Tommaso Baldasso,0,17.0,2,1,4,0,2,0,0,1,2,0,0,0,0,4,0,0,-24.0
+25368,Virtus Costa Bologna,Daniel Hackett,0,15.0,5,1,1,1,1,0,0,3,1,3,0,0,0,3,3,0,21.0
+25368,Virtus Costa Bologna,Francesco Ferrari,1,13.0,8,0,1,1,3,5,7,1,0,1,0,0,2,4,3,0,12.0
+25368,Virtus Costa Bologna,Aliou Diarra,0,16.0,10,3,4,0,0,4,5,0,0,0,2,0,0,4,4,0,-5.0
+25368,Virtus Costa Bologna,Bo Klintman,1,27.0,15,6,7,1,3,0,0,2,5,1,2,0,0,3,2,0,13.0
+25368,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,16.0,8,2,5,0,0,4,4,2,5,0,0,1,1,2,3,0,4.0
+25368,Maxima Roma,Miro Bilan,1,19.0,10,2,6,0,0,6,8,2,0,1,2,0,0,2,6,2,-14.0
+25368,Maxima Roma,Aaron Holiday,1,21.0,6,2,2,0,2,2,2,0,1,3,1,0,0,4,4,0,-18.0
+25368,Maxima Roma,Mirza Alibegovic,0,22.0,8,0,0,2,5,2,2,0,2,1,1,0,0,3,2,0,2.0
+25368,Maxima Roma,Brynton Lemar,1,21.0,18,3,5,2,4,6,6,0,1,1,0,0,0,3,4,0,-20.0
+25368,Maxima Roma,Giovanni Veronesi,0,18.0,11,0,1,3,7,2,2,0,1,1,1,1,0,2,2,0,11.0
+25368,Maxima Roma,Xavier Moon,0,28.0,13,5,7,1,4,0,0,0,4,8,4,1,0,3,1,0,4.0
+25368,Maxima Roma,Carl Wheatle,1,14.0,2,0,0,0,1,2,2,1,1,0,1,0,0,5,2,0,-13.0
+25368,Maxima Roma,Gora Camara,0,17.0,7,3,6,0,0,1,2,1,3,0,1,0,0,3,2,1,13.0
+25368,Maxima Roma,Matt Ryan,1,10.0,2,1,2,0,4,0,0,0,1,0,0,0,0,2,1,0,-13.0
+25368,Maxima Roma,John Brown,0,30.0,12,3,7,0,0,6,10,5,6,3,0,2,0,2,5,0,3.0
+25369,BC Roma,Niccolò Mannion,1,24.0,19,4,4,2,5,5,5,1,5,9,1,1,0,2,5,0,29.0
+25369,BC Roma,Paul Watson,0,18.0,13,3,3,2,4,1,2,0,2,1,0,0,0,3,2,0,15.0
+25369,BC Roma,Corey Davis,0,17.0,13,5,6,1,1,0,0,0,1,6,1,1,0,2,0,0,19.0
+25369,BC Roma,Giovanni Emejuru,0,16.0,4,2,2,0,0,0,0,0,3,0,2,0,1,5,1,0,13.0
+25369,BC Roma,Riccardo Tavernelli,0,1.0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0.0
+25369,BC Roma,Erik Stevenson,1,26.0,19,2,2,5,7,0,0,0,3,4,1,0,0,1,1,0,20.0
+25369,BC Roma,Gerald Ayayi,0,22.0,7,3,4,0,1,1,2,0,1,2,3,1,0,1,1,0,11.0
+25369,BC Roma,Arturs Strautins,1,28.0,12,3,5,1,4,3,5,1,5,3,3,0,0,2,2,0,27.0
+25369,BC Roma,Giannis Odzebe,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5.0
+25369,BC Roma,Marko Simonovic,1,23.0,14,6,7,0,2,2,4,1,7,1,2,1,1,3,5,0,25.0
+25369,BC Roma,Andrea Mezzanotte,1,19.0,5,1,2,1,3,0,0,2,1,0,0,0,0,4,2,0,19.0
+25369,BC Roma,Mike Iuzzolino,0,3.0,2,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,7.0
+25369,Bertram Derthona Tortona,Prentiss Hubb,1,25.0,8,2,4,1,8,1,2,1,1,3,2,0,0,1,4,1,-28.0
+25369,Bertram Derthona Tortona,Justin Gorham,1,25.0,12,4,6,0,0,4,4,0,3,1,1,0,0,4,3,0,-25.0
+25369,Bertram Derthona Tortona,Andrea Pecchia,0,19.0,3,0,0,1,1,0,0,2,0,2,0,0,0,0,0,0,-17.0
+25369,Bertram Derthona Tortona,Amar Alibegovic,0,20.0,4,2,5,0,1,0,0,2,1,1,1,2,0,3,1,0,-13.0
+25369,Bertram Derthona Tortona,Giordano Bortolani,0,13.0,4,1,9,0,3,2,2,1,0,0,0,1,0,0,2,0,-10.0
+25369,Bertram Derthona Tortona,Dominik Olejniczak,1,26.0,9,2,5,0,0,5,6,1,1,2,1,0,0,4,5,0,-28.0
+25369,Bertram Derthona Tortona,Dante Maddox,1,27.0,15,2,3,2,8,5,5,1,1,2,4,0,0,2,4,1,-28.0
+25369,Bertram Derthona Tortona,Giulio Gazzotti,0,8.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-8.0
+25369,Bertram Derthona Tortona,Karim Jallow,1,22.0,8,2,2,1,1,1,2,0,1,1,0,0,0,4,3,0,-23.0
+25369,Bertram Derthona Tortona,Aljami Durham,0,15.0,7,3,4,0,4,1,1,1,2,1,1,0,0,1,2,0,-10.0
+25371,Dolomiti Energia Trentino,Darius Brown,1,29.0,14,4,5,1,7,3,6,2,4,8,3,1,1,0,4,0,-1.0
+25371,Dolomiti Energia Trentino,Charles Brown,0,22.0,5,2,5,0,4,1,1,1,4,4,5,0,0,3,2,1,-9.0
+25371,Dolomiti Energia Trentino,Alessandro Bertini,1,21.0,6,0,0,2,5,0,0,2,3,0,1,0,0,2,1,0,5.0
+25371,Dolomiti Energia Trentino,Cheickh Niang,0,21.0,12,3,4,2,4,0,0,3,2,0,0,1,1,4,2,0,-8.0
+25371,Dolomiti Energia Trentino,Quincy Olivari,1,27.0,19,1,6,5,12,2,2,0,1,4,2,1,0,3,4,0,5.0
+25371,Dolomiti Energia Trentino,Toto Forray,0,7.0,3,0,1,1,1,0,0,0,0,1,1,0,0,0,0,0,-5.0
+25371,Dolomiti Energia Trentino,Selom Mawugbe,1,15.0,7,3,4,0,0,1,1,4,2,2,3,0,0,5,2,1,-3.0
+25371,Dolomiti Energia Trentino,Isaiah Bigelow,0,19.0,15,4,7,2,4,1,1,2,2,1,0,0,0,5,1,1,8.0
+25371,Dolomiti Energia Trentino,Jordan Bayehe,1,25.0,4,2,7,0,2,0,0,4,4,0,2,2,0,5,3,0,-7.0
+25371,Dolomiti Energia Trentino,Josè Alfred Medina Bouza,0,14.0,5,1,2,1,1,0,0,0,1,0,0,0,0,4,0,0,0.0
+25371,Nutribullet Treviso Basket,Alessandro Cappelletti,0,27.0,17,3,8,1,3,8,9,1,5,4,2,2,0,2,5,0,12.0
+25371,Nutribullet Treviso Basket,Chico Carter,1,27.0,9,3,5,1,4,0,0,1,2,1,1,1,0,2,1,0,-5.0
+25371,Nutribullet Treviso Basket,Brekkott Chapman,1,27.0,6,1,3,0,1,4,8,1,5,2,0,1,2,3,6,0,11.0
+25371,Nutribullet Treviso Basket,Dewayne Russell,1,28.0,24,7,13,2,4,4,5,3,5,2,3,2,0,3,6,2,-9.0
+25371,Nutribullet Treviso Basket,Federico Miaschi,0,9.0,3,0,1,1,2,0,0,1,1,0,0,1,0,0,0,0,7.0
+25371,Nutribullet Treviso Basket,Ike Anigbogu,1,15.0,6,3,5,0,1,0,0,2,2,1,2,0,0,3,0,0,-9.0
+25371,Nutribullet Treviso Basket,Matteo Chillo,0,15.0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,2,0,-4.0
+25371,Nutribullet Treviso Basket,Jp Macura,1,29.0,20,6,11,1,4,5,5,3,0,0,2,4,1,2,5,0,1.0
+25371,Nutribullet Treviso Basket,Valentine Chery,0,23.0,8,2,3,0,0,4,10,3,3,0,0,1,0,4,6,0,11.0
+25372,Pallacanestro Trieste,Colbey Ross,1,27.0,18,4,4,2,4,4,4,1,3,4,2,0,0,5,5,0,-7.0
+25372,Pallacanestro Trieste,Abramo Canka,0,6.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6.0
+25372,Pallacanestro Trieste,Lodovico Deangeli,0,20.0,9,2,2,1,2,2,2,3,3,1,0,0,0,4,1,0,6.0
+25372,Pallacanestro Trieste,Langston Galloway,1,28.0,5,1,4,0,5,3,4,2,3,3,3,1,0,1,3,0,-2.0
+25372,Pallacanestro Trieste,Michele Ruzzier,0,21.0,8,1,3,0,1,6,6,0,2,4,1,0,0,1,4,0,-7.0
+25372,Pallacanestro Trieste,Francesco Candussi,0,22.0,13,2,6,3,7,0,0,0,4,0,1,1,0,4,0,0,2.0
+25372,Pallacanestro Trieste,Luka Brajkovic,1,15.0,1,0,1,0,0,1,2,2,1,0,0,0,0,3,3,0,-10.0
+25372,Pallacanestro Trieste,Lajae Jones,1,26.0,16,6,10,0,3,4,7,2,6,1,0,1,1,0,5,0,-10.0
+25372,Pallacanestro Trieste,Sean Mcdermott,1,32.0,12,1,1,2,10,4,4,1,3,0,2,1,0,4,5,0,-6.0
+25372,Pallacanestro Trieste,Davide Paiano,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,3.0
+25372,Umana Reyer Venezia,Octavio Maretto,0,11.0,2,1,2,0,1,0,0,0,2,0,1,0,0,3,1,0,5.0
+25372,Umana Reyer Venezia,Giovanni De Nicolao,0,4.0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,-3.0
+25372,Umana Reyer Venezia,Leonardo Candi,1,33.0,15,3,3,2,4,3,4,2,2,6,2,1,0,3,4,0,9.0
+25372,Umana Reyer Venezia,Ky Bowman,0,19.0,4,0,3,0,2,4,4,1,3,3,0,1,0,1,4,1,7.0
+25372,Umana Reyer Venezia,Enoch Boakye,0,7.0,0,0,1,0,0,0,0,0,2,0,0,0,0,2,0,0,3.0
+25372,Umana Reyer Venezia,Louis Olinde,1,22.0,11,2,4,1,2,4,4,2,4,4,2,0,0,2,3,0,9.0
+25372,Umana Reyer Venezia,Glynn Watson,1,27.0,17,1,1,5,6,0,0,0,5,3,1,0,0,3,1,0,16.0
+25372,Umana Reyer Venezia,Erick Green,0,18.0,7,2,3,1,5,0,0,0,0,0,0,0,0,3,0,0,-13.0
+25372,Umana Reyer Venezia,Kyle Wiltjer,1,21.0,13,6,11,0,3,1,2,0,2,0,2,2,0,3,1,0,-7.0
+25372,Umana Reyer Venezia,Sasha Grant,0,20.0,10,3,3,0,0,4,6,1,2,1,0,0,0,1,3,0,-8.0
+25372,Umana Reyer Venezia,Amedeo Tessitori,1,18.0,8,3,6,0,0,2,2,0,4,1,1,0,0,5,5,0,7.0
+25373,Napoli Basketball,Marco Spissu,0,18.0,12,0,1,3,5,3,3,0,0,3,4,1,0,1,1,0,-13.0
+25373,Napoli Basketball,Zac Seljaas,0,25.0,7,1,2,1,3,2,3,0,5,1,0,1,0,5,2,0,14.0
+25373,Napoli Basketball,Jeff Dowtin,1,28.0,17,6,8,0,4,5,6,2,0,10,0,2,1,2,4,0,28.0
+25373,Napoli Basketball,Leonardo Faggian,0,17.0,8,0,1,2,4,2,2,0,2,1,1,0,0,2,2,0,-2.0
+25373,Napoli Basketball,John Petrucelli,1,17.0,6,2,4,0,1,2,2,1,0,0,0,1,0,4,4,1,-13.0
+25373,Napoli Basketball,Assane Sankare,1,10.0,0,0,2,0,0,0,0,0,0,0,0,0,0,1,0,0,-3.0
+25373,Napoli Basketball,Markel Brown,0,22.0,15,1,1,2,3,7,8,2,2,1,2,4,0,4,8,0,18.0
+25373,Napoli Basketball,Andrej Jakimovski,1,29.0,17,3,6,2,6,5,6,0,10,2,5,0,0,3,3,1,1.0
+25373,Napoli Basketball,Kaleb Tarczewski,1,10.0,2,0,0,0,0,2,2,2,1,0,1,0,0,5,1,0,1.0
+25373,Napoli Basketball,Guglielmo Caruso,0,24.0,15,6,6,0,1,3,4,2,0,0,1,0,0,4,2,0,-1.0
+25373,UNA Hotels Reggio Emilia,Jaylen Barford,0,26.0,12,3,8,2,7,0,1,0,2,4,1,0,0,1,2,0,-12.0
+25373,UNA Hotels Reggio Emilia,Rob Edwards,1,32.0,12,2,6,2,5,2,2,2,2,4,2,3,0,3,3,0,-13.0
+25373,UNA Hotels Reggio Emilia,Jt Thor,0,17.0,5,1,3,0,2,3,4,1,0,1,1,1,1,1,2,0,-14.0
+25373,UNA Hotels Reggio Emilia,Riccardo Rossato,1,21.0,21,0,1,4,9,9,9,3,2,2,2,2,0,5,8,1,7.0
+25373,UNA Hotels Reggio Emilia,Riccardo Visconti,0,17.0,8,0,1,2,5,2,3,0,1,1,0,1,0,2,4,0,-7.0
+25373,UNA Hotels Reggio Emilia,Lorenzo Uglietti,1,22.0,12,2,2,2,2,2,2,1,1,3,4,0,0,5,2,0,4.0
+25373,UNA Hotels Reggio Emilia,Luca Severini,1,26.0,10,2,2,1,2,3,5,2,0,0,1,0,0,5,2,0,9.0
+25373,UNA Hotels Reggio Emilia,Jaime Echenique,1,17.0,3,1,3,0,0,1,2,1,4,0,1,0,1,3,2,0,-2.0
+25373,UNA Hotels Reggio Emilia,Derek Ogbeide,0,22.0,10,2,3,0,0,6,10,3,6,0,3,1,0,3,5,0,-2.0
+25374,Longobardi Scafati Basket,Alessandro Lever,1,24.0,5,1,6,1,5,0,2,1,2,2,1,0,1,5,3,0,-6.0
+25374,Longobardi Scafati Basket,Antonio Iannuzzi,0,11.0,0,0,0,0,0,0,2,0,2,0,0,1,1,0,2,0,-1.0
+25374,Longobardi Scafati Basket,Charlie Edward Moore,1,33.0,12,2,4,1,7,5,7,1,3,4,5,1,0,1,8,1,-4.0
+25374,Longobardi Scafati Basket,Marco Ceron,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.0
+25374,Longobardi Scafati Basket,Garrett Nevels,1,32.0,21,4,4,3,8,4,4,2,2,1,3,0,0,3,6,0,-8.0
+25374,Longobardi Scafati Basket,Mezie Offurum,1,24.0,14,4,8,1,2,3,4,0,2,0,2,0,0,4,3,0,-3.0
+25374,Longobardi Scafati Basket,Rodney Mcgruder,0,28.0,5,1,3,1,2,0,0,2,0,0,0,0,0,1,0,0,-11.0
+25374,Longobardi Scafati Basket,Ze'Rik Onyema,1,22.0,6,3,4,0,0,0,0,2,10,0,1,0,3,5,0,0,-11.0
+25374,Longobardi Scafati Basket,Bruno Mascolo,0,25.0,14,3,4,1,2,5,8,1,1,5,0,1,0,2,4,0,6.0
+25374,Openjobmetis Varese,Davide Alviti,1,26.0,6,1,1,1,4,1,1,0,4,2,1,1,0,2,2,0,13.0
+25374,Openjobmetis Varese,David Duke,1,20.0,10,4,7,0,3,2,4,1,1,2,3,0,0,3,4,1,-1.0
+25374,Openjobmetis Varese,Mauro Villa,0,9.0,2,1,1,0,0,0,0,0,0,0,1,0,0,2,0,0,3.0
+25374,Openjobmetis Varese,Stefan Nikolic,1,28.0,8,4,5,0,2,0,0,0,8,1,1,1,0,4,1,0,10.0
+25374,Openjobmetis Varese,Hunter Hale,1,28.0,25,4,8,3,7,8,9,0,2,6,1,1,0,2,5,2,15.0
+25374,Openjobmetis Varese,Matteo Librizzi,0,19.0,10,0,3,3,4,1,2,1,0,2,2,0,0,3,2,1,0.0
+25374,Openjobmetis Varese,Nate Renfro,0,23.0,14,7,9,0,0,0,1,3,4,4,1,1,0,3,3,0,11.0
+25374,Openjobmetis Varese,Ismael Kamagate,1,17.0,10,4,7,0,0,2,3,2,1,1,2,1,1,2,2,0,0.0
+25374,Openjobmetis Varese,Robert Kangur,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3.0
+25374,Openjobmetis Varese,Isaiah Roby,0,12.0,0,0,1,0,1,0,0,1,1,0,1,0,0,2,2,1,-2.0
+25374,Openjobmetis Varese,Maximilian Ladurner,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3.0
+25374,Openjobmetis Varese,Iris Ikangi,0,16.0,0,0,2,0,0,0,0,0,1,0,0,1,0,3,0,0,-3.0
+25370,Tezenis Verona,Federico Poser,0,12.0,4,2,2,0,0,0,0,0,1,0,0,1,0,1,1,0,3.0
+25370,Tezenis Verona,C.J. Massinburg,1,29.0,12,0,5,3,6,3,4,1,4,3,3,3,0,2,3,1,2.0
+25370,Tezenis Verona,Mike Tobey,1,28.0,13,6,8,0,5,1,2,4,10,2,1,0,1,2,3,1,3.0
+25370,Tezenis Verona,Andrea Loro,1,31.0,9,1,3,1,5,4,7,6,4,2,4,3,0,2,5,0,11.0
+25370,Tezenis Verona,Andrew Andrews,1,27.0,7,0,3,2,7,1,2,1,3,4,3,0,0,4,3,1,3.0
+25370,Tezenis Verona,Lorenzo Ambrosin,0,9.0,0,0,0,0,2,0,0,0,0,1,0,0,0,2,0,0,1.0
+25370,Tezenis Verona,Federico Zampini,0,23.0,8,3,4,0,2,2,3,1,1,5,0,2,0,3,2,0,-2.0
+25370,Tezenis Verona,Rj Melendez,0,23.0,14,4,5,1,2,3,6,2,1,0,1,0,1,5,3,0,4.0
+25370,Tezenis Verona,Jermaine Samuels,1,18.0,8,4,7,0,1,0,0,1,2,0,2,2,0,3,5,0,-10.0
+25370,Armani Olimpia Milano,Jason Burnell,0,13.0,0,0,1,0,1,0,0,0,1,0,2,0,0,2,1,1,-1.0
+25370,Armani Olimpia Milano,Moses Wright,1,26.0,10,2,4,1,1,3,4,1,3,1,3,0,0,3,3,1,-6.0
+25370,Armani Olimpia Milano,Ousmane Diop,0,14.0,7,3,4,0,0,1,4,0,4,0,1,0,2,4,3,0,3.0
+25370,Armani Olimpia Milano,Darius Thompson,0,21.0,8,4,6,0,2,0,0,1,1,3,2,0,0,3,0,0,4.0
+25370,Armani Olimpia Milano,Baptiste Chauveau,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.0
+25370,Armani Olimpia Milano,Giampaolo Ricci,0,15.0,6,0,0,2,4,0,0,0,4,0,2,2,0,2,1,0,-6.0
+25370,Armani Olimpia Milano,Diego Flaccadori,1,16.0,6,2,5,0,1,2,2,0,2,3,0,1,0,1,4,0,-7.0
+25370,Armani Olimpia Milano,Devon Hall,1,25.0,2,1,4,0,0,0,0,0,1,5,2,2,0,4,3,0,-6.0
+25370,Armani Olimpia Milano,Marko Guduric,0,27.0,14,4,7,0,3,6,8,3,0,3,4,2,0,2,4,0,1.0
+25370,Armani Olimpia Milano,Garrison Mathews,1,20.0,11,0,2,2,3,5,6,0,4,0,0,1,1,1,3,0,2.0
+25370,Armani Olimpia Milano,Alec Peters,1,22.0,8,0,1,2,5,2,2,0,4,1,2,1,0,3,2,0,-2.0
+25375,Acqua S.Bernardo Cantù,Savion Flagg,1,37.0,20,4,7,2,4,6,9,0,2,1,3,2,0,2,5,2,3.0
+25375,Acqua S.Bernardo Cantù,Hassani Gravett,0,8.0,0,0,1,0,3,0,0,0,1,1,2,0,0,2,1,1,2.0
+25375,Acqua S.Bernardo Cantù,Leonardo Okeke,0,20.0,7,3,4,0,0,1,2,3,4,1,3,1,1,2,1,0,5.0
+25375,Acqua S.Bernardo Cantù,Riccardo Moraschini,0,24.0,17,0,1,3,8,8,10,0,7,1,1,0,0,2,6,0,11.0
+25375,Acqua S.Bernardo Cantù,Isaiah Miles,1,24.0,9,2,3,1,1,2,2,2,5,1,0,0,0,0,3,0,-5.0
+25375,Acqua S.Bernardo Cantù,Chad Brown,1,17.0,5,2,4,0,0,1,2,1,4,0,1,0,1,2,1,0,-8.0
+25375,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,27.0,8,3,5,0,0,2,2,1,1,0,0,0,3,2,3,0,1.0
+25375,Acqua S.Bernardo Cantù,Davide Moretti,1,28.0,4,1,3,0,3,2,2,0,1,1,2,4,0,1,5,0,-3.0
+25375,Acqua S.Bernardo Cantù,Liam Udom,0,4.0,0,0,2,0,1,0,0,1,0,0,0,0,0,1,0,0,-5.0
+25375,Acqua S.Bernardo Cantù,Semaj Christon,1,36.0,14,3,8,2,3,2,4,0,2,7,3,1,0,3,2,0,-6.0
+25375,APU Old Wild West Udine,Joseph Mobio,1,26.0,8,2,5,1,3,1,2,1,1,1,1,1,1,3,1,2,0.0
+25375,APU Old Wild West Udine,Skylar Spencer,0,24.0,4,2,3,0,0,0,1,3,2,0,2,1,1,3,1,0,-6.0
+25375,APU Old Wild West Udine,Zan Sisko,1,24.0,8,4,8,0,1,0,0,3,4,7,2,0,0,5,1,1,0.0
+25375,APU Old Wild West Udine,Lorenzo Bucarelli,0,15.0,3,0,1,1,2,0,0,1,3,3,1,1,0,2,0,0,-9.0
+25375,APU Old Wild West Udine,Eimantas Bendzius,0,19.0,4,2,3,0,5,0,0,0,1,0,2,0,0,0,2,0,-4.0
+25375,APU Old Wild West Udine,Raequan Battle,1,35.0,24,2,5,4,10,8,8,2,1,0,1,2,0,4,5,1,8.0
+25375,APU Old Wild West Udine,Nick Mcglynn,1,21.0,10,4,9,0,0,2,2,4,6,2,0,2,1,3,2,1,7.0
+25375,APU Old Wild West Udine,Andrea Calzavara,0,26.0,7,2,5,0,1,3,3,1,0,7,2,1,0,4,3,0,3.0
+25375,APU Old Wild West Udine,Matteo Cavallero,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-4.0
+25375,APU Old Wild West Udine,Denzel Valentine,1,34.0,17,0,3,5,12,2,2,1,6,1,5,1,0,2,2,0,11.0
+25376,Armani Olimpia Milano,Jason Burnell,0,19.0,19,5,5,3,6,0,0,0,4,4,3,0,0,3,1,0,21.0
+25376,Armani Olimpia Milano,R.J. Cole,1,19.0,14,4,4,2,3,0,0,0,1,4,1,0,0,1,0,0,14.0
+25376,Armani Olimpia Milano,Moses Wright,1,17.0,10,3,4,1,2,1,1,1,1,2,1,0,0,2,3,0,3.0
+25376,Armani Olimpia Milano,Ousmane Diop,0,13.0,15,6,8,0,0,3,3,2,2,0,1,1,0,2,4,0,20.0
+25376,Armani Olimpia Milano,Stefano Tonut,0,20.0,9,2,3,1,4,2,2,0,3,0,1,1,1,3,2,0,17.0
+25376,Armani Olimpia Milano,Leandro Bolmaro,0,19.0,9,2,2,1,6,2,2,0,2,6,2,2,1,3,1,0,19.0
+25376,Armani Olimpia Milano,Darius Thompson,0,20.0,8,4,5,0,0,0,0,0,2,5,0,0,0,3,1,0,16.0
+25376,Armani Olimpia Milano,Giampaolo Ricci,1,21.0,5,1,2,1,5,0,0,0,4,0,2,3,0,4,1,0,11.0
+25376,Armani Olimpia Milano,Diego Flaccadori,0,7.0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,4.0
+25376,Armani Olimpia Milano,Devon Hall,1,15.0,2,1,1,0,2,0,0,0,0,7,2,2,0,3,0,0,11.0
+25376,Armani Olimpia Milano,Marko Guduric,1,16.0,4,0,0,1,1,1,1,0,1,2,1,1,0,1,0,0,0.0
+25376,Armani Olimpia Milano,Nicola Akele,0,14.0,11,4,4,1,1,0,0,2,4,0,0,0,1,2,0,0,9.0
+25376,Nutribullet Treviso Basket,Alessandro Cappelletti,0,23.0,12,2,6,1,1,5,6,0,3,1,2,1,0,1,5,0,-28.0
+25376,Nutribullet Treviso Basket,Chico Carter,1,25.0,5,2,5,0,3,1,1,1,0,3,1,0,0,1,2,0,-18.0
+25376,Nutribullet Treviso Basket,Brekkott Chapman,1,22.0,12,2,3,1,4,5,5,2,2,1,2,1,0,2,3,0,-12.0
+25376,Nutribullet Treviso Basket,Dewayne Russell,1,29.0,17,5,7,2,3,1,1,0,2,3,5,1,0,1,6,1,-13.0
+25376,Nutribullet Treviso Basket,Federico Miaschi,0,17.0,0,0,0,0,1,0,0,0,1,0,1,0,0,1,0,0,-15.0
+25376,Nutribullet Treviso Basket,Ike Anigbogu,1,21.0,7,2,5,0,0,3,4,2,2,1,2,1,0,4,3,0,-28.0
+25376,Nutribullet Treviso Basket,Matteo Chillo,0,20.0,3,1,3,0,2,1,4,1,0,0,1,2,0,0,2,0,-16.0
+25376,Nutribullet Treviso Basket,Jp Macura,1,26.0,14,4,8,2,6,0,0,1,2,2,1,1,0,3,4,0,-13.0
+25376,Nutribullet Treviso Basket,Valentine Chery,0,17.0,7,3,5,0,0,1,2,3,2,0,2,0,0,2,2,1,-2.0
+25377,Umana Reyer Venezia,Octavio Maretto,0,7.0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,3.0
+25377,Umana Reyer Venezia,Leonardo Candi,1,16.0,3,0,0,1,1,0,0,0,1,1,0,1,0,3,3,0,-5.0
+25377,Umana Reyer Venezia,Ky Bowman,0,19.0,15,5,7,1,2,2,2,0,1,2,2,0,0,1,2,0,-13.0
+25377,Umana Reyer Venezia,Louis Olinde,0,16.0,4,2,3,0,1,0,0,0,4,0,2,0,1,3,3,0,-7.0
+25377,Umana Reyer Venezia,Jordan Parks,1,26.0,5,1,5,1,4,0,0,3,3,1,3,1,0,4,1,1,-5.0
+25377,Umana Reyer Venezia,Glynn Watson,1,31.0,18,3,4,4,10,0,0,0,3,3,0,1,0,4,2,0,-4.0
+25377,Umana Reyer Venezia,Erick Green,0,22.0,13,2,4,3,6,0,0,0,1,1,1,1,0,4,1,1,-1.0
+25377,Umana Reyer Venezia,Kyle Wiltjer,1,26.0,20,5,5,2,5,4,4,2,2,1,1,0,0,0,5,0,0.0
+25377,Umana Reyer Venezia,Sasha Grant,0,14.0,0,0,3,0,1,0,0,2,1,1,0,0,0,3,1,1,-6.0
+25377,Umana Reyer Venezia,Amedeo Tessitori,1,23.0,8,4,6,0,2,0,0,2,4,4,2,0,0,3,1,0,3.0
+25377,Virtus Costa Bologna,Trent Frazier,0,22.0,16,2,4,2,6,6,6,0,0,5,0,1,0,2,5,0,6.0
+25377,Virtus Costa Bologna,Marcus Carr,1,22.0,13,4,8,1,3,2,2,0,2,4,2,2,0,2,3,0,9.0
+25377,Virtus Costa Bologna,Davide Casarin,0,14.0,2,1,3,0,1,0,0,1,1,1,0,0,0,1,0,0,-3.0
+25377,Virtus Costa Bologna,Kessler Edwards,1,16.0,9,3,4,1,2,0,0,0,5,0,0,0,0,3,0,0,-1.0
+25377,Virtus Costa Bologna,Tommaso Baldasso,0,13.0,10,2,2,2,4,0,0,0,1,1,1,0,0,2,3,0,8.0
+25377,Virtus Costa Bologna,Derrick Alston,1,26.0,8,1,3,0,5,6,8,0,1,0,1,0,1,1,5,0,-1.0
+25377,Virtus Costa Bologna,Daniel Hackett,0,18.0,3,1,2,0,0,1,2,1,1,2,0,0,0,3,1,1,8.0
+25377,Virtus Costa Bologna,Francesco Ferrari,1,10.0,5,1,1,1,1,0,0,0,1,0,1,1,0,0,0,0,-10.0
+25377,Virtus Costa Bologna,Aliou Diarra,0,17.0,8,4,6,0,0,0,0,5,6,0,0,0,1,3,1,0,9.0
+25377,Virtus Costa Bologna,Bo Klintman,0,21.0,11,3,4,1,1,2,2,0,3,1,0,0,1,1,2,0,12.0
+25377,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,21.0,8,3,5,0,0,2,3,2,3,1,2,1,0,2,4,0,-2.0
+25378,Maxima Roma,Miro Bilan,1,15.0,9,3,10,1,1,0,2,3,1,2,2,0,0,3,5,0,-3.0
+25378,Maxima Roma,Aaron Holiday,1,33.0,20,2,5,4,8,4,5,1,2,8,1,1,0,4,4,0,-1.0
+25378,Maxima Roma,Hunter Tyson,0,24.0,14,3,5,1,3,5,6,0,2,0,1,1,1,1,3,0,3.0
+25378,Maxima Roma,Mirza Alibegovic,0,31.0,18,0,1,6,9,0,0,0,6,2,2,0,1,1,0,0,11.0
+25378,Maxima Roma,Brynton Lemar,1,12.0,2,0,2,0,1,2,2,0,2,0,0,1,0,0,1,0,-5.0
+25378,Maxima Roma,Giovanni Veronesi,0,13.0,3,0,0,1,2,0,0,0,2,1,1,0,0,1,2,0,-10.0
+25378,Maxima Roma,Xavier Moon,0,27.0,9,2,3,1,3,2,2,2,3,7,0,0,1,4,1,0,18.0
+25378,Maxima Roma,Federico Bonacini,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0
+25378,Maxima Roma,Carl Wheatle,1,17.0,3,0,2,1,2,0,0,0,2,1,0,0,0,1,0,0,-6.0
+25378,Maxima Roma,Gora Camara,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-3.0
+25378,Maxima Roma,John Brown,1,24.0,18,7,10,0,0,4,6,3,4,0,2,0,0,2,5,0,1.0
+25378,BC Roma,Niccolò Mannion,1,29.0,24,4,5,2,7,10,10,0,2,10,4,1,0,2,6,0,2.0
+25378,BC Roma,Paul Watson,0,18.0,10,2,3,2,2,0,0,1,1,1,1,0,0,2,0,0,-15.0
+25378,BC Roma,Corey Davis,0,24.0,12,2,4,2,4,2,2,1,2,2,1,1,0,2,3,0,0.0
+25378,BC Roma,Giovanni Emejuru,0,14.0,4,2,7,0,0,0,0,5,2,0,0,0,0,2,0,1,-5.0
+25378,BC Roma,Trentyn Flowers,0,7.0,4,1,4,0,0,2,2,1,1,0,0,0,0,0,1,1,-4.0
+25378,BC Roma,Erik Stevenson,1,26.0,9,3,6,1,7,0,0,0,3,2,0,2,0,1,0,0,5.0
+25378,BC Roma,Gerald Ayayi,0,15.0,7,2,6,0,1,3,3,1,5,1,1,0,0,3,4,0,-8.0
+25378,BC Roma,Arturs Strautins,1,30.0,14,3,5,2,5,2,2,0,5,0,0,0,0,2,2,1,6.0
+25378,BC Roma,Marko Simonovic,1,25.0,9,3,4,1,3,0,0,0,4,1,3,1,0,5,1,0,4.0
+25378,BC Roma,Andrea Mezzanotte,1,12.0,2,1,1,0,0,0,0,0,2,0,0,0,0,2,1,0,10.0
+25379,Longobardi Scafati Basket,Alessandro Lever,0,24.0,9,3,4,1,3,0,0,0,0,1,0,1,0,3,1,1,-5.0
+25379,Longobardi Scafati Basket,Antonio Iannuzzi,0,2.0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,-4.0
+25379,Longobardi Scafati Basket,Charlie Edward Moore,1,30.0,17,4,6,2,4,3,3,0,2,9,3,2,0,5,7,0,-5.0
+25379,Longobardi Scafati Basket,Garrett Nevels,1,29.0,4,1,2,0,4,2,3,2,2,3,3,1,0,3,3,0,2.0
+25379,Longobardi Scafati Basket,Mezie Offurum,1,16.0,10,5,8,0,0,0,2,1,1,1,1,0,0,2,2,0,11.0
+25379,Longobardi Scafati Basket,Rodney Mcgruder,0,22.0,8,0,2,2,5,2,2,1,4,1,0,0,0,1,1,0,-19.0
+25379,Longobardi Scafati Basket,Ze'Rik Onyema,1,26.0,19,8,10,0,0,3,5,2,2,0,1,0,1,4,4,1,-1.0
+25379,Longobardi Scafati Basket,Bruno Mascolo,0,23.0,10,3,7,1,1,1,2,1,1,4,3,0,0,2,3,0,-10.0
+25379,Longobardi Scafati Basket,Brandon Johnson,1,28.0,5,1,3,1,3,0,0,0,1,1,1,5,0,2,2,0,-4.0
+25379,Tezenis Verona,Federico Poser,0,14.0,4,2,4,0,0,0,0,0,4,1,1,0,0,2,1,0,3.0
+25379,Tezenis Verona,C.J. Massinburg,1,26.0,12,5,6,0,6,2,4,0,1,4,2,2,0,3,3,0,-1.0
+25379,Tezenis Verona,Mike Tobey,1,26.0,17,7,7,0,1,3,4,4,9,0,0,0,0,3,3,0,4.0
+25379,Tezenis Verona,Andrea Loro,1,32.0,13,0,1,4,6,1,2,0,2,0,0,0,0,4,2,0,7.0
+25379,Tezenis Verona,Andrew Andrews,1,8.0,0,0,0,0,0,0,0,0,0,2,2,1,0,5,1,0,-7.0
+25379,Tezenis Verona,Lorenzo Ambrosin,0,16.0,5,0,0,1,3,2,2,0,0,0,0,0,0,3,1,0,18.0
+25379,Tezenis Verona,Federico Zampini,0,29.0,14,1,5,3,5,3,4,0,2,9,3,1,0,0,6,0,5.0
+25379,Tezenis Verona,Rj Melendez,0,21.0,12,4,5,1,1,1,2,2,2,0,3,1,1,1,2,1,0.0
+25379,Tezenis Verona,Jermaine Samuels,1,28.0,12,3,4,1,1,3,6,2,2,4,4,2,1,3,4,0,6.0
+25380,UNA Hotels Reggio Emilia,Jaylen Barford,1,30.0,21,6,11,3,9,0,0,0,3,2,1,1,0,4,1,0,10.0
+25380,UNA Hotels Reggio Emilia,Rob Edwards,1,11.0,3,0,3,1,3,0,0,0,2,0,1,1,0,2,1,0,-6.0
+25380,UNA Hotels Reggio Emilia,Jt Thor,1,19.0,2,1,1,0,2,0,0,0,3,0,2,1,1,2,1,0,16.0
+25380,UNA Hotels Reggio Emilia,Riccardo Visconti,0,25.0,24,4,5,3,6,7,7,2,5,2,1,0,0,1,3,0,11.0
+25380,UNA Hotels Reggio Emilia,Luca Manfredotti,0,4.0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,-4.0
+25380,UNA Hotels Reggio Emilia,Lorenzo Uglietti,1,28.0,10,2,3,1,1,3,4,2,6,7,0,2,0,2,3,0,21.0
+25380,UNA Hotels Reggio Emilia,Luca Severini,0,21.0,4,0,1,0,4,4,4,3,1,5,0,1,0,3,4,0,-9.0
+25380,UNA Hotels Reggio Emilia,Jaime Echenique,1,19.0,17,7,8,0,0,3,5,0,3,1,0,0,2,0,3,0,8.0
+25380,UNA Hotels Reggio Emilia,Derek Ogbeide,0,21.0,9,3,5,0,0,3,5,0,4,1,0,0,2,2,4,0,-3.0
+25380,UNA Hotels Reggio Emilia,Speedy Smith,0,22.0,3,0,1,0,3,3,5,0,3,6,0,0,0,4,6,1,-11.0
+25380,Bertram Derthona Tortona,Prentiss Hubb,1,27.0,13,3,6,2,6,1,2,0,3,3,3,1,0,3,1,1,-16.0
+25380,Bertram Derthona Tortona,Justin Gorham,1,30.0,9,3,7,0,1,3,3,3,3,1,1,1,0,2,2,0,-4.0
+25380,Bertram Derthona Tortona,Andrea Pecchia,0,12.0,0,0,0,0,0,0,0,0,3,0,0,0,0,1,0,0,-3.0
+25380,Bertram Derthona Tortona,Amar Alibegovic,0,24.0,11,4,9,1,5,0,3,1,3,0,1,0,0,3,2,1,1.0
+25380,Bertram Derthona Tortona,Giordano Bortolani,0,17.0,17,2,5,3,4,4,4,0,3,0,2,0,0,1,3,2,-3.0
+25380,Bertram Derthona Tortona,Dominik Olejniczak,1,23.0,6,3,4,0,0,0,0,1,6,1,3,0,0,5,0,0,-15.0
+25380,Bertram Derthona Tortona,Dante Maddox,1,25.0,16,2,4,2,4,6,7,0,4,2,1,0,0,2,7,0,-5.0
+25380,Bertram Derthona Tortona,Giulio Gazzotti,0,4.0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,4.0
+25380,Bertram Derthona Tortona,Karim Jallow,1,23.0,7,1,2,1,3,2,2,0,4,2,1,2,0,3,1,1,7.0
+25380,Bertram Derthona Tortona,Aljami Durham,0,15.0,7,2,3,1,2,0,1,2,1,1,1,0,0,5,5,0,-1.0
+25381,Openjobmetis Varese,Davide Alviti,1,22.0,10,2,3,1,3,3,4,1,3,2,0,1,0,4,3,0,1.0
+25381,Openjobmetis Varese,David Duke,1,22.0,15,3,6,2,4,3,5,1,2,2,2,1,1,4,4,1,16.0
+25381,Openjobmetis Varese,Amedeo Della Valle,0,22.0,11,1,4,2,5,3,7,0,1,5,2,0,0,3,5,0,-14.0
+25381,Openjobmetis Varese,Stefan Nikolic,1,22.0,6,3,6,0,0,0,2,5,0,0,3,1,0,3,1,2,-11.0
+25381,Openjobmetis Varese,Hunter Hale,1,25.0,16,2,4,4,8,0,0,0,2,2,2,0,0,4,3,2,-6.0
+25381,Openjobmetis Varese,Matteo Librizzi,0,9.0,4,0,0,0,2,4,4,0,1,1,0,0,0,0,2,0,4.0
+25381,Openjobmetis Varese,Nate Renfro,0,22.0,7,2,4,0,0,3,4,4,4,1,2,0,2,3,2,0,-15.0
+25381,Openjobmetis Varese,Ismael Kamagate,1,14.0,4,2,2,0,0,0,0,1,2,3,3,0,1,3,1,0,15.0
+25381,Openjobmetis Varese,Isaiah Roby,0,22.0,7,2,4,1,8,0,0,4,5,4,1,1,1,1,0,1,13.0
+25381,Openjobmetis Varese,Iris Ikangi,0,20.0,5,0,0,1,2,2,2,1,3,2,2,0,0,3,1,0,2.0
+25381,Pallacanestro Trieste,Colbey Ross,1,31.0,25,7,9,0,5,11,11,1,0,8,2,3,0,1,11,0,5.0
+25381,Pallacanestro Trieste,Lodovico Deangeli,0,22.0,8,3,5,0,1,2,2,2,2,1,2,0,0,3,3,1,6.0
+25381,Pallacanestro Trieste,Langston Galloway,1,36.0,15,2,5,3,8,2,2,5,2,3,1,1,1,2,1,2,-7.0
+25381,Pallacanestro Trieste,Michele Ruzzier,0,22.0,4,2,6,0,1,0,0,1,0,3,0,0,0,2,0,0,2.0
+25381,Pallacanestro Trieste,Francesco Candussi,0,21.0,8,3,3,0,1,2,4,1,4,1,2,1,0,3,3,0,6.0
+25381,Pallacanestro Trieste,Luka Brajkovic,1,7.0,4,1,1,0,0,2,2,0,1,0,0,2,1,4,1,0,-3.0
+25381,Pallacanestro Trieste,Lajae Jones,1,34.0,19,3,7,3,10,4,6,4,7,1,2,3,4,2,4,0,-1.0
+25381,Pallacanestro Trieste,Sean Mcdermott,1,25.0,1,0,1,0,6,1,2,0,3,3,2,1,0,3,5,1,-10.0
+25381,Pallacanestro Trieste,Davide Paiano,0,2.0,0,0,1,0,0,0,0,1,0,0,0,0,0,2,0,1,-3.0
+25382,Acqua S.Bernardo Cantù,Savion Flagg,1,32.0,21,5,9,3,8,2,4,2,3,4,2,2,0,1,4,1,-6.0
+25382,Acqua S.Bernardo Cantù,Hassani Gravett,0,23.0,5,1,5,0,2,3,4,1,4,7,2,0,0,4,2,0,-5.0
+25382,Acqua S.Bernardo Cantù,Leonardo Okeke,0,15.0,4,2,2,0,0,0,0,1,2,1,0,0,4,1,0,0,0.0
+25382,Acqua S.Bernardo Cantù,Riccardo Moraschini,0,12.0,1,0,0,0,1,1,4,0,4,0,1,0,0,1,3,0,-13.0
+25382,Acqua S.Bernardo Cantù,Matteo Parravicini,0,1.0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,-5.0
+25382,Acqua S.Bernardo Cantù,Simone Ventura,0,4.0,9,2,2,1,1,2,2,0,1,0,0,0,0,0,1,0,2.0
+25382,Acqua S.Bernardo Cantù,Isaiah Miles,1,13.0,1,0,1,0,1,1,2,0,3,0,2,0,0,5,1,0,2.0
+25382,Acqua S.Bernardo Cantù,Chad Brown,1,23.0,9,2,3,0,0,5,8,2,2,0,3,0,1,3,5,0,-15.0
+25382,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,21.0,6,3,3,0,1,0,0,1,3,0,3,0,1,3,2,0,-19.0
+25382,Acqua S.Bernardo Cantù,Davide Moretti,1,23.0,14,2,2,2,5,4,4,0,0,3,1,1,0,1,4,0,-19.0
+25382,Acqua S.Bernardo Cantù,Liam Udom,0,3.0,2,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,-6.0
+25382,Acqua S.Bernardo Cantù,Semaj Christon,1,30.0,8,2,5,0,2,4,4,0,2,5,2,1,0,4,3,0,-11.0
+25382,Napoli Basketball,Marco Spissu,0,22.0,6,2,3,0,1,2,2,0,1,4,2,1,0,1,6,0,25.0
+25382,Napoli Basketball,Zac Seljaas,1,34.0,11,1,3,3,9,0,0,3,7,1,2,0,0,4,1,1,26.0
+25382,Napoli Basketball,Jeff Dowtin,1,27.0,18,7,9,1,2,1,1,0,0,5,0,1,0,2,2,0,11.0
+25382,Napoli Basketball,Emanuel Esposito,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,-2.0
+25382,Napoli Basketball,Leonardo Faggian,1,14.0,2,1,1,0,1,0,0,0,1,1,1,2,0,3,1,0,-5.0
+25382,Napoli Basketball,John Petrucelli,0,11.0,4,2,4,0,0,0,0,0,0,1,0,1,1,4,1,1,3.0
+25382,Napoli Basketball,Assane Sankare,0,4.0,0,0,2,0,0,0,0,1,0,0,0,0,0,1,0,0,-6.0
+25382,Napoli Basketball,Jack White,0,20.0,16,6,7,1,1,1,3,0,5,3,2,0,0,3,2,0,25.0
+25382,Napoli Basketball,Markel Brown,1,24.0,14,1,1,3,4,3,3,1,4,3,0,1,0,2,4,0,18.0
+25382,Napoli Basketball,Kaleb Tarczewski,1,12.0,2,1,4,0,0,0,0,2,2,0,2,0,0,1,1,0,-3.0
+25382,Napoli Basketball,Guglielmo Caruso,0,8.0,7,2,5,0,0,3,3,2,0,0,0,0,0,4,2,2,-4.0
+25382,Napoli Basketball,Jahmi'Us Ramsey,0,23.0,19,6,10,1,6,4,5,0,1,1,0,1,0,2,4,2,7.0
+25383,APU Old Wild West Udine,Joseph Mobio,1,23.0,2,1,2,0,1,0,0,4,0,1,0,2,0,2,0,0,-2.0
+25383,APU Old Wild West Udine,Skylar Spencer,0,16.0,6,3,3,0,0,0,2,2,4,0,2,0,1,3,1,0,-1.0
+25383,APU Old Wild West Udine,Zan Sisko,1,32.0,6,3,3,0,2,0,0,1,6,7,0,3,0,1,2,0,-4.0
+25383,APU Old Wild West Udine,Lorenzo Bucarelli,0,9.0,3,0,1,1,4,0,0,0,3,0,0,0,0,1,0,0,-4.0
+25383,APU Old Wild West Udine,Eimantas Bendzius,0,16.0,5,1,2,0,1,3,4,1,1,2,2,0,0,1,7,0,-4.0
+25383,APU Old Wild West Udine,Raequan Battle,1,24.0,12,2,5,2,10,2,4,0,1,1,1,1,1,3,4,0,-2.0
+25383,APU Old Wild West Udine,Nick Mcglynn,1,24.0,12,4,10,0,1,4,4,2,2,1,2,0,1,4,3,2,-7.0
+25383,APU Old Wild West Udine,Andrea Calzavara,0,24.0,5,0,1,1,2,2,4,1,2,2,0,0,0,3,6,0,-16.0
+25383,APU Old Wild West Udine,Matteo Cavallero,0,2.0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,-3.0
+25383,APU Old Wild West Udine,Denzel Valentine,1,30.0,15,3,4,3,12,0,1,1,5,4,4,2,0,3,1,0,3.0
+25383,Dolomiti Energia Trentino,Darius Brown,1,33.0,9,1,3,2,5,1,2,0,5,11,4,1,0,1,3,0,7.0
+25383,Dolomiti Energia Trentino,Charles Brown,1,26.0,14,2,6,2,5,4,4,1,2,1,1,0,0,1,4,1,-2.0
+25383,Dolomiti Energia Trentino,Cheickh Niang,0,18.0,5,0,2,1,4,2,4,4,1,0,1,0,1,3,2,1,5.0
+25383,Dolomiti Energia Trentino,Quincy Olivari,1,29.0,22,2,5,5,10,3,4,0,7,2,4,1,0,3,5,0,8.0
+25383,Dolomiti Energia Trentino,Toto Forray,0,11.0,1,0,0,0,1,1,2,0,0,2,1,1,0,2,1,0,1.0
+25383,Dolomiti Energia Trentino,Federico Cattapan,0,6.0,4,0,2,1,3,1,2,1,0,0,0,0,0,2,1,1,5.0
+25383,Dolomiti Energia Trentino,Antonio Barra,0,4.0,0,0,0,0,1,0,0,0,0,0,0,0,0,3,0,0,2.0
+25383,Dolomiti Energia Trentino,Selom Mawugbe,1,28.0,5,1,2,0,0,3,5,3,7,1,2,1,0,3,5,0,-1.0
+25383,Dolomiti Energia Trentino,Isaiah Bigelow,0,15.0,14,3,3,2,4,2,2,1,3,0,1,0,1,4,1,0,5.0
+25383,Dolomiti Energia Trentino,Jordan Bayehe,1,28.0,0,0,1,0,1,0,0,1,4,1,2,0,0,3,0,0,7.0
+25383,Dolomiti Energia Trentino,Mansour Bayo,0,2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.0
+25384,Virtus Costa Bologna,Rasheed Bello,1,20.0,3,0,2,1,3,0,0,1,0,4,0,2,0,1,3,1,-4.0
+25384,Virtus Costa Bologna,Trent Frazier,0,12.0,6,0,0,2,3,0,0,0,0,3,0,0,0,2,0,0,18.0
+25384,Virtus Costa Bologna,Davide Casarin,0,15.0,6,2,3,0,0,2,2,0,1,4,1,0,0,3,2,0,9.0
+25384,Virtus Costa Bologna,Wendell Moore,1,12.0,4,2,3,0,0,0,0,0,1,2,1,1,0,2,0,0,3.0
+25384,Virtus Costa Bologna,Tommaso Baldasso,0,20.0,9,3,4,1,3,0,0,1,1,5,1,0,0,3,1,0,23.0
+25384,Virtus Costa Bologna,Matteo Baiocchi,0,7.0,2,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,-4.0
+25384,Virtus Costa Bologna,Derrick Alston,1,17.0,19,1,1,5,9,2,2,0,1,1,0,0,0,0,1,0,9.0
+25384,Virtus Costa Bologna,Daniel Hackett,0,17.0,6,0,0,2,3,0,0,1,1,4,1,0,0,2,0,0,21.0
+25384,Virtus Costa Bologna,Francesco Ferrari,1,23.0,6,2,3,0,3,2,3,0,2,3,0,1,2,2,2,0,3.0
+25384,Virtus Costa Bologna,Aliou Diarra,0,18.0,16,7,9,0,1,2,2,0,5,0,2,0,0,3,1,0,11.0
+25384,Virtus Costa Bologna,Bo Klintman,0,17.0,18,0,1,6,6,0,0,1,3,4,1,0,0,0,0,1,22.0
+25384,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,22.0,13,6,7,0,0,1,2,1,5,0,1,1,0,3,4,0,14.0
+25384,Longobardi Scafati Basket,Alessandro Lever,0,22.0,3,0,2,1,4,0,0,0,3,2,0,0,1,2,0,0,-18.0
+25384,Longobardi Scafati Basket,Vincenzo Brancaccio,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0
+25384,Longobardi Scafati Basket,Antonio Iannuzzi,0,6.0,0,0,2,0,0,0,0,1,1,1,1,0,0,0,0,0,-7.0
+25384,Longobardi Scafati Basket,Francesco Spinelli,0,18.0,7,2,2,1,3,0,0,0,0,1,1,2,0,1,3,0,-10.0
+25384,Longobardi Scafati Basket,Garrett Nevels,1,35.0,11,0,6,3,7,2,2,2,0,4,2,0,0,3,4,1,-19.0
+25384,Longobardi Scafati Basket,Mezie Offurum,1,30.0,10,4,7,0,2,2,4,3,4,2,2,0,0,1,2,0,-15.0
+25384,Longobardi Scafati Basket,Ze'Rik Onyema,1,31.0,20,9,12,0,0,2,4,2,3,2,1,1,1,3,3,0,-21.0
+25384,Longobardi Scafati Basket,Bruno Mascolo,1,30.0,15,1,5,2,5,7,12,1,3,8,4,2,0,1,8,1,-22.0
+25384,Longobardi Scafati Basket,Brandon Johnson,1,27.0,17,2,3,4,5,1,2,2,3,2,0,0,0,3,2,0,-14.0
+25385,BC Roma,Niccolò Mannion,1,26.0,18,3,7,4,8,0,0,0,3,3,5,1,0,3,4,0,-6.0
+25385,BC Roma,Paul Watson,0,17.0,12,0,0,4,4,0,0,0,2,1,1,0,0,4,1,0,3.0
+25385,BC Roma,Corey Davis,0,26.0,12,2,6,2,4,2,2,2,3,6,1,1,0,3,1,0,-1.0
+25385,BC Roma,Trentyn Flowers,0,2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,-2.0
+25385,BC Roma,Erik Stevenson,1,26.0,15,1,1,4,6,1,1,0,4,1,2,0,0,3,1,0,-8.0
+25385,BC Roma,Gerald Ayayi,0,24.0,7,3,4,0,1,1,3,1,7,1,2,0,0,2,4,0,-3.0
+25385,BC Roma,Arturs Strautins,1,28.0,11,1,1,2,3,3,4,1,0,0,1,0,0,2,2,0,-3.0
+25385,BC Roma,Marko Simonovic,1,20.0,6,2,5,0,0,2,4,0,2,2,2,0,0,4,3,1,-5.0
+25385,BC Roma,Kelly Olynyk,0,21.0,17,4,6,1,5,6,7,2,2,2,1,1,0,4,8,0,-3.0
+25385,BC Roma,Andrea Mezzanotte,1,10.0,0,0,1,0,2,0,0,1,2,1,0,0,0,2,0,0,-2.0
+25385,Umana Reyer Venezia,Octavio Maretto,0,12.0,2,1,2,0,3,0,0,2,0,3,0,0,0,5,1,0,6.0
+25385,Umana Reyer Venezia,Giovanni De Nicolao,0,3.0,2,0,0,0,1,2,2,0,1,1,0,0,0,1,1,0,1.0
+25385,Umana Reyer Venezia,Leonardo Candi,0,23.0,4,1,5,0,1,2,2,1,4,5,1,0,0,3,5,0,-2.0
+25385,Umana Reyer Venezia,Ky Bowman,1,15.0,6,0,1,2,3,0,0,0,1,3,1,1,0,1,0,0,-1.0
+25385,Umana Reyer Venezia,Enoch Boakye,0,23.0,10,5,6,0,1,0,3,3,3,4,3,1,1,2,2,0,-5.0
+25385,Umana Reyer Venezia,Jordan Parks,1,27.0,21,2,2,4,5,5,7,1,1,1,3,3,0,4,2,0,0.0
+25385,Umana Reyer Venezia,Glynn Watson,1,19.0,4,1,1,0,3,2,2,0,3,1,0,1,0,4,2,0,13.0
+25385,Umana Reyer Venezia,Erick Green,0,21.0,10,2,5,2,2,0,0,0,2,0,0,0,0,0,0,0,1.0
+25385,Umana Reyer Venezia,Kyle Wiltjer,1,25.0,32,10,15,1,6,9,10,4,4,2,1,0,0,1,7,0,11.0
+25385,Umana Reyer Venezia,Sasha Grant,0,15.0,2,0,1,0,1,2,2,0,3,0,0,2,0,1,2,0,-5.0
+25385,Umana Reyer Venezia,Amedeo Tessitori,1,17.0,11,4,7,0,1,3,5,3,3,0,1,1,0,3,8,0,11.0
+25386,Tezenis Verona,Federico Poser,0,11.0,2,1,2,0,0,0,0,1,0,0,0,1,0,3,0,0,4.0
+25386,Tezenis Verona,C.J. Massinburg,1,25.0,11,1,2,3,6,0,0,1,4,2,1,1,0,1,1,1,8.0
+25386,Tezenis Verona,Mike Tobey,1,29.0,17,5,5,1,2,4,4,2,8,0,1,0,0,1,3,0,9.0
+25386,Tezenis Verona,Andrea Loro,1,23.0,11,2,3,2,7,1,2,3,3,2,0,0,1,2,2,0,1.0
+25386,Tezenis Verona,Andrew Andrews,1,29.0,18,3,5,1,5,9,11,2,1,6,0,1,0,3,6,0,11.0
+25386,Tezenis Verona,Lorenzo Ambrosin,0,13.0,0,0,0,0,2,0,0,1,0,2,0,1,0,3,0,0,3.0
+25386,Tezenis Verona,Federico Zampini,0,25.0,11,0,0,3,4,2,2,0,1,3,6,0,0,1,3,0,9.0
+25386,Tezenis Verona,Rj Melendez,0,19.0,11,4,5,0,2,3,3,3,8,1,2,0,2,3,2,1,13.0
+25386,Tezenis Verona,Jermaine Samuels,1,26.0,13,3,7,1,5,4,7,0,1,5,0,0,0,2,7,0,7.0
+25386,UNA Hotels Reggio Emilia,Jaylen Barford,1,33.0,9,4,8,0,5,1,2,1,1,1,3,0,0,2,1,1,-14.0
+25386,UNA Hotels Reggio Emilia,Rob Edwards,1,26.0,13,5,9,1,4,0,0,1,3,3,2,0,0,3,1,1,-12.0
+25386,UNA Hotels Reggio Emilia,Jt Thor,0,14.0,5,1,2,1,2,0,0,1,2,0,1,1,1,5,0,1,8.0
+25386,UNA Hotels Reggio Emilia,Riccardo Visconti,0,13.0,2,0,1,0,4,2,2,0,0,0,0,0,0,0,2,0,-7.0
+25386,UNA Hotels Reggio Emilia,Lorenzo Uglietti,1,24.0,4,1,2,0,1,2,3,2,0,4,1,0,0,3,3,0,-9.0
+25386,UNA Hotels Reggio Emilia,Luca Severini,1,28.0,16,0,1,5,8,1,2,1,1,2,1,3,0,3,3,0,-9.0
+25386,UNA Hotels Reggio Emilia,Jaime Echenique,0,19.0,15,6,7,0,0,3,5,1,1,1,1,1,0,1,5,0,-10.0
+25386,UNA Hotels Reggio Emilia,Derek Ogbeide,1,14.0,4,2,3,0,0,0,0,0,2,0,0,0,1,3,0,0,-3.0
+25386,UNA Hotels Reggio Emilia,Speedy Smith,0,29.0,13,1,2,3,6,2,2,0,5,8,2,1,0,4,4,0,-9.0
+25387,Dolomiti Energia Trentino,Darius Brown,1,26.0,7,2,4,0,2,3,6,2,2,10,3,2,0,3,3,1,5.0
+25387,Dolomiti Energia Trentino,Charles Brown,1,27.0,13,2,6,1,4,6,7,0,2,2,4,1,0,1,6,1,1.0
+25387,Dolomiti Energia Trentino,Cheickh Niang,0,18.0,12,4,5,0,3,4,5,0,2,1,3,0,0,4,4,0,-4.0
+25387,Dolomiti Energia Trentino,Quincy Olivari,1,24.0,13,2,6,1,3,6,9,2,2,0,3,1,0,3,5,1,-15.0
+25387,Dolomiti Energia Trentino,Toto Forray,0,17.0,3,0,0,1,4,0,0,0,2,3,0,2,0,2,0,0,6.0
+25387,Dolomiti Energia Trentino,Federico Cattapan,0,4.0,2,1,1,0,0,0,0,0,0,0,1,0,0,1,0,0,11.0
+25387,Dolomiti Energia Trentino,Selom Mawugbe,0,24.0,3,1,2,0,0,1,2,5,1,0,2,0,4,3,5,0,6.0
+25387,Dolomiti Energia Trentino,Isaiah Bigelow,0,22.0,20,4,5,3,6,3,4,2,2,0,0,1,0,2,3,1,15.0
+25387,Dolomiti Energia Trentino,Jordan Bayehe,1,25.0,11,1,2,2,2,3,4,3,4,2,2,1,0,3,4,0,-2.0
+25387,Dolomiti Energia Trentino,Josè Alfred Medina Bouza,1,13.0,3,0,1,1,1,0,0,2,1,0,2,1,1,0,0,0,-13.0
+25387,Openjobmetis Varese,Davide Alviti,1,21.0,9,1,2,1,2,4,5,1,1,3,3,2,0,5,2,1,-4.0
+25387,Openjobmetis Varese,David Duke,1,31.0,14,3,8,0,2,8,9,2,3,4,3,3,1,2,7,2,-1.0
+25387,Openjobmetis Varese,Mauro Villa,0,9.0,2,1,1,0,0,0,0,1,0,1,0,2,0,1,0,0,1.0
+25387,Openjobmetis Varese,Stefan Nikolic,1,20.0,7,3,5,0,0,1,2,1,2,1,0,0,0,5,1,0,5.0
+25387,Openjobmetis Varese,Hunter Hale,1,33.0,29,3,8,6,13,5,7,0,2,3,3,1,0,3,4,0,7.0
+25387,Openjobmetis Varese,Matteo Librizzi,0,15.0,2,0,0,0,3,2,2,0,1,2,2,1,0,4,2,0,-11.0
+25387,Openjobmetis Varese,Nate Renfro,0,16.0,4,1,2,0,0,2,3,0,1,0,3,0,1,3,2,1,-13.0
+25387,Openjobmetis Varese,Ismael Kamagate,1,14.0,6,3,4,0,0,0,2,3,2,0,1,0,2,2,3,0,1.0
+25387,Openjobmetis Varese,Isaiah Roby,0,30.0,12,3,4,2,7,0,0,2,2,1,1,2,0,1,1,0,-5.0
+25387,Openjobmetis Varese,Iris Ikangi,0,11.0,0,0,0,0,1,0,0,0,0,0,0,0,0,5,0,1,9.0
+25388,Bertram Derthona Tortona,Prentiss Hubb,1,18.0,2,0,2,0,5,2,2,1,4,1,2,0,1,2,2,0,-7.0
+25388,Bertram Derthona Tortona,Justin Gorham,1,26.0,12,4,6,0,2,4,9,2,4,1,0,0,0,4,6,0,-1.0
+25388,Bertram Derthona Tortona,Andrea Pecchia,0,12.0,2,1,1,0,0,0,0,1,0,1,1,0,0,3,0,0,-16.0
+25388,Bertram Derthona Tortona,Amar Alibegovic,0,16.0,3,0,0,1,2,0,0,0,2,3,2,0,0,2,0,0,-18.0
+25388,Bertram Derthona Tortona,Giordano Bortolani,0,10.0,1,0,1,0,1,1,2,0,1,1,0,0,0,3,1,0,-14.0
+25388,Bertram Derthona Tortona,Dominik Olejniczak,1,24.0,12,5,7,0,0,2,2,4,4,0,1,0,0,3,4,0,-2.0
+25388,Bertram Derthona Tortona,Dante Maddox,1,31.0,14,1,2,4,8,0,2,1,5,3,3,1,0,3,2,0,1.0
+25388,Bertram Derthona Tortona,Karim Jallow,1,30.0,15,4,8,0,2,7,8,2,3,2,2,0,0,3,9,0,0.0
+25388,Bertram Derthona Tortona,Aljami Durham,0,19.0,7,1,2,1,3,2,2,0,1,2,0,0,0,3,4,0,0.0
+25388,Bertram Derthona Tortona,Paul Eboua,0,14.0,7,1,3,0,1,5,6,0,2,0,0,0,0,2,3,0,-13.0
+25388,Maxima Roma,Miro Bilan,1,28.0,17,5,11,0,1,7,10,3,3,2,0,1,0,2,6,0,-5.0
+25388,Maxima Roma,Aaron Holiday,1,19.0,13,2,3,3,5,0,0,0,2,4,3,1,0,3,5,0,7.0
+25388,Maxima Roma,Hunter Tyson,1,13.0,3,0,0,1,4,0,0,0,4,0,2,1,0,3,0,0,-3.0
+25388,Maxima Roma,Mirza Alibegovic,0,27.0,10,1,2,1,3,5,6,0,1,2,2,0,0,3,3,0,16.0
+25388,Maxima Roma,Brynton Lemar,0,15.0,6,1,3,1,2,1,1,0,1,0,2,0,0,3,2,0,-2.0
+25388,Maxima Roma,Giovanni Veronesi,0,26.0,20,1,1,5,6,3,3,0,3,0,0,0,0,4,3,0,20.0
+25388,Maxima Roma,Xavier Moon,1,19.0,4,2,8,0,1,0,0,0,2,4,0,1,0,4,0,1,4.0
+25388,Maxima Roma,Carl Wheatle,1,21.0,6,0,0,1,2,3,4,3,2,3,0,0,0,2,4,0,-7.0
+25388,Maxima Roma,Gora Camara,0,11.0,3,1,2,0,0,1,4,0,3,0,1,0,0,2,2,0,19.0
+25388,Maxima Roma,John Brown,0,21.0,7,2,3,0,0,3,4,0,1,0,0,1,0,5,3,0,21.0
+25389,Pallacanestro Trieste,Colbey Ross,1,20.0,6,3,7,0,2,0,0,0,1,9,2,0,0,3,2,0,14.0
+25389,Pallacanestro Trieste,Abramo Canka,0,4.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-3.0
+25389,Pallacanestro Trieste,Lodovico Deangeli,0,17.0,10,1,2,2,3,2,2,1,5,0,0,0,0,1,2,0,9.0
+25389,Pallacanestro Trieste,Langston Galloway,1,32.0,19,3,3,4,10,1,1,2,3,4,1,0,1,0,2,0,8.0
+25389,Pallacanestro Trieste,Michele Ruzzier,0,23.0,5,1,3,1,2,0,0,1,0,6,1,0,0,3,2,0,14.0
+25389,Pallacanestro Trieste,Francesco Candussi,0,14.0,10,4,5,0,3,2,4,3,3,0,0,1,0,0,3,0,6.0
+25389,Pallacanestro Trieste,Luka Brajkovic,1,24.0,12,5,8,0,0,2,6,2,1,3,0,0,0,2,3,0,16.0
+25389,Pallacanestro Trieste,Lajae Jones,1,35.0,21,1,6,6,12,1,2,2,11,1,0,4,1,0,3,1,17.0
+25389,Pallacanestro Trieste,Sean Mcdermott,1,31.0,9,3,5,1,5,0,0,3,4,2,3,0,0,1,2,0,19.0
+25389,Acqua S.Bernardo Cantù,Savion Flagg,1,35.0,21,4,9,3,5,4,8,0,3,4,3,3,0,2,5,1,-13.0
+25389,Acqua S.Bernardo Cantù,Hassani Gravett,0,15.0,6,3,4,0,1,0,0,0,1,1,1,1,0,1,1,1,-9.0
+25389,Acqua S.Bernardo Cantù,Leonardo Okeke,0,9.0,0,0,1,0,0,0,0,0,4,0,0,0,0,2,1,0,-3.0
+25389,Acqua S.Bernardo Cantù,Riccardo Moraschini,0,17.0,2,1,2,0,3,0,0,0,3,0,2,0,0,3,1,0,-15.0
+25389,Acqua S.Bernardo Cantù,Chad Brown,1,14.0,3,0,2,0,0,3,4,1,8,0,1,0,1,3,2,0,-2.0
+25389,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,19.0,6,3,4,0,3,0,0,1,4,1,2,0,0,4,0,0,-16.0
+25389,Acqua S.Bernardo Cantù,Davide Moretti,1,21.0,3,0,1,1,5,0,0,0,1,1,1,0,0,1,0,0,-12.0
+25389,Acqua S.Bernardo Cantù,Liam Udom,0,6.0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,-8.0
+25389,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,30.0,20,7,11,2,4,0,0,1,3,1,0,2,0,1,0,0,-10.0
+25389,Acqua S.Bernardo Cantù,Semaj Christon,1,34.0,11,3,9,1,2,2,2,2,0,2,0,0,0,2,1,0,-12.0
+25390,Nutribullet Treviso Basket,Alessandro Cappelletti,0,26.0,21,6,11,2,2,3,3,0,4,6,1,1,0,3,2,1,12.0
+25390,Nutribullet Treviso Basket,Brekkott Chapman,1,31.0,13,4,6,1,3,2,2,4,5,3,2,1,1,2,2,0,12.0
+25390,Nutribullet Treviso Basket,Dewayne Russell,1,33.0,21,6,9,3,7,0,0,1,1,6,2,2,0,2,4,0,12.0
+25390,Nutribullet Treviso Basket,Federico Miaschi,1,24.0,5,2,3,0,2,1,2,0,1,0,1,1,1,3,1,1,16.0
+25390,Nutribullet Treviso Basket,Ike Anigbogu,1,16.0,4,1,2,0,0,2,2,0,3,1,1,0,1,5,3,0,9.0
+25390,Nutribullet Treviso Basket,Gregorio Allinei,0,12.0,6,0,0,2,2,0,0,0,0,0,0,0,0,2,0,0,4.0
+25390,Nutribullet Treviso Basket,Matteo Chillo,0,9.0,3,0,0,0,0,3,4,1,1,0,0,0,0,3,2,0,4.0
+25390,Nutribullet Treviso Basket,Jp Macura,1,25.0,21,6,8,2,8,3,4,1,3,2,1,1,0,2,3,0,4.0
+25390,Nutribullet Treviso Basket,Valentine Chery,0,24.0,8,2,6,0,0,4,6,2,5,0,0,0,0,2,4,0,7.0
+25390,APU Old Wild West Udine,Joseph Mobio,1,15.0,9,3,4,1,1,0,0,1,0,0,0,0,1,4,0,0,-9.0
+25390,APU Old Wild West Udine,Skylar Spencer,0,22.0,5,2,5,0,0,1,2,5,0,2,2,0,1,5,3,1,-3.0
+25390,APU Old Wild West Udine,Zan Sisko,1,31.0,12,5,7,0,3,2,2,0,4,6,5,3,0,1,3,1,-18.0
+25390,APU Old Wild West Udine,Lorenzo Bucarelli,0,9.0,4,2,2,0,0,0,0,0,0,1,0,0,0,1,0,0,2.0
+25390,APU Old Wild West Udine,Eimantas Bendzius,0,25.0,14,1,1,3,9,3,4,2,1,0,0,0,0,1,4,0,-15.0
+25390,APU Old Wild West Udine,Raequan Battle,1,31.0,20,6,9,1,8,5,5,3,2,3,1,0,0,3,6,0,-6.0
+25390,APU Old Wild West Udine,Nick Mcglynn,1,15.0,4,2,6,0,0,0,0,1,3,1,0,0,0,2,1,1,-12.0
+25390,APU Old Wild West Udine,Andrea Calzavara,0,20.0,8,0,1,0,1,8,8,0,1,4,2,0,0,2,5,0,0.0
+25390,APU Old Wild West Udine,Matteo Cavallero,0,4.0,2,1,1,0,1,0,0,0,1,0,1,0,0,1,0,0,11.0
+25390,APU Old Wild West Udine,Denzel Valentine,1,28.0,8,0,2,2,7,2,2,1,6,0,1,1,0,1,2,0,-30.0
+25391,Napoli Basketball,Marco Spissu,0,13.0,3,1,2,0,1,1,2,0,2,3,1,0,0,3,1,0,-5.0
+25391,Napoli Basketball,Zac Seljaas,1,31.0,8,1,2,2,7,0,0,1,2,4,0,0,0,3,2,0,-13.0
+25391,Napoli Basketball,Jeff Dowtin,1,24.0,12,2,4,1,4,5,6,1,2,2,0,0,0,2,4,0,-5.0
+25391,Napoli Basketball,Leonardo Faggian,1,18.0,6,0,1,1,3,3,4,2,1,2,1,1,0,0,2,0,-13.0
+25391,Napoli Basketball,John Petrucelli,0,17.0,5,1,4,1,3,0,0,0,3,4,1,2,0,5,1,1,-4.0
+25391,Napoli Basketball,Assane Sankare,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-3.0
+25391,Napoli Basketball,Jack White,0,28.0,10,3,4,0,0,4,8,2,3,1,1,0,1,2,6,0,-18.0
+25391,Napoli Basketball,Markel Brown,0,25.0,17,1,3,4,6,3,3,3,1,2,3,1,0,5,5,1,-12.0
+25391,Napoli Basketball,Kaleb Tarczewski,1,6.0,3,1,2,0,0,1,2,0,0,0,2,0,1,4,2,1,4.0
+25391,Napoli Basketball,Guglielmo Caruso,0,12.0,8,4,6,0,0,0,0,2,1,0,2,1,0,4,2,0,-3.0
+25391,Napoli Basketball,Jahmi'Us Ramsey,1,23.0,10,3,5,1,5,1,2,0,2,0,3,0,0,3,1,1,-8.0
+25391,Armani Olimpia Milano,R.J. Cole,1,25.0,21,7,11,1,2,4,4,0,2,5,0,1,0,1,3,1,5.0
+25391,Armani Olimpia Milano,Moses Wright,1,21.0,11,2,4,1,1,4,6,2,0,0,4,0,1,3,6,0,9.0
+25391,Armani Olimpia Milano,Ousmane Diop,0,15.0,14,4,4,0,0,6,7,1,4,0,1,0,2,3,8,0,5.0
+25391,Armani Olimpia Milano,Stefano Tonut,0,11.0,3,0,1,1,1,0,0,0,1,1,1,0,0,0,0,0,10.0
+25391,Armani Olimpia Milano,Leandro Bolmaro,0,18.0,11,3,4,1,2,2,3,0,3,1,2,1,0,4,2,0,12.0
+25391,Armani Olimpia Milano,Darius Thompson,0,24.0,3,0,0,1,4,0,0,0,2,6,0,1,0,2,0,0,18.0
+25391,Armani Olimpia Milano,Giampaolo Ricci,0,24.0,8,1,2,2,4,0,0,2,1,2,1,1,0,5,0,0,18.0
+25391,Armani Olimpia Milano,Devon Hall,1,15.0,4,0,2,0,0,4,4,0,1,3,0,0,1,2,2,1,-3.0
+25391,Armani Olimpia Milano,Garrison Mathews,1,28.0,21,0,0,5,8,6,8,0,2,0,0,1,0,3,7,0,9.0
+25391,Armani Olimpia Milano,Alec Peters,1,15.0,2,0,0,0,3,2,2,0,2,0,1,0,0,0,1,0,-5.0
+25391,Armani Olimpia Milano,Nicola Akele,0,4.0,0,0,0,0,0,0,0,0,1,0,0,0,0,3,0,0,2.0
+25397,Longobardi Scafati Basket,Alessandro Lever,0,14.0,8,2,5,1,2,1,2,0,0,2,0,0,1,3,4,0,-1.0
+25397,Longobardi Scafati Basket,Antonio Iannuzzi,0,5.0,0,0,0,0,0,0,0,1,0,0,0,0,0,2,1,0,4.0
+25397,Longobardi Scafati Basket,Charlie Edward Moore,1,34.0,28,4,10,6,7,2,4,0,2,8,3,2,0,2,6,1,9.0
+25397,Longobardi Scafati Basket,Marco Ceron,0,2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-3.0
+25397,Longobardi Scafati Basket,Garrett Nevels,0,24.0,10,1,4,2,3,2,2,0,1,0,1,1,0,2,1,0,0.0
+25397,Longobardi Scafati Basket,Mezie Offurum,1,27.0,20,5,7,1,3,7,9,1,4,2,1,1,0,4,5,0,5.0
+25397,Longobardi Scafati Basket,Ze'Rik Onyema,1,35.0,5,2,8,0,0,1,4,4,9,0,1,3,0,2,4,1,3.0
+25397,Longobardi Scafati Basket,Bruno Mascolo,1,28.0,10,2,8,1,2,3,6,1,4,4,2,0,0,2,4,1,3.0
+25397,Longobardi Scafati Basket,Brandon Johnson,1,31.0,6,0,0,2,6,0,0,0,9,2,2,2,0,2,1,1,10.0
+25397,Dolomiti Energia Trentino,Darius Brown,1,24.0,4,1,3,0,4,2,2,0,2,3,4,1,0,4,2,1,4.0
+25397,Dolomiti Energia Trentino,Charles Brown,1,27.0,16,2,4,4,6,0,0,0,4,3,4,0,0,2,1,0,-19.0
+25397,Dolomiti Energia Trentino,Alessandro Bertini,0,11.0,7,1,1,1,1,2,3,0,0,1,0,0,0,2,2,0,8.0
+25397,Dolomiti Energia Trentino,Cheickh Niang,0,17.0,6,3,6,0,1,0,1,1,0,2,0,0,1,3,2,0,-10.0
+25397,Dolomiti Energia Trentino,Quincy Olivari,1,23.0,18,3,4,3,7,3,3,0,2,2,1,0,0,2,3,0,-8.0
+25397,Dolomiti Energia Trentino,Toto Forray,0,12.0,0,0,3,0,1,0,0,1,3,1,0,0,0,1,1,0,-3.0
+25397,Dolomiti Energia Trentino,Federico Cattapan,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0
+25397,Dolomiti Energia Trentino,Selom Mawugbe,1,19.0,2,0,1,0,0,2,4,0,3,0,0,0,2,3,2,0,0.0
+25397,Dolomiti Energia Trentino,Isaiah Bigelow,0,24.0,14,7,12,0,3,0,2,1,5,1,0,2,1,5,2,0,-15.0
+25397,Dolomiti Energia Trentino,Jordan Bayehe,0,25.0,12,1,4,2,2,4,4,2,7,0,3,1,0,3,4,0,-4.0
+25397,Dolomiti Energia Trentino,Josè Alfred Medina Bouza,1,17.0,2,0,1,0,1,2,2,0,3,1,0,0,0,2,1,0,17.0
+25399,Openjobmetis Varese,Davide Alviti,1,32.0,12,0,1,3,6,3,3,1,2,2,4,4,0,4,4,0,4.0
+25399,Openjobmetis Varese,David Duke,1,32.0,11,2,5,1,7,4,6,0,1,7,2,0,1,4,6,2,12.0
+25399,Openjobmetis Varese,Mauro Villa,0,3.0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,-4.0
+25399,Openjobmetis Varese,Stefan Nikolic,1,34.0,28,7,7,4,4,2,3,2,4,1,2,2,0,1,2,0,11.0
+25399,Openjobmetis Varese,Hunter Hale,1,37.0,22,1,1,5,13,5,6,0,2,7,4,0,0,3,6,0,14.0
+25399,Openjobmetis Varese,Matteo Librizzi,0,18.0,12,1,5,2,5,4,5,2,3,4,2,0,0,4,3,1,-8.0
+25399,Openjobmetis Varese,Nate Renfro,0,24.0,10,3,3,0,0,4,4,1,2,2,2,0,3,3,2,0,15.0
+25399,Openjobmetis Varese,Ismael Kamagate,1,16.0,3,1,2,0,0,1,4,3,3,1,2,0,0,2,2,0,-9.0
+25399,Openjobmetis Varese,Isaiah Roby,0,15.0,2,1,1,0,1,0,0,0,0,2,0,0,0,4,1,0,0.0
+25399,Openjobmetis Varese,Maximilian Ladurner,0,1.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-2.0
+25399,Openjobmetis Varese,Iris Ikangi,0,13.0,10,1,1,2,5,2,2,1,2,0,1,3,0,4,1,0,3.0
+25399,BC Roma,Niccolò Mannion,1,28.0,7,2,4,1,6,0,1,1,1,3,5,0,1,5,4,1,-17.0
+25399,BC Roma,Paul Watson,1,26.0,6,2,3,0,4,2,4,1,0,3,1,1,0,2,2,1,8.0
+25399,BC Roma,Corey Davis,0,33.0,5,0,2,1,5,2,2,2,0,7,1,0,0,2,4,0,-6.0
+25399,BC Roma,Giovanni Emejuru,0,6.0,5,2,2,0,0,1,2,1,0,0,0,0,0,2,1,0,-12.0
+25399,BC Roma,Riccardo Tavernelli,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3.0
+25399,BC Roma,Trentyn Flowers,0,4.0,2,0,1,0,1,2,2,0,1,0,0,0,0,0,1,0,-7.0
+25399,BC Roma,Erik Stevenson,1,27.0,16,6,9,1,7,1,1,2,8,2,0,3,1,4,1,1,5.0
+25399,BC Roma,Gerald Ayayi,0,27.0,15,5,7,1,1,2,2,1,1,1,1,0,0,5,1,0,1.0
+25399,BC Roma,Arturs Strautins,1,31.0,9,2,3,1,3,2,2,0,0,2,4,1,0,3,5,0,-6.0
+25399,BC Roma,Kelly Olynyk,1,39.0,38,11,12,3,5,7,7,4,8,4,5,2,1,4,9,1,5.0
+25399,BC Roma,Andrea Mezzanotte,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3.0
+25392,Armani Olimpia Milano,Jason Burnell,1,33.0,16,2,4,3,8,3,3,2,0,1,0,2,1,1,2,0,4.0
+25392,Armani Olimpia Milano,R.J. Cole,1,31.0,19,4,13,1,1,8,8,2,1,6,1,3,0,3,5,2,2.0
+25392,Armani Olimpia Milano,Moses Wright,1,23.0,15,7,11,0,1,1,3,1,3,0,3,0,1,5,7,0,18.0
+25392,Armani Olimpia Milano,Ousmane Diop,0,15.0,7,3,4,0,0,1,1,0,2,0,1,0,0,5,3,0,-12.0
+25392,Armani Olimpia Milano,Stefano Tonut,0,7.0,0,0,1,0,1,0,0,1,2,0,0,0,0,0,0,0,-2.0
+25392,Armani Olimpia Milano,Leandro Bolmaro,1,31.0,13,3,8,2,4,1,2,1,4,3,1,2,0,4,1,1,6.0
+25392,Armani Olimpia Milano,Darius Thompson,0,17.0,5,0,0,1,3,2,2,1,1,2,3,0,0,4,2,0,-16.0
+25392,Armani Olimpia Milano,Giampaolo Ricci,0,13.0,3,0,1,1,2,0,0,1,1,0,0,0,0,5,0,0,-11.0
+25392,Armani Olimpia Milano,Devon Hall,1,31.0,8,0,2,1,2,5,5,0,4,3,0,0,0,2,3,1,2.0
+25392,Armani Olimpia Milano,Marko Guduric,0,21.0,8,1,1,1,2,3,4,0,1,2,2,0,0,3,2,0,-5.0
+25392,Armani Olimpia Milano,Nicola Akele,0,3.0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,-6.0
+25392,Virtus Costa Bologna,Trent Frazier,0,27.0,17,1,4,3,8,6,6,2,0,2,3,2,0,3,5,0,10.0
+25392,Virtus Costa Bologna,Marcus Carr,1,30.0,13,2,6,2,8,3,4,1,4,10,5,0,0,2,6,0,10.0
+25392,Virtus Costa Bologna,Davide Casarin,0,7.0,0,0,1,0,0,0,0,3,1,0,1,0,0,1,0,1,-6.0
+25392,Virtus Costa Bologna,Wendell Moore,1,30.0,27,7,8,2,4,7,7,1,1,1,3,0,0,0,5,0,3.0
+25392,Virtus Costa Bologna,Kessler Edwards,1,27.0,10,0,1,2,5,4,4,3,2,0,1,2,2,2,3,1,-10.0
+25392,Virtus Costa Bologna,Tommaso Baldasso,0,11.0,2,1,3,0,1,0,0,0,1,0,1,0,0,4,0,0,3.0
+25392,Virtus Costa Bologna,Daniel Hackett,0,23.0,5,1,2,1,2,0,0,2,3,1,1,1,0,3,2,0,-13.0
+25392,Virtus Costa Bologna,Francesco Ferrari,1,13.0,5,2,3,0,0,1,1,0,2,0,0,0,0,0,2,0,5.0
+25392,Virtus Costa Bologna,Aliou Diarra,0,11.0,6,2,2,0,1,2,2,0,2,0,0,0,2,5,3,0,6.0
+25392,Virtus Costa Bologna,Bo Klintman,0,23.0,3,1,3,0,4,1,2,4,1,3,1,0,0,4,1,0,24.0
+25392,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,23.0,10,3,7,0,0,4,7,4,8,0,0,1,0,2,4,0,-12.0
+25393,Bertram Derthona Tortona,Prentiss Hubb,0,28.0,15,1,4,3,10,4,4,1,0,6,2,2,0,1,4,0,-4.0
+25393,Bertram Derthona Tortona,Justin Gorham,1,11.0,7,3,5,0,0,1,1,3,2,1,2,1,0,4,3,1,7.0
+25393,Bertram Derthona Tortona,Andrea Pecchia,0,21.0,0,0,0,0,1,0,0,2,0,1,0,1,0,1,0,0,-6.0
+25393,Bertram Derthona Tortona,Amar Alibegovic,0,16.0,5,2,3,0,2,1,1,0,2,1,1,0,0,0,1,0,-18.0
+25393,Bertram Derthona Tortona,Giordano Bortolani,0,28.0,23,4,7,2,7,9,9,0,1,1,0,0,0,1,5,1,-8.0
+25393,Bertram Derthona Tortona,Dominik Olejniczak,1,26.0,11,4,7,0,0,3,3,3,5,1,1,0,1,3,3,1,11.0
+25393,Bertram Derthona Tortona,Dante Maddox,1,16.0,3,0,2,0,1,3,5,1,1,3,1,0,0,3,2,1,2.0
+25393,Bertram Derthona Tortona,Karim Jallow,1,28.0,12,1,3,0,0,10,13,1,6,2,0,0,0,3,8,1,17.0
+25393,Bertram Derthona Tortona,Aljami Durham,1,12.0,6,0,0,2,4,0,0,0,0,1,0,0,2,4,0,0,2.0
+25393,Bertram Derthona Tortona,Paul Eboua,0,14.0,8,1,2,0,0,6,8,1,0,0,2,0,0,3,4,0,-13.0
+25393,Napoli Basketball,Marco Spissu,0,20.0,11,0,2,3,5,2,2,0,2,9,1,0,0,3,2,0,11.0
+25393,Napoli Basketball,Zac Seljaas,1,28.0,9,0,1,3,4,0,0,0,2,0,1,0,0,4,1,0,-2.0
+25393,Napoli Basketball,Jeff Dowtin,1,22.0,10,2,5,2,6,0,0,0,2,5,0,0,0,2,2,1,-11.0
+25393,Napoli Basketball,Leonardo Faggian,1,6.0,2,0,1,0,1,2,2,0,0,1,0,1,0,1,1,0,-7.0
+25393,Napoli Basketball,John Petrucelli,1,21.0,10,5,6,0,0,0,0,0,0,0,1,0,1,4,1,1,-6.0
+25393,Napoli Basketball,Assane Sankare,0,2.0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,-4.0
+25393,Napoli Basketball,Jack White,0,23.0,10,3,5,1,2,1,2,2,1,0,0,0,0,1,4,1,5.0
+25393,Napoli Basketball,Markel Brown,0,28.0,12,2,2,1,3,5,5,1,6,4,0,1,4,2,4,0,15.0
+25393,Napoli Basketball,Kaleb Tarczewski,1,15.0,2,1,2,0,0,0,0,3,1,0,0,0,0,2,2,0,-4.0
+25393,Napoli Basketball,Guglielmo Caruso,0,12.0,13,5,5,0,0,3,4,0,1,0,3,1,0,5,3,0,9.0
+25393,Napoli Basketball,Jahmi'Us Ramsey,0,23.0,13,1,7,3,5,2,2,0,1,2,1,1,0,5,3,0,4.0
+25394,Pallacanestro Trieste,Colbey Ross,1,27.0,27,6,10,2,6,9,11,1,4,7,2,1,0,2,11,0,11.0
+25394,Pallacanestro Trieste,Lodovico Deangeli,0,26.0,7,1,4,1,2,2,5,2,4,2,1,0,0,3,5,1,8.0
+25394,Pallacanestro Trieste,Langston Galloway,1,29.0,16,2,3,4,8,0,0,2,1,4,1,1,0,5,0,0,7.0
+25394,Pallacanestro Trieste,Michele Ruzzier,0,20.0,6,2,3,0,1,2,4,0,1,2,3,2,0,4,3,1,-4.0
+25394,Pallacanestro Trieste,Francesco Candussi,0,17.0,9,1,3,1,2,4,6,1,1,0,0,1,0,2,4,1,-4.0
+25394,Pallacanestro Trieste,Luka Brajkovic,1,20.0,10,4,4,0,0,2,6,2,3,0,4,0,0,4,3,0,7.0
+25394,Pallacanestro Trieste,Lajae Jones,1,25.0,10,0,3,2,4,4,4,1,8,3,0,1,1,5,3,1,13.0
+25394,Pallacanestro Trieste,Sean Mcdermott,1,33.0,23,4,5,4,5,3,4,1,1,0,0,0,1,4,2,0,10.0
+25394,Pallacanestro Trieste,Davide Paiano,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-3.0
+25394,Tezenis Verona,Federico Poser,0,13.0,0,0,1,0,0,0,0,0,0,0,0,0,0,4,1,0,6.0
+25394,Tezenis Verona,Mike Tobey,1,25.0,16,6,6,0,2,4,6,3,5,1,1,0,0,4,6,0,-15.0
+25394,Tezenis Verona,Andrea Loro,1,23.0,12,1,1,3,6,1,2,3,4,1,1,0,2,5,2,0,-6.0
+25394,Tezenis Verona,Andrew Andrews,1,30.0,19,4,7,2,9,5,7,4,0,1,3,1,1,4,7,2,-8.0
+25394,Tezenis Verona,Lorenzo Ambrosin,1,21.0,9,2,3,1,6,2,2,0,5,2,0,2,0,1,2,0,3.0
+25394,Tezenis Verona,Federico Zampini,0,33.0,12,3,4,1,3,3,6,0,1,9,3,1,0,3,3,0,-11.0
+25394,Tezenis Verona,Rj Melendez,0,16.0,8,2,3,1,3,1,2,0,2,2,0,0,1,5,1,0,-4.0
+25394,Tezenis Verona,Milan Barbitch,0,12.0,5,1,2,0,0,3,3,0,0,0,1,0,0,2,2,0,-2.0
+25394,Tezenis Verona,Jermaine Samuels,1,27.0,18,6,9,1,6,3,4,3,4,1,3,0,0,4,5,0,-8.0
+25395,Umana Reyer Venezia,Octavio Maretto,0,13.0,8,1,3,2,5,0,0,0,1,0,0,0,0,1,2,0,5.0
+25395,Umana Reyer Venezia,Giovanni De Nicolao,0,8.0,2,1,2,0,1,0,0,0,0,1,0,0,0,1,0,0,-5.0
+25395,Umana Reyer Venezia,Leonardo Candi,0,29.0,10,2,2,2,4,0,0,0,2,3,2,0,0,2,1,0,8.0
+25395,Umana Reyer Venezia,Ky Bowman,1,35.0,18,5,8,2,3,2,4,1,6,2,3,1,1,4,3,0,-21.0
+25395,Umana Reyer Venezia,Enoch Boakye,0,12.0,1,0,0,0,0,1,2,0,1,0,1,0,0,4,1,0,-3.0
+25395,Umana Reyer Venezia,Louis Olinde,1,17.0,2,1,4,0,4,0,0,2,3,2,3,0,1,5,2,0,4.0
+25395,Umana Reyer Venezia,Jordan Parks,1,31.0,19,5,8,2,7,3,3,1,6,3,2,2,0,1,4,0,-30.0
+25395,Umana Reyer Venezia,Glynn Watson,1,23.0,9,1,3,1,6,4,4,2,2,2,2,3,0,4,2,0,-4.0
+25395,Umana Reyer Venezia,Erick Green,0,16.0,11,4,6,1,2,0,0,0,0,1,0,0,1,3,0,0,6.0
+25395,Umana Reyer Venezia,Sasha Grant,0,15.0,0,0,1,0,0,0,0,1,3,1,1,0,1,3,0,0,-6.0
+25395,Umana Reyer Venezia,Amedeo Tessitori,1,26.0,9,3,7,0,2,3,5,4,3,3,1,0,2,5,6,0,6.0
+25395,Nutribullet Treviso Basket,Alessandro Cappelletti,0,29.0,16,4,8,1,5,5,9,0,4,5,3,2,0,2,5,0,6.0
+25395,Nutribullet Treviso Basket,Brekkott Chapman,1,25.0,10,3,7,0,1,4,6,8,7,2,0,0,0,4,3,0,17.0
+25395,Nutribullet Treviso Basket,Dewayne Russell,1,40.0,19,3,10,1,5,10,12,0,5,6,2,0,0,3,8,1,13.0
+25395,Nutribullet Treviso Basket,Federico Miaschi,1,14.0,2,0,2,0,1,2,3,1,1,0,1,0,0,1,1,0,3.0
+25395,Nutribullet Treviso Basket,Ike Anigbogu,1,19.0,10,5,6,0,0,0,2,1,1,1,2,0,0,3,3,1,1.0
+25395,Nutribullet Treviso Basket,Matteo Chillo,0,19.0,3,0,0,1,2,0,0,0,2,0,0,1,0,1,2,0,-9.0
+25395,Nutribullet Treviso Basket,Jeremy Senglin,0,16.0,9,1,2,2,3,1,2,0,0,0,1,0,0,0,1,0,-7.0
+25395,Nutribullet Treviso Basket,Jp Macura,1,37.0,19,2,6,4,9,3,4,2,4,2,1,1,0,4,3,3,9.0
+25395,Nutribullet Treviso Basket,Valentine Chery,0,26.0,9,2,5,0,0,5,8,2,4,2,2,1,0,3,7,1,7.0
+25396,Maxima Roma,Miro Bilan,1,18.0,4,1,2,0,0,2,4,0,6,0,0,0,0,4,3,0,0.0
+25396,Maxima Roma,Aaron Holiday,0,19.0,10,2,2,1,3,3,5,0,2,4,3,2,0,3,6,0,1.0
+25396,Maxima Roma,Hunter Tyson,1,29.0,10,2,3,2,5,0,0,1,5,1,0,0,0,2,1,1,12.0
+25396,Maxima Roma,Mirza Alibegovic,0,22.0,11,2,2,2,5,1,2,0,1,2,1,0,0,1,1,0,-8.0
+25396,Maxima Roma,Brynton Lemar,0,13.0,2,1,2,0,3,0,0,0,3,0,1,0,0,2,1,1,-17.0
+25396,Maxima Roma,Giovanni Veronesi,1,19.0,6,1,1,1,3,1,4,0,1,2,0,0,0,3,2,0,14.0
+25396,Maxima Roma,Xavier Moon,1,24.0,14,3,7,1,1,5,6,0,6,4,3,0,0,1,6,1,11.0
+25396,Maxima Roma,Federico Bonacini,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.0
+25396,Maxima Roma,Carl Wheatle,1,26.0,13,3,3,1,5,4,4,0,2,2,1,2,0,1,3,0,9.0
+25396,Maxima Roma,Gora Camara,0,3.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.0
+25396,Maxima Roma,John Brown,0,26.0,11,4,10,0,0,3,3,5,1,2,0,2,0,1,4,0,8.0
+25396,APU Old Wild West Udine,Joseph Mobio,1,28.0,5,1,2,1,7,0,0,4,6,2,1,1,1,4,1,0,-6.0
+25396,APU Old Wild West Udine,Skylar Spencer,0,25.0,6,2,2,0,0,2,2,3,2,1,0,0,1,2,1,0,-1.0
+25396,APU Old Wild West Udine,Zan Sisko,1,28.0,13,5,6,1,4,0,0,2,4,3,2,1,0,1,1,0,2.0
+25396,APU Old Wild West Udine,Lorenzo Bucarelli,0,18.0,10,1,2,2,4,2,4,2,1,2,2,0,0,2,2,0,-7.0
+25396,APU Old Wild West Udine,Eimantas Bendzius,0,11.0,4,1,3,0,4,2,2,0,3,0,0,0,0,1,1,0,0.0
+25396,APU Old Wild West Udine,Raequan Battle,1,23.0,9,0,4,1,6,6,6,1,1,1,2,0,0,5,3,0,5.0
+25396,APU Old Wild West Udine,Nick Mcglynn,1,15.0,6,3,3,0,1,0,0,2,3,0,1,1,1,3,1,0,-5.0
+25396,APU Old Wild West Udine,Andrea Calzavara,0,11.0,6,2,2,0,3,2,4,1,1,2,1,0,0,4,6,0,-8.0
+25396,APU Old Wild West Udine,Matteo Cavallero,0,9.0,8,2,2,0,1,4,4,0,1,0,0,1,0,3,2,0,1.0
+25396,APU Old Wild West Udine,Denzel Valentine,1,32.0,8,4,7,0,10,0,0,2,4,2,1,0,0,2,0,0,-11.0
+25398,UNA Hotels Reggio Emilia,Jaylen Barford,0,23.0,17,3,7,2,7,5,7,2,4,1,0,0,0,1,3,0,15.0
+25398,UNA Hotels Reggio Emilia,Rob Edwards,1,34.0,14,3,9,2,5,2,2,2,4,2,3,0,0,3,3,1,23.0
+25398,UNA Hotels Reggio Emilia,Jt Thor,1,13.0,2,1,1,0,2,0,0,0,1,0,0,0,0,2,0,0,0.0
+25398,UNA Hotels Reggio Emilia,Tomas Woldetensae,0,19.0,8,1,1,2,4,0,0,2,2,1,1,2,0,0,0,0,9.0
+25398,UNA Hotels Reggio Emilia,Riccardo Visconti,1,22.0,13,1,2,3,7,2,2,0,1,2,1,3,0,3,2,0,14.0
+25398,UNA Hotels Reggio Emilia,Lorenzo Uglietti,0,17.0,4,1,4,0,0,2,4,2,2,5,0,2,0,4,3,0,0.0
+25398,UNA Hotels Reggio Emilia,Luca Severini,0,20.0,6,0,0,2,3,0,0,0,3,1,1,1,0,3,5,0,17.0
+25398,UNA Hotels Reggio Emilia,Jaime Echenique,1,21.0,17,8,14,0,0,1,3,2,6,0,3,1,1,4,3,1,33.0
+25398,UNA Hotels Reggio Emilia,Derek Ogbeide,0,19.0,0,0,2,0,0,0,0,1,3,1,3,0,1,4,1,0,-12.0
+25398,UNA Hotels Reggio Emilia,Speedy Smith,1,12.0,0,0,1,0,0,0,0,0,0,6,0,2,0,1,0,1,6.0
+25398,Acqua S.Bernardo Cantù,Savion Flagg,1,33.0,13,2,8,2,4,3,9,0,2,3,3,1,0,0,6,0,-11.0
+25398,Acqua S.Bernardo Cantù,Hassani Gravett,1,22.0,4,2,3,0,5,0,0,0,4,1,4,1,0,3,3,0,-12.0
+25398,Acqua S.Bernardo Cantù,Leonardo Okeke,0,20.0,5,2,4,0,0,1,2,3,4,1,0,1,1,1,1,1,-9.0
+25398,Acqua S.Bernardo Cantù,Riccardo Moraschini,0,21.0,2,1,3,0,3,0,0,0,5,1,2,1,1,2,2,0,-20.0
+25398,Acqua S.Bernardo Cantù,Chad Brown,1,14.0,4,2,2,0,0,0,0,3,2,0,0,0,0,3,0,0,-4.0
+25398,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,14.0,5,1,2,1,2,0,0,2,6,0,2,0,0,5,1,0,-19.0
+25398,Acqua S.Bernardo Cantù,Davide Moretti,0,14.0,3,0,1,0,3,3,4,0,0,1,1,0,0,1,3,0,-6.0
+25398,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,27.0,16,4,8,2,5,2,2,2,5,2,1,0,0,5,5,0,-8.0
+25398,Acqua S.Bernardo Cantù,Semaj Christon,1,35.0,8,4,8,0,3,0,2,2,0,3,6,1,1,1,4,1,-16.0
+25401,BC Roma,Niccolò Mannion,1,29.0,19,5,7,2,5,3,3,0,2,6,2,2,0,3,5,0,19.0
+25401,BC Roma,Paul Watson,1,22.0,13,2,2,3,6,0,0,1,3,0,1,1,1,2,1,0,-7.0
+25401,BC Roma,Corey Davis,0,27.0,16,2,3,4,9,0,0,0,1,5,1,1,0,0,2,0,10.0
+25401,BC Roma,Trentyn Flowers,1,12.0,6,1,1,0,0,4,4,0,1,0,0,1,1,2,3,0,2.0
+25401,BC Roma,Erik Stevenson,1,22.0,11,4,4,1,3,0,0,0,1,7,0,1,1,2,0,0,0.0
+25401,BC Roma,Gerald Ayayi,0,20.0,2,1,2,0,1,0,2,0,2,5,1,2,0,3,3,1,15.0
+25401,BC Roma,Arturs Strautins,0,24.0,11,0,0,3,4,2,2,0,2,1,2,0,0,4,2,0,12.0
+25401,BC Roma,Marko Simonovic,0,15.0,7,3,7,0,1,1,2,1,5,1,1,0,0,3,1,0,-9.0
+25401,BC Roma,Kelly Olynyk,1,24.0,16,5,9,0,1,6,6,1,7,1,1,4,1,4,5,0,24.0
+25401,BC Roma,Andrea Mezzanotte,0,5.0,2,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,-1.0
+25401,Longobardi Scafati Basket,Alessandro Lever,0,14.0,5,1,2,1,6,0,0,1,1,1,0,0,0,3,0,0,6.0
+25401,Longobardi Scafati Basket,Charlie Edward Moore,1,35.0,22,5,6,2,4,6,9,1,1,5,5,3,0,2,7,0,-13.0
+25401,Longobardi Scafati Basket,Marco Ceron,0,2.0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,-2.0
+25401,Longobardi Scafati Basket,Mezie Offurum,1,38.0,20,5,10,1,3,7,10,3,4,2,1,1,0,4,7,2,-11.0
+25401,Longobardi Scafati Basket,Rodney Mcgruder,0,15.0,4,1,3,0,1,2,2,3,0,0,2,0,0,4,2,0,-16.0
+25401,Longobardi Scafati Basket,Ze'Rik Onyema,1,22.0,11,5,7,0,1,1,2,0,3,1,3,0,0,4,1,1,-12.0
+25401,Longobardi Scafati Basket,Bruno Mascolo,1,36.0,16,5,9,2,3,0,2,2,4,5,1,0,1,1,1,1,-11.0
+25401,Longobardi Scafati Basket,Brandon Johnson,1,38.0,12,0,4,3,5,3,4,2,7,4,5,1,0,2,3,0,-6.0
+25402,Tezenis Verona,Federico Poser,0,8.0,0,0,0,0,0,0,0,0,1,0,2,1,0,3,0,0,-10.0
+25402,Tezenis Verona,Mike Tobey,1,29.0,27,11,12,1,3,2,2,10,5,3,3,0,1,3,2,1,0.0
+25402,Tezenis Verona,Andrea Loro,1,26.0,13,4,6,1,5,2,2,0,2,2,2,1,0,2,1,0,3.0
+25402,Tezenis Verona,Andrew Andrews,1,30.0,6,1,5,0,3,4,4,0,2,8,3,0,1,4,3,0,-12.0
+25402,Tezenis Verona,Lorenzo Ambrosin,0,14.0,3,0,0,1,1,0,0,0,0,0,1,0,1,2,2,0,-15.0
+25402,Tezenis Verona,Federico Zampini,1,33.0,7,0,1,1,5,4,5,1,3,1,2,0,1,1,6,0,-6.0
+25402,Tezenis Verona,Izaiah Brockington,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.0
+25402,Tezenis Verona,Rj Melendez,0,29.0,14,5,6,0,2,4,5,2,3,4,2,6,0,3,6,0,0.0
+25402,Tezenis Verona,Milan Barbitch,0,12.0,3,1,2,0,1,1,3,0,0,1,2,2,0,0,5,0,-10.0
+25402,Tezenis Verona,Jermaine Samuels,1,18.0,15,3,6,1,2,6,7,0,2,1,3,0,0,5,4,1,-7.0
+25402,Openjobmetis Varese,Davide Alviti,1,26.0,13,1,1,2,5,5,5,0,4,3,1,1,0,2,2,0,-1.0
+25402,Openjobmetis Varese,David Duke,1,29.0,18,4,8,3,6,1,2,2,3,5,5,0,0,3,5,1,3.0
+25402,Openjobmetis Varese,Stefan Nikolic,1,20.0,5,1,6,1,1,0,0,3,0,0,2,3,0,3,1,1,6.0
+25402,Openjobmetis Varese,Hunter Hale,1,34.0,19,4,8,1,9,8,8,0,1,6,4,2,0,4,5,2,6.0
+25402,Openjobmetis Varese,Matteo Librizzi,0,17.0,12,2,2,2,5,2,4,0,1,2,1,1,0,5,4,0,13.0
+25402,Openjobmetis Varese,Nate Renfro,0,13.0,4,2,2,0,0,0,2,0,1,2,0,0,0,3,1,0,2.0
+25402,Openjobmetis Varese,Ismael Kamagate,1,26.0,14,5,8,0,0,4,4,4,4,0,2,0,1,2,3,0,8.0
+25402,Openjobmetis Varese,Isaiah Roby,0,20.0,8,1,1,2,2,0,0,0,3,0,0,1,1,5,0,0,9.0
+25402,Openjobmetis Varese,Maximilian Ladurner,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0
+25402,Openjobmetis Varese,Iris Ikangi,0,14.0,6,0,0,2,3,0,0,0,1,1,0,0,0,2,1,0,8.0
+25404,Nutribullet Treviso Basket,Alessandro Cappelletti,0,24.0,15,4,8,1,3,4,4,0,2,4,2,1,0,1,3,0,1.0
+25404,Nutribullet Treviso Basket,Brekkott Chapman,1,24.0,7,1,4,1,1,2,4,3,7,3,0,2,0,1,3,2,13.0
+25404,Nutribullet Treviso Basket,Dewayne Russell,1,25.0,18,3,9,2,6,6,7,0,3,3,2,0,0,4,7,2,15.0
+25404,Nutribullet Treviso Basket,Federico Miaschi,1,18.0,4,2,3,0,4,0,0,1,0,1,0,1,0,2,1,0,9.0
+25404,Nutribullet Treviso Basket,Ike Anigbogu,1,22.0,8,3,5,0,0,2,2,1,4,1,2,0,1,4,1,0,15.0
+25404,Nutribullet Treviso Basket,Gregorio Allinei,0,10.0,3,0,0,1,1,0,0,0,1,0,1,0,0,2,0,0,-2.0
+25404,Nutribullet Treviso Basket,Matteo Chillo,0,16.0,3,0,0,0,1,3,4,1,5,0,0,1,0,2,3,0,4.0
+25404,Nutribullet Treviso Basket,Jeremy Senglin,0,16.0,3,0,2,1,3,0,0,0,2,0,0,0,0,3,1,0,5.0
+25404,Nutribullet Treviso Basket,Jp Macura,1,28.0,20,1,3,4,11,6,7,1,3,1,1,3,2,1,3,1,11.0
+25404,Nutribullet Treviso Basket,Valentine Chery,0,17.0,0,0,1,0,0,0,2,2,2,0,3,0,0,5,1,0,-6.0
+25404,UNA Hotels Reggio Emilia,Jaylen Barford,0,30.0,9,2,10,1,7,2,2,2,4,2,1,1,0,1,2,1,0.0
+25404,UNA Hotels Reggio Emilia,Rob Edwards,1,33.0,10,2,5,0,4,6,9,1,2,6,3,0,0,5,7,1,-11.0
+25404,UNA Hotels Reggio Emilia,Jt Thor,0,21.0,11,4,6,1,5,0,2,3,2,1,3,0,1,2,1,0,-8.0
+25404,UNA Hotels Reggio Emilia,Tomas Woldetensae,0,11.0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,-3.0
+25404,UNA Hotels Reggio Emilia,Riccardo Visconti,1,26.0,14,3,5,0,8,8,8,3,4,2,2,2,0,4,6,0,-6.0
+25404,UNA Hotels Reggio Emilia,Lorenzo Uglietti,1,19.0,3,0,2,1,1,0,2,3,1,1,2,0,0,4,4,0,-18.0
+25404,UNA Hotels Reggio Emilia,Luca Severini,1,21.0,8,1,1,2,6,0,0,4,5,0,1,0,1,1,0,0,-6.0
+25404,UNA Hotels Reggio Emilia,Jaime Echenique,0,19.0,6,3,6,0,0,0,2,2,5,2,1,0,2,4,2,1,-12.0
+25404,UNA Hotels Reggio Emilia,Derek Ogbeide,1,20.0,7,3,4,0,0,1,2,1,7,0,2,1,1,2,2,0,-1.0
+25405,Napoli Basketball,Marco Spissu,0,27.0,5,1,1,1,4,0,0,0,0,7,3,1,0,5,1,1,5.0
+25405,Napoli Basketball,Zac Seljaas,1,24.0,9,1,2,2,3,1,2,1,7,3,0,1,0,2,3,0,23.0
+25405,Napoli Basketball,Jeff Dowtin,1,25.0,10,5,8,0,2,0,2,1,1,3,1,0,0,2,2,0,28.0
+25405,Napoli Basketball,Leonardo Faggian,1,15.0,5,1,2,1,1,0,0,0,0,1,2,0,0,3,0,0,5.0
+25405,Napoli Basketball,John Petrucelli,0,18.0,5,0,1,1,2,2,2,1,3,5,2,0,0,4,3,0,11.0
+25405,Napoli Basketball,Assane Sankare,0,7.0,0,0,0,0,1,0,0,1,2,0,0,0,0,2,0,0,-9.0
+25405,Napoli Basketball,Jack White,0,21.0,14,4,4,1,2,3,5,2,3,0,1,0,0,2,4,0,12.0
+25405,Napoli Basketball,Kaleb Tarczewski,1,8.0,0,0,2,0,0,0,0,1,2,0,1,0,0,4,0,0,-3.0
+25405,Napoli Basketball,Guglielmo Caruso,0,20.0,17,7,7,0,0,3,6,1,1,0,2,1,2,3,5,0,-3.0
+25405,Napoli Basketball,Leonardo Totè,0,8.0,6,1,2,0,1,4,6,0,0,2,0,1,1,4,3,0,13.0
+25405,Napoli Basketball,Jahmi'Us Ramsey,1,27.0,28,4,6,4,6,8,8,0,3,3,1,0,0,2,6,0,8.0
+25405,Umana Reyer Venezia,Octavio Maretto,0,17.0,3,0,1,1,2,0,0,0,0,2,1,0,0,1,0,1,3.0
+25405,Umana Reyer Venezia,Giovanni De Nicolao,0,10.0,9,2,3,1,2,2,2,0,0,1,1,1,0,3,2,0,-2.0
+25405,Umana Reyer Venezia,Leonardo Candi,0,20.0,7,0,1,1,2,4,4,0,0,2,1,1,1,1,3,0,-10.0
+25405,Umana Reyer Venezia,Ky Bowman,1,18.0,1,0,0,0,3,1,2,0,3,0,0,1,0,3,1,0,-19.0
+25405,Umana Reyer Venezia,Enoch Boakye,0,12.0,4,2,3,0,0,0,0,1,4,0,3,0,0,2,0,0,-8.0
+25405,Umana Reyer Venezia,Louis Olinde,1,25.0,12,3,8,0,1,6,7,4,2,0,1,2,0,3,7,2,-9.0
+25405,Umana Reyer Venezia,Jordan Parks,1,27.0,10,2,3,0,6,6,6,1,2,2,2,1,0,3,4,0,-16.0
+25405,Umana Reyer Venezia,Glynn Watson,1,24.0,15,2,3,2,4,5,5,0,0,0,0,0,0,3,4,0,1.0
+25405,Umana Reyer Venezia,Erick Green,0,14.0,5,1,2,0,2,3,3,0,2,0,1,0,0,2,3,0,-15.0
+25405,Umana Reyer Venezia,Sasha Grant,0,14.0,1,0,1,0,0,1,2,0,0,2,1,0,0,2,1,0,1.0
+25405,Umana Reyer Venezia,Amedeo Tessitori,1,19.0,14,4,7,0,1,6,8,2,3,1,3,0,0,4,8,0,-16.0
+25403,Dolomiti Energia Trentino,Darius Brown,1,23.0,3,0,3,1,6,0,0,1,2,5,3,0,0,2,1,1,-12.0
+25403,Dolomiti Energia Trentino,Charles Brown,1,19.0,6,2,4,0,3,2,2,0,6,0,5,1,0,1,1,0,-12.0
+25403,Dolomiti Energia Trentino,Alessandro Bertini,0,20.0,1,0,1,0,5,1,2,1,3,0,1,0,0,3,4,0,-7.0
+25403,Dolomiti Energia Trentino,Cheickh Niang,0,20.0,7,2,3,1,3,0,0,0,2,1,2,1,0,3,1,0,-16.0
+25403,Dolomiti Energia Trentino,Quincy Olivari,1,29.0,12,1,5,2,8,4,5,0,3,4,2,0,1,0,3,0,-15.0
+25403,Dolomiti Energia Trentino,Toto Forray,0,9.0,2,1,2,0,2,0,0,1,0,1,0,0,0,0,0,0,-16.0
+25403,Dolomiti Energia Trentino,Selom Mawugbe,0,23.0,8,3,3,0,0,2,2,6,1,1,1,1,0,4,2,0,-8.0
+25403,Dolomiti Energia Trentino,Isaiah Bigelow,0,27.0,15,2,4,3,7,2,2,0,5,3,1,0,0,3,2,0,-20.0
+25403,Dolomiti Energia Trentino,Jordan Bayehe,1,18.0,5,1,2,0,2,3,4,0,3,0,0,0,0,3,3,0,-20.0
+25403,Dolomiti Energia Trentino,Josè Alfred Medina Bouza,1,12.0,3,0,0,1,2,0,0,0,1,0,0,1,2,3,1,0,-4.0
+25403,Maxima Roma,Miro Bilan,1,20.0,6,3,9,0,1,0,0,3,2,2,1,1,0,3,1,0,1.0
+25403,Maxima Roma,Aaron Holiday,1,29.0,28,3,6,6,11,4,4,1,2,6,0,2,1,3,5,0,30.0
+25403,Maxima Roma,Hunter Tyson,1,18.0,5,2,3,0,4,1,2,1,1,0,2,0,0,2,4,0,-1.0
+25403,Maxima Roma,Mirza Alibegovic,0,20.0,18,3,3,4,8,0,0,0,3,2,1,0,0,1,0,0,19.0
+25403,Maxima Roma,Francesco Carnevale,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,-2.0
+25403,Maxima Roma,Giovanni Veronesi,0,25.0,9,0,0,3,7,0,0,1,5,1,1,2,0,2,1,0,21.0
+25403,Maxima Roma,Xavier Moon,1,22.0,1,0,9,0,0,1,2,0,6,4,2,5,0,2,1,3,7.0
+25403,Maxima Roma,Federico Bonacini,0,2.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-2.0
+25403,Maxima Roma,Carl Wheatle,1,22.0,9,4,4,0,2,1,1,1,4,2,1,1,0,2,2,0,3.0
+25403,Maxima Roma,Gora Camara,0,20.0,6,1,2,0,0,4,6,3,5,0,0,1,0,1,7,0,25.0
+25403,Maxima Roma,John Brown,0,21.0,6,3,5,0,0,0,0,3,2,2,3,1,0,2,1,0,29.0
+25407,APU Old Wild West Udine,Joseph Mobio,1,22.0,4,2,3,0,0,0,0,1,2,0,0,0,0,1,0,0,-13.0
+25407,APU Old Wild West Udine,Skylar Spencer,1,18.0,4,2,5,0,0,0,1,3,5,1,2,0,0,4,1,1,-14.0
+25407,APU Old Wild West Udine,Zan Sisko,1,26.0,14,4,7,1,2,3,4,2,2,5,2,1,0,3,4,0,5.0
+25407,APU Old Wild West Udine,Lorenzo Bucarelli,0,12.0,3,1,2,0,1,1,2,1,3,0,0,0,0,2,2,0,10.0
+25407,APU Old Wild West Udine,Eimantas Bendzius,0,20.0,12,1,2,3,4,1,3,1,2,3,0,0,0,1,1,0,23.0
+25407,APU Old Wild West Udine,Raequan Battle,1,32.0,16,3,7,3,9,1,1,0,1,0,2,1,0,2,1,1,9.0
+25407,APU Old Wild West Udine,Nick Mcglynn,0,20.0,9,2,4,0,1,5,5,1,5,1,0,0,0,4,3,0,25.0
+25407,APU Old Wild West Udine,Andrea Calzavara,0,28.0,18,4,8,1,3,7,8,1,1,4,0,1,0,4,9,0,16.0
+25407,APU Old Wild West Udine,Matteo Cavallero,0,2.0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.0
+25407,APU Old Wild West Udine,Denzel Valentine,1,20.0,4,2,3,0,4,0,0,0,6,2,0,2,0,2,0,0,-14.0
+25407,Bertram Derthona Tortona,Prentiss Hubb,0,20.0,5,0,4,0,3,5,7,0,1,2,1,0,0,2,5,0,-7.0
+25407,Bertram Derthona Tortona,Justin Gorham,1,25.0,9,4,8,0,1,1,2,2,7,0,1,0,0,1,1,0,4.0
+25407,Bertram Derthona Tortona,Andrea Pecchia,0,9.0,0,0,0,0,1,0,0,0,2,0,0,0,0,2,0,0,-12.0
+25407,Bertram Derthona Tortona,Amar Alibegovic,0,15.0,5,1,2,1,2,0,0,0,2,1,1,0,0,2,1,0,-13.0
+25407,Bertram Derthona Tortona,Giordano Bortolani,0,21.0,10,2,4,2,4,0,0,0,1,1,0,0,0,0,0,0,-24.0
+25407,Bertram Derthona Tortona,Dominik Olejniczak,1,23.0,7,2,5,0,0,3,4,0,3,1,1,1,0,3,3,0,1.0
+25407,Bertram Derthona Tortona,Dante Maddox,1,25.0,28,7,8,4,6,2,3,0,1,3,4,1,1,5,5,0,16.0
+25407,Bertram Derthona Tortona,Karim Jallow,1,26.0,2,1,3,0,1,0,0,1,3,0,1,0,0,2,2,0,5.0
+25407,Bertram Derthona Tortona,Aljami Durham,1,22.0,10,3,3,0,2,4,4,0,0,4,1,0,0,3,2,0,-4.0
+25407,Bertram Derthona Tortona,Paul Eboua,0,14.0,1,0,0,0,1,1,2,0,5,1,1,1,1,1,4,0,-11.0
+25400,Virtus Costa Bologna,Rasheed Bello,1,21.0,7,3,6,0,2,1,2,0,2,1,2,0,0,4,2,0,-13.0
+25400,Virtus Costa Bologna,Marcus Carr,0,27.0,12,3,6,2,7,0,2,2,1,5,0,0,0,2,3,0,3.0
+25400,Virtus Costa Bologna,Kevin Kokila,0,23.0,8,3,6,0,0,2,2,3,5,3,0,0,2,3,3,0,8.0
+25400,Virtus Costa Bologna,Davide Casarin,0,12.0,4,2,5,0,0,0,0,1,2,2,1,1,0,4,2,1,8.0
+25400,Virtus Costa Bologna,Wendell Moore,1,21.0,10,5,9,0,3,0,0,3,4,0,3,0,1,3,1,0,-21.0
+25400,Virtus Costa Bologna,Kessler Edwards,0,24.0,15,3,3,3,6,0,0,1,3,0,1,0,1,0,1,0,6.0
+25400,Virtus Costa Bologna,Matteo Baiocchi,0,1.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1.0
+25400,Virtus Costa Bologna,Derrick Alston,1,19.0,16,3,7,1,8,7,7,0,2,1,0,0,0,4,3,0,-3.0
+25400,Virtus Costa Bologna,Daniel Hackett,0,23.0,4,2,2,0,2,0,0,1,1,2,0,2,0,2,0,0,4.0
+25400,Virtus Costa Bologna,Francesco Ferrari,1,16.0,13,2,4,3,4,0,0,1,6,1,0,0,0,2,1,1,-14.0
+25400,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,13.0,4,1,5,0,0,2,2,2,0,3,0,0,0,0,1,1,-14.0
+25400,Pallacanestro Trieste,Colbey Ross,1,27.0,18,3,6,2,7,6,8,0,2,6,2,1,0,4,6,0,9.0
+25400,Pallacanestro Trieste,Abramo Canka,0,4.0,0,0,0,0,1,0,0,0,0,0,0,0,0,3,0,0,-7.0
+25400,Pallacanestro Trieste,Lodovico Deangeli,0,17.0,2,1,2,0,1,0,0,0,4,0,1,0,0,2,0,0,-4.0
+25400,Pallacanestro Trieste,Langston Galloway,1,32.0,24,4,6,3,6,7,8,1,4,2,1,0,0,1,4,0,3.0
+25400,Pallacanestro Trieste,Michele Ruzzier,0,18.0,2,1,2,0,1,0,0,0,2,3,2,0,0,2,1,0,-2.0
+25400,Pallacanestro Trieste,Francesco Candussi,0,15.0,6,2,3,0,4,2,2,2,2,1,1,0,1,0,1,0,-3.0
+25400,Pallacanestro Trieste,Luka Brajkovic,1,21.0,4,1,2,0,0,2,2,0,3,2,0,0,2,3,1,0,9.0
+25400,Pallacanestro Trieste,Lajae Jones,1,33.0,21,7,10,1,6,4,5,3,6,2,2,2,0,1,7,3,20.0
+25400,Pallacanestro Trieste,Sean Mcdermott,1,33.0,23,4,6,4,7,3,4,3,5,1,0,0,0,1,3,1,10.0
+25406,Acqua S.Bernardo Cantù,Savion Flagg,1,35.0,17,5,8,1,4,4,4,0,5,3,3,3,0,4,4,0,-1.0
+25406,Acqua S.Bernardo Cantù,Hassani Gravett,1,28.0,10,3,4,1,4,1,2,1,5,6,2,1,0,4,2,0,1.0
+25406,Acqua S.Bernardo Cantù,Leonardo Okeke,0,12.0,6,1,2,0,0,4,4,1,1,2,0,1,0,5,2,1,6.0
+25406,Acqua S.Bernardo Cantù,Riccardo Moraschini,1,28.0,10,1,3,1,4,5,6,0,3,2,2,0,0,1,5,2,-6.0
+25406,Acqua S.Bernardo Cantù,Chad Brown,1,22.0,9,2,6,0,0,5,8,2,7,1,1,0,2,1,5,3,-14.0
+25406,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,15.0,2,1,1,0,2,0,0,0,1,0,1,0,2,1,1,0,-10.0
+25406,Acqua S.Bernardo Cantù,Davide Moretti,0,20.0,16,2,4,1,1,9,10,0,1,1,1,0,0,2,5,1,-20.0
+25406,Acqua S.Bernardo Cantù,Liam Udom,0,8.0,0,0,1,0,1,0,0,1,0,0,1,0,0,2,1,1,-14.0
+25406,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,31.0,12,3,7,2,4,0,0,3,0,2,3,1,0,2,4,0,-8.0
+25406,Acqua S.Bernardo Cantù,Matteo Molteni,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0
+25406,Armani Olimpia Milano,Jason Burnell,1,13.0,3,0,2,1,2,0,0,1,1,0,1,0,0,2,1,0,-10.0
+25406,Armani Olimpia Milano,R.J. Cole,1,21.0,14,4,7,0,3,6,7,3,0,4,0,0,1,3,6,0,-2.0
+25406,Armani Olimpia Milano,Moses Wright,1,20.0,8,3,7,0,1,2,4,2,4,0,1,0,3,2,3,0,-3.0
+25406,Armani Olimpia Milano,Ousmane Diop,0,14.0,7,1,4,0,0,5,6,2,4,1,2,0,3,5,5,2,10.0
+25406,Armani Olimpia Milano,Stefano Tonut,1,12.0,5,1,2,1,1,0,0,0,1,0,0,0,0,1,0,0,-10.0
+25406,Armani Olimpia Milano,Leandro Bolmaro,0,18.0,14,3,5,2,2,2,2,0,3,2,0,4,0,1,2,0,17.0
+25406,Armani Olimpia Milano,Darius Thompson,0,19.0,10,3,8,1,3,1,2,0,1,1,0,2,0,3,1,0,15.0
+25406,Armani Olimpia Milano,Giampaolo Ricci,0,27.0,10,2,2,2,2,0,0,1,3,0,0,0,1,3,0,0,23.0
+25406,Armani Olimpia Milano,Diego Flaccadori,0,14.0,5,1,2,1,2,0,0,1,0,4,0,1,0,2,0,0,8.0
+25406,Armani Olimpia Milano,Devon Hall,1,23.0,7,3,4,0,2,1,2,1,4,2,1,1,0,1,1,1,-4.0
+25406,Armani Olimpia Milano,Marko Guduric,0,14.0,12,3,6,1,1,3,3,0,1,2,2,0,0,5,2,1,15.0
+25406,Armani Olimpia Milano,Nicola Akele,0,5.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,6.0
+25411,Pallacanestro Trieste,Colbey Ross,1,26.0,17,0,1,3,6,8,12,1,5,7,6,1,0,4,9,0,15.0
+25411,Pallacanestro Trieste,Lodovico Deangeli,0,17.0,3,0,3,1,4,0,0,0,1,3,1,1,0,2,0,1,1.0
+25411,Pallacanestro Trieste,Langston Galloway,1,31.0,18,0,1,5,8,3,3,0,2,5,1,2,0,4,1,0,13.0
+25411,Pallacanestro Trieste,Michele Ruzzier,0,18.0,7,0,2,0,0,7,7,0,0,6,1,0,0,0,3,0,-3.0
+25411,Pallacanestro Trieste,Francesco Candussi,0,17.0,11,1,3,3,5,0,0,1,1,1,1,1,0,4,1,0,4.0
+25411,Pallacanestro Trieste,Luka Brajkovic,1,18.0,4,2,3,0,0,0,1,4,4,1,1,0,4,2,2,0,4.0
+25411,Pallacanestro Trieste,Lajae Jones,1,35.0,35,5,8,6,12,7,8,5,6,2,0,1,3,1,5,0,22.0
+25411,Pallacanestro Trieste,Sean Mcdermott,1,33.0,17,5,5,2,4,1,2,1,6,2,3,0,0,2,5,0,25.0
+25411,Pallacanestro Trieste,Davide Paiano,0,5.0,4,1,1,0,0,2,2,1,0,0,0,1,0,1,1,0,-1.0
+25411,BC Roma,Niccolò Mannion,1,34.0,21,3,6,3,7,6,8,0,4,8,4,2,0,3,8,1,-21.0
+25411,BC Roma,Corey Davis,0,24.0,13,2,2,3,3,0,0,0,0,1,2,1,0,2,0,0,-8.0
+25411,BC Roma,Giovanni Emejuru,0,5.0,2,0,0,0,0,2,2,0,1,0,1,0,0,3,1,0,3.0
+25411,BC Roma,Riccardo Tavernelli,0,3.0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,3.0
+25411,BC Roma,Trentyn Flowers,1,12.0,4,2,4,0,2,0,0,0,2,0,1,0,0,1,0,2,-8.0
+25411,BC Roma,Erik Stevenson,0,28.0,17,3,6,3,8,2,2,1,3,1,2,0,1,3,3,0,-8.0
+25411,BC Roma,Gerald Ayayi,1,27.0,18,4,6,3,4,1,1,2,2,3,3,0,0,3,2,1,-17.0
+25411,BC Roma,Arturs Strautins,1,27.0,16,5,6,2,6,0,1,2,3,1,0,2,0,2,2,0,-6.0
+25411,BC Roma,Marko Simonovic,0,17.0,7,2,2,1,4,0,0,2,3,1,0,1,0,3,0,0,-11.0
+25411,BC Roma,Kelly Olynyk,1,17.0,2,1,5,0,1,0,0,0,2,1,2,2,0,4,3,2,-6.0
+25411,BC Roma,Andrea Mezzanotte,0,5.0,0,0,2,0,1,0,0,2,0,0,0,0,0,2,0,1,-1.0
+25411,BC Roma,Mike Iuzzolino,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0.0
+25414,UNA Hotels Reggio Emilia,Jaylen Barford,1,28.0,22,8,11,1,6,3,3,2,2,1,0,2,0,0,2,0,-7.0
+25414,UNA Hotels Reggio Emilia,Rob Edwards,0,15.0,8,1,1,1,2,3,4,1,1,2,1,0,0,4,3,0,-4.0
+25414,UNA Hotels Reggio Emilia,Jt Thor,1,23.0,9,3,8,1,3,0,0,3,5,0,0,1,1,4,3,1,1.0
+25414,UNA Hotels Reggio Emilia,Tomas Woldetensae,1,16.0,2,1,1,0,3,0,0,1,2,1,1,0,0,0,0,0,3.0
+25414,UNA Hotels Reggio Emilia,Riccardo Visconti,0,21.0,2,1,2,0,3,0,0,0,1,1,0,1,0,4,2,0,-2.0
+25414,UNA Hotels Reggio Emilia,Troy Caupain,0,26.0,18,6,8,1,7,3,4,2,3,2,2,0,0,4,2,0,-17.0
+25414,UNA Hotels Reggio Emilia,Lorenzo Uglietti,1,24.0,6,3,4,0,1,0,0,0,1,5,2,1,0,2,1,0,7.0
+25414,UNA Hotels Reggio Emilia,Luca Severini,0,22.0,0,0,1,0,5,0,0,2,2,1,0,0,1,2,0,0,-19.0
+25414,UNA Hotels Reggio Emilia,Elhadji Fainke,0,3.0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,2.0
+25414,UNA Hotels Reggio Emilia,Jaime Echenique,1,6.0,2,1,1,0,0,0,0,0,0,0,0,0,2,2,1,0,3.0
+25414,UNA Hotels Reggio Emilia,Derek Ogbeide,0,16.0,9,3,5,0,0,3,4,1,5,0,2,1,0,5,4,1,8.0
+25414,Umana Reyer Venezia,Giovanni De Nicolao,0,21.0,9,1,1,1,4,4,6,0,0,4,0,0,0,0,4,0,10.0
+25414,Umana Reyer Venezia,Leonardo Candi,1,23.0,2,0,2,0,2,2,2,1,0,2,1,1,0,4,2,1,-4.0
+25414,Umana Reyer Venezia,Ky Bowman,0,21.0,12,1,3,2,4,4,4,2,3,2,0,1,0,3,4,1,15.0
+25414,Umana Reyer Venezia,Enoch Boakye,0,16.0,8,4,5,0,0,0,4,4,4,0,0,0,0,1,4,0,-3.0
+25414,Umana Reyer Venezia,Jordan Parks,1,24.0,6,0,1,1,6,3,4,1,7,0,3,0,0,2,5,1,0.0
+25414,Umana Reyer Venezia,Glynn Watson,1,28.0,12,1,5,2,6,4,5,1,1,2,1,1,0,1,3,0,-2.0
+25414,Umana Reyer Venezia,Erick Green,0,17.0,6,0,1,2,3,0,0,0,3,1,2,0,0,1,0,0,5.0
+25414,Umana Reyer Venezia,Kyle Wiltjer,1,28.0,17,5,8,2,5,1,1,1,1,1,1,0,0,1,1,0,3.0
+25414,Umana Reyer Venezia,Sasha Grant,0,6.0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,6.0
+25414,Umana Reyer Venezia,Amedeo Tessitori,1,16.0,11,3,5,0,2,5,5,2,6,1,3,1,2,5,4,1,-5.0
+25409,Armani Olimpia Milano,Jason Burnell,1,18.0,8,2,4,1,3,1,2,4,5,2,2,1,0,4,3,0,9.0
+25409,Armani Olimpia Milano,R.J. Cole,1,21.0,10,3,9,0,0,4,5,0,0,4,2,1,0,1,4,1,7.0
+25409,Armani Olimpia Milano,Moses Wright,0,14.0,11,4,8,0,2,3,6,4,1,0,2,0,1,3,3,0,-7.0
+25409,Armani Olimpia Milano,Ousmane Diop,1,17.0,9,3,5,0,0,3,5,5,4,2,2,1,0,2,4,0,9.0
+25409,Armani Olimpia Milano,Stefano Tonut,0,16.0,3,0,2,0,3,3,4,1,2,0,0,3,0,0,2,1,4.0
+25409,Armani Olimpia Milano,Darius Thompson,0,19.0,8,4,8,0,2,0,0,3,3,3,0,0,0,1,0,0,-11.0
+25409,Armani Olimpia Milano,Giampaolo Ricci,0,22.0,10,1,3,2,5,2,2,3,2,1,2,1,0,4,1,0,-7.0
+25409,Armani Olimpia Milano,Diego Flaccadori,0,7.0,2,1,1,0,1,0,0,0,0,1,0,0,0,0,1,0,-1.0
+25409,Armani Olimpia Milano,Devon Hall,1,23.0,10,2,4,1,2,3,5,2,4,3,0,0,0,2,4,0,9.0
+25409,Armani Olimpia Milano,Marko Guduric,0,17.0,4,2,2,0,4,0,0,0,1,5,2,3,0,3,0,0,-11.0
+25409,Armani Olimpia Milano,Garrison Mathews,1,17.0,11,0,1,1,3,8,9,0,4,2,1,1,0,1,3,0,9.0
+25409,Armani Olimpia Milano,Nicola Akele,0,9.0,2,1,2,0,0,0,0,1,0,1,0,0,1,3,0,0,0.0
+25409,Dolomiti Energia Trentino,Darius Brown,1,23.0,11,2,3,0,4,7,7,0,0,3,5,1,0,3,5,0,-10.0
+25409,Dolomiti Energia Trentino,Charles Brown,1,31.0,11,2,4,1,3,4,4,0,6,4,4,1,1,3,4,0,-2.0
+25409,Dolomiti Energia Trentino,Alessandro Bertini,0,23.0,8,0,1,2,2,2,2,0,2,1,1,4,0,3,1,0,15.0
+25409,Dolomiti Energia Trentino,Cheickh Niang,0,15.0,4,1,3,0,2,2,2,0,1,0,0,0,0,2,1,0,-1.0
+25409,Dolomiti Energia Trentino,Quincy Olivari,1,34.0,27,2,6,6,11,5,8,1,3,4,1,1,0,3,6,0,3.0
+25409,Dolomiti Energia Trentino,Selom Mawugbe,1,21.0,4,2,3,0,0,0,0,2,3,1,1,0,0,3,2,0,-12.0
+25409,Dolomiti Energia Trentino,Isaiah Bigelow,0,23.0,5,1,3,1,4,0,0,1,4,2,0,0,1,2,1,1,-1.0
+25409,Dolomiti Energia Trentino,Jordan Bayehe,0,23.0,14,4,6,1,2,3,5,2,6,2,0,0,0,4,4,1,7.0
+25409,Dolomiti Energia Trentino,Josè Alfred Medina Bouza,1,7.0,2,1,1,0,0,0,0,0,2,0,0,0,0,3,0,0,-9.0
+25410,Bertram Derthona Tortona,Prentiss Hubb,0,27.0,12,1,4,3,11,1,2,0,2,9,2,2,0,1,4,0,2.0
+25410,Bertram Derthona Tortona,Justin Gorham,1,25.0,10,1,2,2,3,2,2,1,2,3,1,1,0,0,1,0,8.0
+25410,Bertram Derthona Tortona,Andrea Pecchia,0,24.0,14,3,3,2,4,2,2,3,5,1,0,0,0,3,3,0,4.0
+25410,Bertram Derthona Tortona,Amar Alibegovic,0,13.0,5,1,2,0,0,3,4,1,1,1,0,0,0,4,2,0,3.0
+25410,Bertram Derthona Tortona,Giordano Bortolani,0,16.0,6,0,3,2,5,0,0,0,0,1,1,0,0,2,0,0,3.0
+25410,Bertram Derthona Tortona,Dominik Olejniczak,1,22.0,7,3,5,0,0,1,2,3,3,0,3,0,0,1,1,0,1.0
+25410,Bertram Derthona Tortona,Dante Maddox,1,22.0,9,3,4,1,4,0,0,0,1,4,1,0,0,2,3,0,10.0
+25410,Bertram Derthona Tortona,Karim Jallow,1,20.0,12,5,8,0,0,2,2,1,3,1,2,0,0,2,2,1,10.0
+25410,Bertram Derthona Tortona,Aljami Durham,1,15.0,1,0,1,0,2,1,2,0,2,0,0,1,0,3,4,0,7.0
+25410,Bertram Derthona Tortona,Paul Eboua,0,16.0,11,4,4,0,0,3,3,0,3,0,1,1,1,2,3,0,7.0
+25410,Nutribullet Treviso Basket,Alessandro Cappelletti,0,27.0,7,2,8,1,2,0,0,0,1,7,2,1,0,2,2,0,0.0
+25410,Nutribullet Treviso Basket,Brekkott Chapman,1,27.0,9,1,3,1,2,4,4,1,5,1,1,1,1,3,5,0,-5.0
+25410,Nutribullet Treviso Basket,Dewayne Russell,1,33.0,16,6,11,1,3,1,1,0,2,4,3,0,0,2,1,0,-14.0
+25410,Nutribullet Treviso Basket,Federico Miaschi,1,12.0,2,1,2,0,1,0,0,0,1,0,0,0,0,2,0,0,-3.0
+25410,Nutribullet Treviso Basket,Ike Anigbogu,1,14.0,6,2,3,0,1,2,2,3,4,0,2,0,0,2,3,0,-1.0
+25410,Nutribullet Treviso Basket,Gregorio Allinei,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0
+25410,Nutribullet Treviso Basket,Matteo Chillo,0,22.0,2,1,2,0,1,0,0,0,3,0,1,0,0,2,0,0,-13.0
+25410,Nutribullet Treviso Basket,Jeremy Senglin,0,20.0,6,1,1,1,2,1,2,0,0,3,1,0,0,3,1,0,-6.0
+25410,Nutribullet Treviso Basket,Jp Macura,1,24.0,15,5,12,1,7,2,4,0,1,1,1,2,0,4,3,1,-11.0
+25410,Nutribullet Treviso Basket,Valentine Chery,0,18.0,13,5,5,0,0,3,4,3,2,0,1,2,0,3,5,0,-3.0
+25412,Maxima Roma,Miro Bilan,1,28.0,26,8,12,1,1,7,10,2,6,3,0,0,0,2,7,0,8.0
+25412,Maxima Roma,Aaron Holiday,1,23.0,15,4,6,2,5,1,2,0,1,4,3,0,0,4,4,0,8.0
+25412,Maxima Roma,Hunter Tyson,1,25.0,11,3,6,1,2,2,2,3,3,0,1,1,0,2,2,2,20.0
+25412,Maxima Roma,Mirza Alibegovic,0,21.0,9,0,0,3,7,0,0,0,4,3,1,0,0,2,0,0,-5.0
+25412,Maxima Roma,Giovanni Veronesi,0,24.0,5,1,1,1,4,0,1,1,1,1,0,0,0,4,1,0,9.0
+25412,Maxima Roma,Xavier Moon,1,30.0,18,9,13,0,0,0,0,2,4,10,2,2,1,3,1,2,13.0
+25412,Maxima Roma,Andrea Bresciani,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-4.0
+25412,Maxima Roma,Federico Bonacini,0,2.0,2,1,2,0,0,0,0,0,0,0,0,1,0,0,0,0,-5.0
+25412,Maxima Roma,Carl Wheatle,1,22.0,5,2,3,0,0,1,2,0,0,0,0,0,0,1,1,0,18.0
+25412,Maxima Roma,Gora Camara,0,12.0,8,3,5,0,0,2,2,0,3,0,1,1,1,4,1,0,4.0
+25412,Maxima Roma,John Brown,0,12.0,0,0,2,0,0,0,0,0,0,1,0,1,0,2,1,0,-6.0
+25412,Acqua S.Bernardo Cantù,Savion Flagg,1,34.0,17,8,9,0,2,1,2,0,3,2,2,2,1,1,2,0,-11.0
+25412,Acqua S.Bernardo Cantù,Hassani Gravett,1,20.0,4,1,2,0,7,2,2,0,1,5,1,0,1,3,2,0,-5.0
+25412,Acqua S.Bernardo Cantù,Leonardo Okeke,0,14.0,7,3,4,0,0,1,2,0,4,0,0,0,1,5,2,0,-6.0
+25412,Acqua S.Bernardo Cantù,Riccardo Moraschini,1,29.0,16,2,3,2,3,6,6,1,4,4,1,0,0,1,6,0,-18.0
+25412,Acqua S.Bernardo Cantù,Simone Ventura,0,8.0,2,1,2,0,0,0,0,1,0,0,1,0,1,0,0,1,0.0
+25412,Acqua S.Bernardo Cantù,Chad Brown,1,24.0,18,6,7,0,0,6,8,3,2,1,0,0,0,2,5,0,-4.0
+25412,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,10.0,0,0,2,0,1,0,0,0,1,1,1,0,0,3,0,0,-8.0
+25412,Acqua S.Bernardo Cantù,Davide Moretti,0,23.0,7,0,2,2,7,1,1,1,0,4,2,1,0,1,1,0,-1.0
+25412,Acqua S.Bernardo Cantù,Liam Udom,0,8.0,2,0,1,0,0,2,2,0,0,0,0,1,0,1,2,1,1.0
+25412,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,30.0,14,1,6,3,6,3,3,0,1,2,2,1,0,1,3,0,-8.0
+25413,Longobardi Scafati Basket,Alessandro Lever,0,15.0,6,3,3,0,2,0,0,0,2,0,1,0,0,1,0,0,4.0
+25413,Longobardi Scafati Basket,Charlie Edward Moore,1,29.0,17,1,2,3,6,6,6,0,3,6,6,3,0,1,6,0,1.0
+25413,Longobardi Scafati Basket,Mezie Offurum,1,27.0,13,4,8,1,3,2,4,4,3,0,3,0,0,3,5,0,-17.0
+25413,Longobardi Scafati Basket,Rodney Mcgruder,0,21.0,12,3,3,2,3,0,0,1,1,2,1,0,0,2,0,0,16.0
+25413,Longobardi Scafati Basket,Ze'Rik Onyema,1,24.0,8,4,5,0,0,0,2,0,4,0,1,1,0,3,0,0,-5.0
+25413,Longobardi Scafati Basket,Bruno Mascolo,1,28.0,8,3,5,0,1,2,2,0,2,3,3,1,0,3,1,0,-13.0
+25413,Longobardi Scafati Basket,Brandon Johnson,1,32.0,10,2,4,1,4,3,3,1,7,1,1,2,0,2,3,0,-3.0
+25413,Longobardi Scafati Basket,Mehdy Ngouama,0,24.0,15,4,5,1,2,4,5,2,1,4,4,1,0,3,5,0,7.0
+25413,Napoli Basketball,Marco Spissu,0,31.0,12,3,3,2,4,0,0,2,0,6,5,4,0,3,1,0,-2.0
+25413,Napoli Basketball,Zac Seljaas,1,33.0,11,4,5,1,7,0,0,1,0,4,0,1,0,4,0,0,13.0
+25413,Napoli Basketball,Jeff Dowtin,1,30.0,9,3,7,1,4,0,0,0,5,7,0,1,0,3,4,0,3.0
+25413,Napoli Basketball,Leonardo Faggian,0,20.0,3,1,6,0,1,1,2,0,0,3,0,4,0,2,2,0,-6.0
+25413,Napoli Basketball,Assane Sankare,0,2.0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,-7.0
+25413,Napoli Basketball,Jack White,1,28.0,21,8,10,1,2,2,2,1,2,2,2,2,0,3,3,0,10.0
+25413,Napoli Basketball,Kaleb Tarczewski,1,10.0,0,0,0,0,0,0,0,0,2,0,1,0,0,2,2,0,-2.0
+25413,Napoli Basketball,Guglielmo Caruso,0,9.0,3,1,2,0,0,1,2,1,0,0,0,0,0,0,2,0,-3.0
+25413,Napoli Basketball,Leonardo Totè,0,7.0,7,3,4,0,0,1,2,0,0,0,0,0,0,0,2,0,-7.0
+25413,Napoli Basketball,Jahmi'Us Ramsey,1,30.0,25,4,6,5,10,2,2,1,4,2,3,2,0,2,2,0,11.0
+25415,Openjobmetis Varese,Davide Alviti,1,28.0,12,0,2,2,7,6,8,0,5,2,0,0,0,2,5,0,-11.0
+25415,Openjobmetis Varese,David Duke,1,26.0,24,5,6,3,8,5,7,0,3,5,2,2,0,1,5,1,4.0
+25415,Openjobmetis Varese,Mauro Villa,0,2.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1.0
+25415,Openjobmetis Varese,Stefan Nikolic,1,20.0,1,0,2,0,1,1,2,4,1,2,0,0,0,0,1,0,-3.0
+25415,Openjobmetis Varese,Hunter Hale,1,34.0,16,3,7,3,10,1,1,0,1,3,2,3,0,3,4,0,-3.0
+25415,Openjobmetis Varese,Matteo Librizzi,0,18.0,9,3,4,1,5,0,0,0,0,2,0,1,0,3,1,0,-9.0
+25415,Openjobmetis Varese,Nate Renfro,0,19.0,4,2,6,0,0,0,2,3,4,3,1,0,0,4,1,0,8.0
+25415,Openjobmetis Varese,Ismael Kamagate,1,19.0,6,2,3,0,0,2,4,4,4,4,0,1,0,3,2,0,-16.0
+25415,Openjobmetis Varese,Isaiah Roby,0,17.0,7,2,2,1,3,0,0,1,1,0,1,1,0,0,1,0,9.0
+25415,Openjobmetis Varese,Iris Ikangi,0,17.0,2,1,2,0,3,0,0,1,1,0,1,1,0,3,1,1,5.0
+25415,APU Old Wild West Udine,Joseph Mobio,1,28.0,5,1,4,1,3,0,0,2,3,1,0,2,0,0,0,0,6.0
+25415,APU Old Wild West Udine,Skylar Spencer,0,26.0,6,3,4,0,0,0,0,4,7,0,1,0,2,1,0,0,4.0
+25415,APU Old Wild West Udine,Zan Sisko,1,9.0,0,0,0,0,0,0,0,0,1,4,0,0,0,2,0,0,0.0
+25415,APU Old Wild West Udine,Lorenzo Bucarelli,0,15.0,5,0,2,1,3,2,2,0,1,5,0,0,0,3,2,0,-2.0
+25415,APU Old Wild West Udine,Eimantas Bendzius,0,13.0,3,0,1,1,3,0,0,0,2,2,0,0,0,2,0,0,3.0
+25415,APU Old Wild West Udine,Raequan Battle,1,27.0,18,6,9,1,6,3,4,1,3,2,3,1,0,4,5,0,1.0
+25415,APU Old Wild West Udine,Nick Mcglynn,1,12.0,4,2,4,0,0,0,0,1,3,1,1,0,0,2,2,0,-5.0
+25415,APU Old Wild West Udine,Andrea Calzavara,0,25.0,27,5,5,3,5,8,10,0,3,2,5,1,0,5,7,0,2.0
+25415,APU Old Wild West Udine,Matteo Cavallero,0,11.0,3,0,0,1,2,0,0,0,3,0,2,0,0,0,1,0,4.0
+25415,APU Old Wild West Udine,Denzel Valentine,1,34.0,13,2,4,3,6,0,0,0,6,2,1,1,0,3,2,0,1.0
+25408,Virtus Costa Bologna,Trent Frazier,0,28.0,17,3,3,3,8,2,2,0,2,2,0,0,0,3,1,0,8.0
+25408,Virtus Costa Bologna,Marcus Carr,1,19.0,13,2,7,3,6,0,0,0,3,4,0,0,0,4,0,1,10.0
+25408,Virtus Costa Bologna,Davide Casarin,0,14.0,9,3,4,0,1,3,3,2,1,1,0,0,0,2,3,0,4.0
+25408,Virtus Costa Bologna,Wendell Moore,1,25.0,20,7,9,1,2,3,4,0,3,2,2,2,0,1,4,0,9.0
+25408,Virtus Costa Bologna,Kessler Edwards,1,17.0,0,0,0,0,2,0,0,1,2,2,1,3,1,3,1,0,13.0
+25408,Virtus Costa Bologna,Matteo Baiocchi,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0
+25408,Virtus Costa Bologna,Daniel Hackett,0,24.0,8,2,7,0,0,4,4,0,1,2,0,1,0,1,3,1,14.0
+25408,Virtus Costa Bologna,Francesco Ferrari,1,26.0,8,2,2,1,3,1,4,0,3,4,0,1,0,1,2,0,1.0
+25408,Virtus Costa Bologna,Aliou Diarra,0,16.0,8,3,6,0,0,2,4,0,1,2,1,2,1,2,4,0,-2.0
+25408,Virtus Costa Bologna,Bo Klintman,0,13.0,6,1,3,1,2,1,2,1,1,1,1,0,0,4,1,0,5.0
+25408,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,17.0,6,3,6,0,0,0,4,4,5,2,1,2,2,4,3,0,8.0
+25408,Tezenis Verona,Federico Poser,0,15.0,4,1,2,0,0,2,2,1,2,0,0,0,0,5,2,0,-7.0
+25408,Tezenis Verona,Mike Tobey,1,22.0,9,3,3,0,2,3,6,2,5,2,0,0,0,3,3,0,-5.0
+25408,Tezenis Verona,Andrea Loro,1,30.0,13,2,4,3,9,0,1,3,5,1,0,0,0,2,1,0,-1.0
+25408,Tezenis Verona,Andrew Andrews,1,28.0,9,2,7,1,5,2,2,2,4,7,4,0,0,2,2,0,-12.0
+25408,Tezenis Verona,Lorenzo Ambrosin,1,17.0,7,2,6,1,5,0,0,2,3,1,0,0,1,3,2,0,-10.0
+25408,Tezenis Verona,Federico Zampini,0,27.0,10,0,2,2,4,4,4,0,1,5,4,0,0,1,4,1,-6.0
+25408,Tezenis Verona,Rj Melendez,0,18.0,7,3,5,0,1,1,2,2,6,1,3,0,1,2,2,0,-12.0
+25408,Tezenis Verona,Milan Barbitch,0,11.0,2,1,3,0,0,0,0,0,2,2,1,0,0,3,3,0,-7.0
+25408,Tezenis Verona,Jermaine Samuels,1,32.0,20,4,9,3,5,3,3,2,2,1,4,1,0,1,6,3,-10.0
+25416,BC Roma,Niccolò Mannion,1,24.0,14,3,5,2,5,2,2,1,1,7,1,3,1,3,3,0,7.0
+25416,BC Roma,Paul Watson,1,16.0,5,0,2,1,4,2,2,0,1,0,0,2,2,3,2,2,-3.0
+25416,BC Roma,Corey Davis,0,24.0,7,2,5,1,4,0,0,0,0,2,3,0,0,0,1,0,1.0
+25416,BC Roma,Giovanni Emejuru,0,7.0,4,2,2,0,0,0,0,1,1,0,0,0,0,2,0,0,-6.0
+25416,BC Roma,Trentyn Flowers,0,13.0,7,2,5,0,0,3,4,0,5,0,0,0,1,0,4,2,1.0
+25416,BC Roma,Erik Stevenson,1,30.0,25,4,6,4,9,5,5,1,4,3,1,1,1,2,4,1,-4.0
+25416,BC Roma,Gerald Ayayi,0,15.0,2,1,4,0,1,0,0,0,3,1,1,0,0,1,2,0,-7.0
+25416,BC Roma,Arturs Strautins,1,29.0,5,1,4,1,4,0,0,3,4,0,0,0,0,2,1,1,2.0
+25416,BC Roma,Marko Simonovic,0,11.0,4,2,5,0,2,0,0,2,4,1,2,0,0,1,1,0,-2.0
+25416,BC Roma,Kelly Olynyk,1,22.0,15,3,5,3,4,0,0,3,3,3,3,1,0,4,2,1,7.0
+25416,BC Roma,Andrea Mezzanotte,0,9.0,0,0,0,0,1,0,0,1,0,1,0,0,1,2,0,0,-1.0
+25416,Tezenis Verona,Federico Poser,0,15.0,8,4,6,0,0,0,0,1,4,0,2,1,2,3,1,0,4.0
+25416,Tezenis Verona,Mike Tobey,1,25.0,9,3,6,1,2,0,0,5,5,1,1,1,2,0,1,0,-3.0
+25416,Tezenis Verona,Andrea Loro,1,28.0,19,1,3,5,7,2,2,1,5,0,0,0,3,3,1,1,5.0
+25416,Tezenis Verona,Andrew Andrews,1,27.0,13,4,6,1,4,2,2,1,1,3,3,1,0,4,4,0,-6.0
+25416,Tezenis Verona,Lorenzo Ambrosin,1,17.0,11,1,2,3,7,0,0,1,1,1,0,1,0,4,1,0,-6.0
+25416,Tezenis Verona,Federico Zampini,0,29.0,5,0,2,1,5,2,2,0,3,5,2,0,0,1,2,2,15.0
+25416,Tezenis Verona,Rj Melendez,0,17.0,6,2,5,0,3,2,4,3,5,0,2,0,0,3,4,1,0.0
+25416,Tezenis Verona,Milan Barbitch,0,13.0,2,1,6,0,1,0,0,0,1,2,1,0,0,1,0,0,-4.0
+25416,Tezenis Verona,Jermaine Samuels,1,29.0,16,4,7,2,5,2,5,2,4,4,1,2,0,1,5,2,0.0
+25421,UNA Hotels Reggio Emilia,Jaylen Barford,1,22.0,18,5,7,1,5,5,5,0,1,0,1,2,0,1,4,0,-21.0
+25421,UNA Hotels Reggio Emilia,Rob Edwards,0,4.0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,2.0
+25421,UNA Hotels Reggio Emilia,Jt Thor,1,22.0,8,3,5,0,1,2,4,1,3,1,3,0,1,3,2,1,0.0
+25421,UNA Hotels Reggio Emilia,Tomas Woldetensae,1,24.0,4,2,3,0,4,0,2,1,1,0,1,1,0,3,2,0,-10.0
+25421,UNA Hotels Reggio Emilia,Riccardo Visconti,0,21.0,14,3,4,2,4,2,2,1,0,2,1,0,0,1,2,1,-5.0
+25421,UNA Hotels Reggio Emilia,Troy Caupain,1,33.0,7,2,5,1,2,0,0,1,1,8,2,1,0,2,1,0,-11.0
+25421,UNA Hotels Reggio Emilia,Lorenzo Uglietti,0,23.0,8,1,3,2,4,0,1,1,2,4,5,1,0,4,3,0,0.0
+25421,UNA Hotels Reggio Emilia,Luca Severini,0,20.0,6,0,0,2,4,0,0,0,1,0,2,2,0,2,2,0,-18.0
+25421,UNA Hotels Reggio Emilia,Elhadji Fainke,0,4.0,2,1,1,0,0,0,0,0,3,0,0,0,0,2,0,0,5.0
+25421,UNA Hotels Reggio Emilia,Derek Ogbeide,1,27.0,17,7,10,0,0,3,5,4,4,1,0,1,0,0,4,0,-17.0
+25421,Openjobmetis Varese,Davide Alviti,1,22.0,12,0,1,4,7,0,0,1,2,3,1,2,0,4,2,0,27.0
+25421,Openjobmetis Varese,David Duke,1,23.0,7,1,3,1,2,2,3,0,3,8,3,2,0,3,3,1,9.0
+25421,Openjobmetis Varese,Mauro Villa,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.0
+25421,Openjobmetis Varese,William Mcdowell-White,0,17.0,9,1,1,2,5,1,2,0,3,2,1,1,0,1,1,0,6.0
+25421,Openjobmetis Varese,Stefan Nikolic,1,31.0,18,7,7,1,1,1,3,2,2,1,2,2,0,0,4,0,18.0
+25421,Openjobmetis Varese,Hunter Hale,1,28.0,20,1,2,5,11,3,3,1,2,6,2,1,0,2,5,0,22.0
+25421,Openjobmetis Varese,Matteo Librizzi,0,14.0,6,0,0,1,3,3,3,0,0,2,2,0,0,4,1,0,-9.0
+25421,Openjobmetis Varese,Ismael Kamagate,1,28.0,21,10,13,0,0,1,2,2,3,1,3,0,2,2,1,0,18.0
+25421,Openjobmetis Varese,Isaiah Roby,0,16.0,4,1,2,0,1,2,2,1,1,1,2,0,0,3,1,0,3.0
+25421,Openjobmetis Varese,Maximilian Ladurner,0,4.0,2,1,1,0,0,0,2,0,0,0,0,1,0,0,1,0,-5.0
+25421,Openjobmetis Varese,Iris Ikangi,0,16.0,0,0,0,0,2,0,0,0,5,0,0,0,0,2,0,0,-12.0
+25417,Dolomiti Energia Trentino,Darius Brown,1,27.0,9,3,5,0,2,3,4,0,2,4,4,1,0,4,4,0,-18.0
+25417,Dolomiti Energia Trentino,Charles Brown,1,25.0,4,1,5,0,2,2,2,1,1,4,5,0,1,3,3,1,2.0
+25417,Dolomiti Energia Trentino,Alessandro Bertini,0,20.0,5,1,2,1,3,0,0,0,0,1,0,1,0,3,0,0,-9.0
+25417,Dolomiti Energia Trentino,Cheickh Niang,0,22.0,10,2,5,2,2,0,2,3,4,0,1,1,0,1,4,1,0.0
+25417,Dolomiti Energia Trentino,Quincy Olivari,1,31.0,23,4,7,4,8,3,3,0,6,5,2,0,0,2,3,1,0.0
+25417,Dolomiti Energia Trentino,Toto Forray,0,8.0,2,0,0,0,0,2,2,0,1,0,3,0,0,2,1,0,-11.0
+25417,Dolomiti Energia Trentino,Selom Mawugbe,1,25.0,5,2,4,0,0,1,4,2,2,1,2,2,1,3,6,0,8.0
+25417,Dolomiti Energia Trentino,Isaiah Bigelow,0,15.0,7,2,2,1,5,0,0,1,1,0,1,0,0,5,0,0,-7.0
+25417,Dolomiti Energia Trentino,Jordan Bayehe,1,24.0,10,5,8,0,1,0,0,2,4,0,0,0,0,3,2,1,-29.0
+25417,Dolomiti Energia Trentino,Mansour Bayo,0,3.0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,-1.0
+25417,Virtus Costa Bologna,Rasheed Bello,1,19.0,11,1,2,2,6,3,4,2,2,2,2,2,0,2,4,0,7.0
+25417,Virtus Costa Bologna,Trent Frazier,1,21.0,18,0,4,6,10,0,0,0,1,1,0,2,0,1,1,0,13.0
+25417,Virtus Costa Bologna,Marcus Carr,0,23.0,17,4,5,2,5,3,5,0,2,4,2,1,0,2,5,1,6.0
+25417,Virtus Costa Bologna,Wendell Moore,1,19.0,8,4,10,0,3,0,0,1,0,0,0,0,0,2,2,1,6.0
+25417,Virtus Costa Bologna,Kessler Edwards,0,23.0,0,0,0,0,2,0,0,2,5,3,1,0,1,2,2,0,13.0
+25417,Virtus Costa Bologna,Tommaso Baldasso,0,16.0,9,1,2,1,2,4,4,1,2,2,1,1,0,1,2,0,10.0
+25417,Virtus Costa Bologna,Matteo Baiocchi,0,6.0,0,0,0,0,0,0,0,1,0,0,0,0,0,3,0,0,-14.0
+25417,Virtus Costa Bologna,Marco Milazzo,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.0
+25417,Virtus Costa Bologna,Daniel Hackett,0,13.0,0,0,1,0,0,0,0,0,2,0,0,0,0,0,1,0,12.0
+25417,Virtus Costa Bologna,Francesco Ferrari,1,22.0,0,0,3,0,1,0,0,1,2,2,2,0,1,3,0,0,-6.0
+25417,Virtus Costa Bologna,Aliou Diarra,0,21.0,13,4,6,0,0,5,6,1,3,0,2,1,2,4,4,0,-8.0
+25417,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,16.0,12,6,6,0,0,0,2,1,3,0,1,2,0,3,6,0,28.0
+25418,Nutribullet Treviso Basket,Alessandro Cappelletti,0,28.0,17,4,10,2,3,3,3,1,5,10,5,0,0,3,3,0,21.0
+25418,Nutribullet Treviso Basket,Brekkott Chapman,1,15.0,14,4,5,1,4,3,6,1,0,1,1,0,0,4,3,0,-3.0
+25418,Nutribullet Treviso Basket,Dewayne Russell,1,31.0,19,2,4,3,8,6,6,0,2,9,2,1,0,3,4,0,6.0
+25418,Nutribullet Treviso Basket,Federico Miaschi,1,16.0,4,2,5,0,2,0,0,1,0,1,0,0,0,3,1,0,-10.0
+25418,Nutribullet Treviso Basket,Ike Anigbogu,1,27.0,9,4,4,0,0,1,2,4,6,0,1,0,4,2,2,0,-4.0
+25418,Nutribullet Treviso Basket,Gregorio Allinei,0,14.0,0,0,1,0,1,0,0,1,1,1,0,0,0,0,0,0,7.0
+25418,Nutribullet Treviso Basket,Matteo Chillo,0,25.0,2,1,2,0,2,0,0,0,7,0,0,0,0,1,0,0,13.0
+25418,Nutribullet Treviso Basket,Jp Macura,1,31.0,19,3,7,4,9,1,1,3,5,0,3,2,0,2,6,0,6.0
+25418,Nutribullet Treviso Basket,Valentine Chery,0,13.0,7,3,6,0,0,1,2,2,1,0,1,1,0,5,2,0,14.0
+25418,Longobardi Scafati Basket,Alessandro Lever,0,14.0,6,0,0,1,3,3,4,0,3,0,0,1,0,4,2,0,-18.0
+25418,Longobardi Scafati Basket,Charlie Edward Moore,1,27.0,8,2,9,1,3,1,2,1,3,6,4,1,0,2,3,2,-1.0
+25418,Longobardi Scafati Basket,Marco Ceron,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,-1.0
+25418,Longobardi Scafati Basket,Mezie Offurum,1,31.0,10,3,7,0,2,4,6,3,4,2,1,1,0,3,4,0,-2.0
+25418,Longobardi Scafati Basket,Rodney Mcgruder,0,18.0,8,4,5,0,2,0,0,0,1,0,0,4,0,2,0,1,-6.0
+25418,Longobardi Scafati Basket,Ze'Rik Onyema,1,25.0,7,3,5,0,0,1,2,2,6,1,1,0,0,3,3,0,6.0
+25418,Longobardi Scafati Basket,Bruno Mascolo,1,35.0,15,5,9,1,2,2,2,0,3,3,5,0,0,1,2,1,-18.0
+25418,Longobardi Scafati Basket,Brandon Johnson,1,28.0,11,0,4,3,5,2,3,1,3,2,0,0,0,2,4,0,-6.0
+25418,Longobardi Scafati Basket,Mehdy Ngouama,0,21.0,16,1,4,3,6,5,7,1,1,2,1,0,0,4,4,0,-4.0
+25419,Umana Reyer Venezia,Octavio Maretto,0,9.0,3,0,2,1,1,0,0,1,1,0,1,0,0,1,0,1,22.0
+25419,Umana Reyer Venezia,Giovanni De Nicolao,0,14.0,2,1,3,0,1,0,0,0,1,1,0,0,0,3,0,0,0.0
+25419,Umana Reyer Venezia,Leonardo Candi,1,21.0,14,2,5,2,3,4,4,1,2,2,3,1,0,4,4,0,-1.0
+25419,Umana Reyer Venezia,Ky Bowman,0,10.0,2,0,0,0,1,2,2,0,0,1,1,0,0,0,1,0,-6.0
+25419,Umana Reyer Venezia,Sir'Jabari Rice,0,22.0,16,6,8,1,1,1,2,0,7,1,4,1,0,0,5,0,10.0
+25419,Umana Reyer Venezia,Enoch Boakye,0,13.0,2,1,4,0,0,0,0,4,2,0,3,0,0,3,1,0,-10.0
+25419,Umana Reyer Venezia,Jordan Parks,1,32.0,22,3,5,5,6,1,3,2,7,0,2,3,2,2,3,0,13.0
+25419,Umana Reyer Venezia,Glynn Watson,1,29.0,13,2,8,3,6,0,0,2,2,6,2,2,0,3,2,0,10.0
+25419,Umana Reyer Venezia,Kyle Wiltjer,1,15.0,5,1,4,0,1,3,3,0,2,0,0,0,0,0,1,0,-11.0
+25419,Umana Reyer Venezia,Sasha Grant,0,9.0,0,0,0,0,2,0,0,0,2,0,1,0,0,0,0,0,-8.0
+25419,Umana Reyer Venezia,Amedeo Tessitori,1,26.0,9,2,5,1,1,2,2,2,3,6,2,0,0,3,2,0,16.0
+25419,Maxima Roma,Miro Bilan,1,31.0,26,12,16,0,1,2,5,4,4,1,2,0,0,2,4,0,-5.0
+25419,Maxima Roma,Aaron Holiday,1,19.0,5,1,2,1,7,0,0,0,2,3,2,0,0,1,3,0,-1.0
+25419,Maxima Roma,Hunter Tyson,1,23.0,10,1,3,2,7,2,2,2,4,0,0,0,0,2,2,1,-8.0
+25419,Maxima Roma,Mirza Alibegovic,0,22.0,6,0,0,1,5,3,3,0,2,4,0,0,0,3,2,0,-6.0
+25419,Maxima Roma,Giovanni Veronesi,0,25.0,4,2,2,0,6,0,0,1,0,1,2,3,0,3,1,0,-9.0
+25419,Maxima Roma,Xavier Moon,1,33.0,16,8,10,0,1,0,1,1,3,6,3,1,0,2,5,0,-2.0
+25419,Maxima Roma,Federico Bonacini,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0
+25419,Maxima Roma,Carl Wheatle,1,20.0,5,0,4,1,2,2,2,1,2,1,2,2,0,3,1,0,-3.0
+25419,Maxima Roma,Gora Camara,0,5.0,3,1,2,0,0,1,1,0,1,0,0,0,0,0,1,1,1.0
+25419,Maxima Roma,John Brown,0,21.0,6,3,6,0,0,0,0,3,2,1,2,4,1,3,0,0,-2.0
+25420,Napoli Basketball,Marco Spissu,0,25.0,16,3,3,2,4,4,4,1,2,2,1,0,0,1,2,0,-10.0
+25420,Napoli Basketball,Zac Seljaas,1,24.0,10,2,4,2,8,0,1,2,4,1,0,0,0,5,2,0,-2.0
+25420,Napoli Basketball,Jeff Dowtin,1,27.0,15,3,5,2,5,3,5,0,3,6,0,1,0,2,4,0,4.0
+25420,Napoli Basketball,Leonardo Faggian,1,10.0,2,1,3,0,3,0,1,3,1,2,1,3,0,3,1,0,-2.0
+25420,Napoli Basketball,John Petrucelli,0,28.0,8,1,4,2,4,0,0,1,0,3,2,2,0,4,2,0,1.0
+25420,Napoli Basketball,Jack White,0,27.0,14,4,4,2,7,0,0,3,7,0,3,0,1,2,1,0,4.0
+25420,Napoli Basketball,Kaleb Tarczewski,1,8.0,5,2,2,0,0,1,1,1,3,0,1,0,2,1,3,0,2.0
+25420,Napoli Basketball,Guglielmo Caruso,0,13.0,6,1,3,0,0,4,4,3,2,1,0,0,0,2,3,0,1.0
+25420,Napoli Basketball,Leonardo Totè,0,8.0,3,1,2,0,0,1,4,0,0,2,1,0,0,1,2,0,-8.0
+25420,Napoli Basketball,Jahmi'Us Ramsey,1,30.0,11,3,5,1,3,2,3,0,2,4,2,2,0,4,2,0,15.0
+25420,Pallacanestro Trieste,Colbey Ross,1,30.0,8,3,5,0,5,2,2,0,8,9,2,0,0,5,8,1,14.0
+25420,Pallacanestro Trieste,Lodovico Deangeli,0,22.0,11,1,1,2,4,3,4,0,0,1,2,0,0,1,2,0,-4.0
+25420,Pallacanestro Trieste,Langston Galloway,1,33.0,22,2,6,5,9,3,4,0,4,1,0,0,0,1,5,0,-7.0
+25420,Pallacanestro Trieste,Michele Ruzzier,0,17.0,3,1,1,0,0,1,2,0,0,3,2,1,0,1,1,0,-8.0
+25420,Pallacanestro Trieste,Francesco Candussi,0,17.0,9,0,1,3,4,0,0,1,4,1,1,0,0,5,0,0,1.0
+25420,Pallacanestro Trieste,Luka Brajkovic,1,19.0,0,0,1,0,0,0,2,2,2,3,1,0,0,3,1,1,3.0
+25420,Pallacanestro Trieste,Lajae Jones,1,31.0,16,1,6,4,16,2,3,4,5,2,2,2,0,2,3,1,-1.0
+25420,Pallacanestro Trieste,Sean Mcdermott,1,28.0,20,3,3,4,5,2,5,2,2,1,3,1,0,4,5,0,4.0
+25420,Pallacanestro Trieste,Davide Paiano,0,3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-7.0
+25422,Acqua S.Bernardo Cantù,Savion Flagg,1,33.0,13,3,10,2,5,1,2,0,3,4,1,0,0,2,3,1,-21.0
+25422,Acqua S.Bernardo Cantù,Hassani Gravett,1,30.0,6,1,6,1,3,1,2,0,6,11,0,0,0,3,4,0,-1.0
+25422,Acqua S.Bernardo Cantù,Leonardo Okeke,0,22.0,8,4,5,0,0,0,4,2,2,0,2,0,0,4,5,0,-17.0
+25422,Acqua S.Bernardo Cantù,Riccardo Moraschini,1,32.0,9,0,3,3,4,0,0,0,7,7,1,0,0,3,2,0,0.0
+25422,Acqua S.Bernardo Cantù,Simone Ventura,0,2.0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,-5.0
+25422,Acqua S.Bernardo Cantù,Chad Brown,1,15.0,7,2,4,0,0,3,4,0,3,0,0,0,0,1,2,1,4.0
+25422,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,18.0,5,1,1,1,1,0,0,0,2,1,0,0,0,5,0,0,-9.0
+25422,Acqua S.Bernardo Cantù,Davide Moretti,0,15.0,8,2,4,1,1,1,1,0,1,1,0,0,0,0,1,0,-8.0
+25422,Acqua S.Bernardo Cantù,Liam Udom,0,3.0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,-2.0
+25422,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,27.0,14,0,3,4,7,2,2,2,1,1,3,1,1,3,3,0,8.0
+25422,Acqua S.Bernardo Cantù,Erick Green,0,28.0,22,7,9,2,6,2,3,0,2,0,0,0,0,0,2,0,-19.0
+25422,Bertram Derthona Tortona,Christian Vital,0,24.0,20,5,7,2,7,4,5,0,3,2,0,0,0,2,3,0,10.0
+25422,Bertram Derthona Tortona,Prentiss Hubb,1,29.0,14,3,8,2,5,2,3,0,4,10,0,0,0,4,4,0,12.0
+25422,Bertram Derthona Tortona,Justin Gorham,1,29.0,8,3,4,0,3,2,2,0,5,2,2,1,0,3,1,0,10.0
+25422,Bertram Derthona Tortona,Andrea Pecchia,0,23.0,2,1,1,0,1,0,0,1,3,0,0,0,0,2,0,0,3.0
+25422,Bertram Derthona Tortona,Amar Alibegovic,0,18.0,13,4,7,1,3,2,3,1,0,2,1,0,1,2,3,1,2.0
+25422,Bertram Derthona Tortona,Giordano Bortolani,0,16.0,9,3,5,1,2,0,0,0,2,2,0,1,0,2,3,0,-2.0
+25422,Bertram Derthona Tortona,Dominik Olejniczak,1,27.0,20,9,11,0,0,2,2,5,6,2,0,1,1,1,3,0,13.0
+25422,Bertram Derthona Tortona,Dante Maddox,1,28.0,16,3,5,3,6,1,2,0,2,3,0,1,0,1,2,0,19.0
+25422,Bertram Derthona Tortona,Karim Jallow,1,13.0,4,2,4,0,0,0,0,0,1,1,0,0,0,2,0,0,2.0
+25422,Bertram Derthona Tortona,Paul Eboua,0,18.0,0,0,0,0,0,0,0,1,5,2,0,0,0,4,3,0,1.0
+25423,APU Old Wild West Udine,Igor Stjepanovic,0,19.0,2,1,2,0,3,0,0,0,0,2,2,0,0,2,0,1,2.0
+25423,APU Old Wild West Udine,Joseph Mobio,1,18.0,5,1,3,1,2,0,0,1,4,0,2,0,1,3,0,1,-19.0
+25423,APU Old Wild West Udine,Skylar Spencer,1,21.0,6,3,6,0,1,0,0,2,4,0,1,2,0,2,2,0,-22.0
+25423,APU Old Wild West Udine,Lorenzo Bucarelli,1,17.0,11,1,2,2,4,3,4,0,2,3,2,1,0,2,4,0,-4.0
+25423,APU Old Wild West Udine,Eimantas Bendzius,0,11.0,3,0,2,1,3,0,0,0,1,0,1,0,0,1,0,0,6.0
+25423,APU Old Wild West Udine,Raequan Battle,1,21.0,16,2,3,3,7,3,4,1,1,0,3,1,1,5,3,1,-9.0
+25423,APU Old Wild West Udine,Nick Mcglynn,0,17.0,6,3,4,0,0,0,0,1,2,2,2,1,1,2,0,0,9.0
+25423,APU Old Wild West Udine,Andrea Calzavara,0,31.0,12,3,6,2,4,0,2,0,3,7,2,3,0,1,11,3,-6.0
+25423,APU Old Wild West Udine,Matteo Cavallero,0,16.0,3,0,1,1,3,0,0,0,0,0,1,0,0,1,0,0,-5.0
+25423,APU Old Wild West Udine,Denzel Valentine,1,29.0,6,0,1,1,6,3,3,0,4,2,3,0,0,3,2,0,-17.0
+25423,Armani Olimpia Milano,Jason Burnell,0,22.0,10,2,2,2,4,0,0,0,2,1,1,0,0,1,0,0,6.0
+25423,Armani Olimpia Milano,R.J. Cole,0,17.0,12,1,4,2,3,4,4,0,3,3,0,1,0,1,3,0,2.0
+25423,Armani Olimpia Milano,Moses Wright,1,24.0,13,6,9,0,0,1,2,0,3,0,3,2,3,3,4,1,14.0
+25423,Armani Olimpia Milano,Ousmane Diop,0,12.0,3,1,1,0,0,1,2,0,2,0,3,2,1,2,1,0,0.0
+25423,Armani Olimpia Milano,Stefano Tonut,0,7.0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,1,0,-3.0
+25423,Armani Olimpia Milano,Leandro Bolmaro,1,25.0,10,4,6,0,1,2,2,1,6,3,0,0,0,4,5,1,15.0
+25423,Armani Olimpia Milano,Darius Thompson,1,25.0,13,2,6,2,4,3,4,1,3,7,2,2,1,4,2,1,17.0
+25423,Armani Olimpia Milano,Giampaolo Ricci,1,15.0,3,0,1,1,2,0,0,2,1,0,2,0,1,2,1,0,12.0
+25423,Armani Olimpia Milano,Diego Flaccadori,0,9.0,4,2,3,0,0,0,0,0,0,0,0,0,0,1,0,0,3.0
+25423,Armani Olimpia Milano,Marko Guduric,0,22.0,11,2,3,1,4,4,6,0,2,2,2,0,0,1,4,0,1.0
+25423,Armani Olimpia Milano,Garrison Mathews,1,15.0,4,0,0,1,4,1,2,1,1,1,2,1,0,2,1,0,4.0
+25423,Armani Olimpia Milano,Nicola Akele,0,7.0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,-6.0
+25426,Dolomiti Energia Trentino,Darius Brown,0,23.0,9,3,3,0,3,3,3,1,3,7,3,1,0,2,3,0,20.0
+25426,Dolomiti Energia Trentino,Charles Brown,1,28.0,24,3,5,5,7,3,4,0,4,1,3,0,1,0,3,0,2.0
+25426,Dolomiti Energia Trentino,Alessandro Bertini,1,23.0,3,0,1,1,4,0,0,1,1,2,1,0,0,2,1,0,10.0
+25426,Dolomiti Energia Trentino,Cheickh Niang,1,20.0,11,3,4,1,2,2,2,0,2,1,0,0,0,3,4,1,12.0
+25426,Dolomiti Energia Trentino,Quincy Olivari,1,30.0,37,7,8,5,13,8,8,1,3,3,4,1,0,2,6,0,8.0
+25426,Dolomiti Energia Trentino,Toto Forray,0,7.0,2,1,1,0,0,0,0,1,0,2,0,0,0,1,0,0,-3.0
+25426,Dolomiti Energia Trentino,Federico Cattapan,0,3.0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,3.0
+25426,Dolomiti Energia Trentino,Selom Mawugbe,1,32.0,4,2,2,0,0,0,0,3,6,0,1,2,2,1,3,0,5.0
+25426,Dolomiti Energia Trentino,Isaiah Bigelow,0,26.0,7,0,2,2,5,1,2,1,5,2,2,0,0,2,2,1,4.0
+25426,Dolomiti Energia Trentino,Mansour Bayo,0,8.0,3,1,1,0,0,1,2,0,1,0,0,0,2,2,1,0,9.0
+25426,Napoli Basketball,Marco Spissu,0,24.0,14,3,5,2,6,2,2,0,0,3,1,1,0,2,1,1,-13.0
+25426,Napoli Basketball,Zac Seljaas,1,21.0,7,2,4,1,6,0,0,3,1,2,1,2,0,2,1,2,-3.0
+25426,Napoli Basketball,Jeff Dowtin,1,27.0,15,1,5,4,5,1,2,0,3,3,1,0,0,3,1,0,-9.0
+25426,Napoli Basketball,Leonardo Faggian,1,18.0,5,1,2,0,1,3,3,1,2,2,0,1,0,2,2,0,1.0
+25426,Napoli Basketball,John Petrucelli,0,23.0,8,1,3,2,6,0,0,3,1,3,2,1,0,5,1,1,-11.0
+25426,Napoli Basketball,Assane Sankare,0,12.0,2,0,2,0,0,2,2,0,0,0,1,1,0,1,1,0,-5.0
+25426,Napoli Basketball,Jack White,0,21.0,8,1,2,2,4,0,0,3,3,1,1,0,0,0,1,0,-26.0
+25426,Napoli Basketball,Kaleb Tarczewski,1,10.0,2,0,1,0,0,2,2,0,0,0,2,0,0,2,1,0,-1.0
+25426,Napoli Basketball,Guglielmo Caruso,0,13.0,5,2,6,0,0,1,3,2,2,1,1,0,1,3,3,1,8.0
+25426,Napoli Basketball,Leonardo Totè,0,3.0,2,1,2,0,0,0,0,1,2,0,2,0,0,1,0,0,-5.0
+25426,Napoli Basketball,Jahmi'Us Ramsey,1,28.0,18,2,4,3,6,5,5,0,2,4,2,2,1,2,3,0,-6.0
+25428,Pallacanestro Trieste,Colbey Ross,1,23.0,13,3,6,0,0,7,8,1,2,10,5,2,0,4,6,0,-8.0
+25428,Pallacanestro Trieste,Abramo Canka,0,3.0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,-8.0
+25428,Pallacanestro Trieste,Lodovico Deangeli,0,25.0,8,1,1,2,3,0,0,0,3,0,2,1,0,1,0,0,5.0
+25428,Pallacanestro Trieste,Langston Galloway,1,30.0,18,0,4,4,10,6,7,0,4,3,2,3,0,4,5,2,1.0
+25428,Pallacanestro Trieste,Michele Ruzzier,0,20.0,8,2,2,1,2,1,1,0,1,5,4,0,0,4,2,0,0.0
+25428,Pallacanestro Trieste,Francesco Candussi,0,9.0,2,0,1,0,1,2,2,2,0,0,1,0,0,0,1,0,-13.0
+25428,Pallacanestro Trieste,Luka Brajkovic,1,19.0,9,2,2,0,0,5,6,2,3,0,0,0,0,1,5,0,-1.0
+25428,Pallacanestro Trieste,Lajae Jones,1,35.0,16,2,5,2,6,6,7,1,8,0,3,2,3,2,4,2,-1.0
+25428,Pallacanestro Trieste,Sean Mcdermott,1,36.0,15,3,5,3,12,0,0,1,3,1,0,1,0,3,0,1,0.0
+25428,UNA Hotels Reggio Emilia,Jaylen Barford,1,28.0,14,3,8,2,5,2,3,1,2,1,3,0,1,3,2,2,9.0
+25428,UNA Hotels Reggio Emilia,Jt Thor,0,28.0,5,1,6,1,4,0,0,2,5,1,7,3,2,4,0,1,-3.0
+25428,UNA Hotels Reggio Emilia,Tomas Woldetensae,1,13.0,0,0,1,0,1,0,0,0,2,0,1,0,1,1,0,0,-9.0
+25428,UNA Hotels Reggio Emilia,Riccardo Visconti,0,25.0,19,3,4,4,6,1,1,1,0,2,0,3,0,0,2,0,9.0
+25428,UNA Hotels Reggio Emilia,Troy Caupain,0,32.0,17,3,5,3,5,2,2,0,1,8,2,2,1,3,2,0,9.0
+25428,UNA Hotels Reggio Emilia,Lorenzo Uglietti,1,14.0,4,2,3,0,0,0,0,1,2,1,3,0,0,4,0,0,12.0
+25428,UNA Hotels Reggio Emilia,Luca Severini,1,27.0,15,3,3,3,5,0,0,4,4,1,2,1,0,2,3,0,9.0
+25428,UNA Hotels Reggio Emilia,Elhadji Fainke,1,2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,-1.0
+25428,UNA Hotels Reggio Emilia,Jaime Echenique,0,8.0,6,3,5,0,0,0,0,0,2,0,0,0,0,3,1,0,-5.0
+25428,UNA Hotels Reggio Emilia,Speedy Smith,0,23.0,14,3,3,0,2,8,11,0,4,5,0,3,0,1,10,0,-5.0
+25424,Virtus Costa Bologna,Rasheed Bello,0,16.0,13,3,6,1,3,4,4,2,0,3,2,1,0,2,2,0,-4.0
+25424,Virtus Costa Bologna,Trent Frazier,1,24.0,15,0,1,4,6,3,4,0,3,7,0,1,0,2,2,0,15.0
+25424,Virtus Costa Bologna,Marcus Carr,1,24.0,27,5,6,5,9,2,3,0,2,6,3,0,0,3,4,0,9.0
+25424,Virtus Costa Bologna,Wendell Moore,1,19.0,7,0,2,2,5,1,2,0,1,2,0,2,0,1,2,0,10.0
+25424,Virtus Costa Bologna,Tommaso Baldasso,0,15.0,3,0,1,1,5,0,0,0,1,1,1,0,0,1,1,0,-6.0
+25424,Virtus Costa Bologna,Matteo Baiocchi,0,1.0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,-3.0
+25424,Virtus Costa Bologna,Daniel Hackett,0,17.0,5,1,2,1,2,0,0,1,0,2,1,0,0,1,2,0,2.0
+25424,Virtus Costa Bologna,Francesco Ferrari,1,20.0,4,2,2,0,2,0,0,1,2,1,1,1,1,4,1,0,-3.0
+25424,Virtus Costa Bologna,Aliou Diarra,0,18.0,15,5,6,0,0,5,7,1,5,0,1,0,3,3,4,0,7.0
+25424,Virtus Costa Bologna,Bo Klintman,0,25.0,8,2,4,1,3,1,1,1,9,3,1,0,0,2,1,0,6.0
+25424,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,18.0,16,6,6,0,0,4,5,1,4,0,1,0,0,1,3,0,4.0
+25424,Virtus Costa Bologna,Abass Awudu Abass,0,3.0,2,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,-2.0
+25424,BC Roma,Niccolò Mannion,1,32.0,26,6,10,4,9,2,2,1,0,12,1,1,0,0,3,0,-3.0
+25424,BC Roma,Paul Watson,1,28.0,16,2,3,4,7,0,0,1,3,2,2,1,0,4,0,1,-9.0
+25424,BC Roma,Corey Davis,0,30.0,16,4,6,2,7,2,2,0,2,5,2,3,0,4,2,0,0.0
+25424,BC Roma,Giovanni Emejuru,0,4.0,0,0,1,0,0,0,0,0,2,0,0,0,0,1,0,1,-1.0
+25424,BC Roma,Trentyn Flowers,0,19.0,6,3,4,0,2,0,0,2,5,2,1,0,0,1,0,1,-7.0
+25424,BC Roma,Arturs Strautins,1,32.0,19,1,3,3,9,8,10,2,6,1,2,0,0,5,7,0,-3.0
+25424,BC Roma,Giannis Odzebe,1,9.0,4,0,0,1,1,1,2,0,0,0,0,0,0,2,1,0,-2.0
+25424,BC Roma,Marko Simonovic,0,22.0,14,4,5,0,2,6,6,2,2,1,0,1,0,3,3,1,3.0
+25424,BC Roma,Kelly Olynyk,1,19.0,6,2,5,0,2,2,3,2,1,0,2,1,0,2,3,0,-10.0
+25424,BC Roma,Andrea Mezzanotte,0,4.0,3,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,-3.0
+25424,BC Roma,Mike Iuzzolino,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0
+25425,Tezenis Verona,Federico Poser,0,13.0,2,1,1,0,0,0,0,0,3,0,1,0,0,4,2,0,-7.0
+25425,Tezenis Verona,Mike Tobey,1,27.0,16,5,5,2,2,0,0,1,5,0,0,1,2,1,1,0,15.0
+25425,Tezenis Verona,Andrea Loro,1,29.0,3,0,1,1,5,0,0,0,4,2,0,0,0,2,0,1,12.0
+25425,Tezenis Verona,Andrew Andrews,1,25.0,16,2,7,2,5,6,7,1,1,5,3,0,1,4,8,1,4.0
+25425,Tezenis Verona,Lorenzo Ambrosin,1,19.0,3,1,3,0,2,1,2,0,2,0,2,0,0,4,3,0,6.0
+25425,Tezenis Verona,Federico Zampini,0,27.0,27,5,6,2,2,11,15,0,1,2,1,0,0,2,7,0,4.0
+25425,Tezenis Verona,Rj Melendez,0,28.0,15,6,7,0,1,3,4,5,0,2,1,5,1,4,3,0,12.0
+25425,Tezenis Verona,Milan Barbitch,0,14.0,8,3,5,0,0,2,2,0,3,0,0,0,0,0,2,1,2.0
+25425,Tezenis Verona,Jermaine Samuels,1,18.0,7,2,4,1,1,0,0,2,1,1,2,0,0,3,1,0,-8.0
+25425,APU Old Wild West Udine,Igor Stjepanovic,0,4.0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,0,0,-8.0
+25425,APU Old Wild West Udine,Joseph Mobio,1,30.0,4,2,3,0,1,0,0,4,3,0,1,0,0,1,1,1,-4.0
+25425,APU Old Wild West Udine,Skylar Spencer,0,26.0,7,3,4,0,0,1,4,3,1,0,1,1,2,1,2,0,-10.0
+25425,APU Old Wild West Udine,Lorenzo Bucarelli,1,22.0,19,4,9,3,4,2,4,1,1,3,0,1,0,5,5,2,-4.0
+25425,APU Old Wild West Udine,Raequan Battle,1,28.0,23,5,6,2,8,7,7,2,4,0,5,1,1,5,4,0,4.0
+25425,APU Old Wild West Udine,Nick Mcglynn,1,14.0,2,1,2,0,0,0,2,2,1,0,1,1,0,2,2,0,2.0
+25425,APU Old Wild West Udine,Andrea Calzavara,0,26.0,10,2,8,0,2,6,7,2,2,7,2,0,0,5,4,1,-11.0
+25425,APU Old Wild West Udine,Matteo Cavallero,0,13.0,5,0,0,1,3,2,2,1,2,0,1,0,0,2,2,0,-5.0
+25425,APU Old Wild West Udine,Denzel Valentine,1,37.0,19,1,2,5,11,2,2,1,2,1,1,0,0,3,2,0,-4.0
+25427,Bertram Derthona Tortona,Christian Vital,0,21.0,14,0,2,4,8,2,4,1,5,2,1,0,0,2,7,0,-7.0
+25427,Bertram Derthona Tortona,Prentiss Hubb,1,28.0,11,2,3,1,6,4,6,0,0,5,1,0,1,1,3,0,4.0
+25427,Bertram Derthona Tortona,Justin Gorham,1,20.0,10,4,7,0,1,2,4,4,4,0,0,2,0,5,2,1,1.0
+25427,Bertram Derthona Tortona,Andrea Pecchia,0,10.0,0,0,1,0,0,0,0,1,1,3,0,0,0,0,2,0,10.0
+25427,Bertram Derthona Tortona,Amar Alibegovic,0,21.0,10,2,3,2,3,0,0,1,4,1,2,0,0,1,0,0,-1.0
+25427,Bertram Derthona Tortona,Giordano Bortolani,0,8.0,2,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,-8.0
+25427,Bertram Derthona Tortona,Dominik Olejniczak,1,19.0,10,5,6,0,0,0,0,4,3,0,0,2,0,5,2,0,1.0
+25427,Bertram Derthona Tortona,Dante Maddox,1,20.0,10,2,4,1,5,3,3,1,5,3,1,2,0,0,4,0,8.0
+25427,Bertram Derthona Tortona,Karim Jallow,1,33.0,8,3,7,0,1,2,4,1,3,3,3,0,0,2,3,3,3.0
+25427,Bertram Derthona Tortona,Paul Eboua,0,20.0,8,2,5,1,3,1,2,2,2,0,0,0,0,4,3,2,4.0
+25427,Armani Olimpia Milano,Jason Burnell,1,19.0,9,0,2,3,5,0,2,1,2,2,1,0,0,0,2,0,-10.0
+25427,Armani Olimpia Milano,R.J. Cole,0,20.0,7,2,4,1,4,0,0,2,2,2,2,0,0,4,2,0,6.0
+25427,Armani Olimpia Milano,Moses Wright,1,28.0,12,3,6,1,2,3,5,6,3,0,0,1,2,4,3,1,-1.0
+25427,Armani Olimpia Milano,Ousmane Diop,0,12.0,6,3,7,0,0,0,0,2,0,0,1,0,1,1,0,0,-2.0
+25427,Armani Olimpia Milano,Stefano Tonut,1,16.0,2,1,1,0,1,0,0,0,0,0,0,2,0,2,2,0,-4.0
+25427,Armani Olimpia Milano,Darius Thompson,1,8.0,0,0,2,0,0,0,0,0,0,2,1,0,1,0,0,0,-3.0
+25427,Armani Olimpia Milano,Giampaolo Ricci,0,23.0,15,0,2,5,9,0,0,1,5,1,0,1,2,4,1,0,4.0
+25427,Armani Olimpia Milano,Diego Flaccadori,0,7.0,0,0,1,0,1,0,0,0,0,0,0,0,0,3,0,0,-3.0
+25427,Armani Olimpia Milano,Devon Hall,1,29.0,19,3,5,3,6,4,6,0,4,6,2,0,0,1,4,0,4.0
+25427,Armani Olimpia Milano,Marko Guduric,0,20.0,8,0,1,1,4,5,6,0,1,3,1,1,0,4,4,0,-2.0
+25427,Armani Olimpia Milano,Garrison Mathews,0,18.0,2,1,1,0,3,0,0,0,4,0,1,0,0,4,1,0,-4.0
+25429,Maxima Roma,Miro Bilan,1,25.0,10,4,10,0,0,2,2,2,5,1,2,1,0,2,3,1,10.0
+25429,Maxima Roma,Aaron Holiday,1,23.0,28,5,6,5,7,3,3,1,1,5,1,0,0,4,4,0,12.0
+25429,Maxima Roma,Hunter Tyson,1,21.0,10,2,3,2,4,0,0,1,5,1,0,0,0,2,0,0,9.0
+25429,Maxima Roma,Mirza Alibegovic,0,25.0,14,1,1,3,8,3,3,2,2,4,2,0,0,0,2,0,13.0
+25429,Maxima Roma,Giovanni Veronesi,0,25.0,13,3,3,2,9,1,3,2,0,1,1,1,0,1,1,0,13.0
+25429,Maxima Roma,Xavier Moon,1,32.0,17,4,6,2,7,3,3,1,2,9,4,2,0,3,5,0,7.0
+25429,Maxima Roma,Federico Bonacini,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0
+25429,Maxima Roma,Carl Wheatle,1,14.0,3,1,2,0,4,1,2,2,0,1,1,2,0,1,1,0,6.0
+25429,Maxima Roma,Gora Camara,0,14.0,2,0,0,0,0,2,4,2,2,1,0,1,0,2,3,0,4.0
+25429,Maxima Roma,John Brown,0,20.0,11,3,4,0,0,5,6,3,1,1,1,0,0,4,3,0,11.0
+25429,Nutribullet Treviso Basket,Alessandro Cappelletti,0,30.0,9,3,10,0,3,3,4,0,6,8,5,2,0,1,4,0,-16.0
+25429,Nutribullet Treviso Basket,Brekkott Chapman,1,35.0,23,5,6,2,4,7,8,3,0,0,0,0,0,2,6,0,-21.0
+25429,Nutribullet Treviso Basket,Dewayne Russell,1,36.0,16,6,10,0,6,4,4,0,3,11,1,2,0,1,5,0,-17.0
+25429,Nutribullet Treviso Basket,Federico Miaschi,1,24.0,14,4,5,1,1,3,8,1,0,1,1,1,0,5,3,0,-6.0
+25429,Nutribullet Treviso Basket,Ike Anigbogu,1,26.0,14,7,12,0,1,0,0,6,3,1,3,0,1,3,0,0,-18.0
+25429,Nutribullet Treviso Basket,Gregorio Allinei,0,16.0,2,1,1,0,3,0,0,0,0,0,0,0,0,3,0,0,-14.0
+25429,Nutribullet Treviso Basket,Matteo Chillo,0,12.0,2,1,2,0,0,0,0,0,0,1,1,1,0,2,0,0,4.0
+25429,Nutribullet Treviso Basket,Jp Macura,1,7.0,5,1,1,1,2,0,0,0,3,0,1,0,0,0,0,0,2.0
+25429,Nutribullet Treviso Basket,Valentine Chery,0,14.0,6,3,3,0,0,0,0,3,2,1,1,0,0,5,1,0,1.0
+25430,Longobardi Scafati Basket,Alessandro Lever,0,10.0,2,1,3,0,1,0,0,0,1,1,2,0,0,3,0,0,1.0
+25430,Longobardi Scafati Basket,Charlie Edward Moore,1,29.0,22,5,8,3,4,3,7,1,0,3,6,1,0,2,6,1,0.0
+25430,Longobardi Scafati Basket,Marco Ceron,0,9.0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,3.0
+25430,Longobardi Scafati Basket,Mezie Offurum,1,30.0,14,5,6,0,2,4,6,0,1,1,0,2,0,3,6,0,11.0
+25430,Longobardi Scafati Basket,Ze'Rik Onyema,1,31.0,12,5,8,0,0,2,2,5,6,1,1,0,2,1,3,0,16.0
+25430,Longobardi Scafati Basket,Bruno Mascolo,1,31.0,10,4,9,0,1,2,2,0,6,1,1,1,0,1,2,0,18.0
+25430,Longobardi Scafati Basket,Brandon Johnson,1,29.0,0,0,3,0,3,0,0,0,6,1,0,0,0,2,1,2,7.0
+25430,Longobardi Scafati Basket,Mehdy Ngouama,0,25.0,15,3,4,2,4,3,3,0,0,1,1,0,0,1,3,0,0.0
+25430,Acqua S.Bernardo Cantù,Savion Flagg,1,25.0,0,0,1,0,3,0,0,0,3,1,3,0,0,3,1,0,-9.0
+25430,Acqua S.Bernardo Cantù,Hassani Gravett,1,23.0,8,1,3,2,5,0,0,0,2,3,3,1,0,3,1,1,0.0
+25430,Acqua S.Bernardo Cantù,Leonardo Okeke,1,26.0,4,1,3,0,0,2,4,1,5,0,2,1,2,4,2,0,-10.0
+25430,Acqua S.Bernardo Cantù,Riccardo Moraschini,1,22.0,5,0,3,1,3,2,4,0,1,0,2,1,0,2,3,1,-7.0
+25430,Acqua S.Bernardo Cantù,Michael Solomon Smith,0,11.0,6,2,4,0,1,2,2,0,0,2,0,0,0,1,2,0,5.0
+25430,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,14.0,7,2,6,1,4,0,0,0,2,1,3,0,0,3,2,0,-6.0
+25430,Acqua S.Bernardo Cantù,Davide Moretti,0,15.0,8,1,1,2,3,0,0,0,0,0,0,0,0,2,1,0,-18.0
+25430,Acqua S.Bernardo Cantù,Liam Udom,0,11.0,0,0,0,0,0,0,0,0,3,0,0,0,0,2,0,0,-8.0
+25430,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,33.0,15,2,3,3,5,2,2,2,1,2,2,0,1,3,2,0,-8.0
+25430,Acqua S.Bernardo Cantù,Erick Green,0,20.0,14,3,5,2,4,2,2,1,0,1,2,0,0,2,1,0,-19.0
+25431,Openjobmetis Varese,Davide Alviti,1,27.0,17,1,2,3,6,6,6,1,3,2,0,1,0,2,4,1,21.0
+25431,Openjobmetis Varese,David Duke,1,23.0,11,2,5,0,2,7,8,1,1,4,1,0,0,4,5,0,10.0
+25431,Openjobmetis Varese,Mauro Villa,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0
+25431,Openjobmetis Varese,William Mcdowell-White,0,14.0,8,4,6,0,0,0,0,0,1,2,0,0,0,4,1,0,16.0
+25431,Openjobmetis Varese,Stefan Nikolic,1,28.0,6,2,3,0,1,2,3,1,5,4,2,0,1,1,4,0,17.0
+25431,Openjobmetis Varese,Hunter Hale,1,27.0,30,3,4,7,12,3,4,1,2,3,5,1,0,3,2,1,25.0
+25431,Openjobmetis Varese,Matteo Librizzi,0,16.0,5,0,1,1,4,2,4,0,2,1,1,0,0,1,3,1,-2.0
+25431,Openjobmetis Varese,Ismael Kamagate,1,28.0,8,3,4,0,0,2,6,3,7,2,0,2,1,3,4,1,20.0
+25431,Openjobmetis Varese,Isaiah Roby,0,12.0,7,0,2,2,4,1,2,1,5,0,1,0,0,0,1,1,2.0
+25431,Openjobmetis Varese,Maximilian Ladurner,0,6.0,2,1,3,0,0,0,0,0,0,1,0,0,0,2,0,0,6.0
+25431,Openjobmetis Varese,Iris Ikangi,0,18.0,2,1,4,0,2,0,0,0,4,2,0,0,0,2,0,0,9.0
+25431,Umana Reyer Venezia,Octavio Maretto,0,12.0,0,0,0,0,3,0,0,0,1,0,1,0,0,0,0,0,-14.0
+25431,Umana Reyer Venezia,Giovanni De Nicolao,0,14.0,7,2,3,1,4,0,0,0,2,2,0,0,0,3,1,0,-13.0
+25431,Umana Reyer Venezia,Leonardo Candi,1,24.0,12,2,6,2,3,2,2,1,2,2,1,1,0,1,3,0,-10.0
+25431,Umana Reyer Venezia,Ky Bowman,0,22.0,7,1,3,1,4,2,3,0,3,4,2,1,0,3,3,1,-7.0
+25431,Umana Reyer Venezia,Sir'Jabari Rice,0,7.0,4,1,3,0,0,2,2,1,3,1,2,0,0,4,2,0,-5.0
+25431,Umana Reyer Venezia,Enoch Boakye,1,25.0,11,5,8,0,0,1,1,2,3,1,2,0,1,3,2,0,-23.0
+25431,Umana Reyer Venezia,Jordan Parks,1,26.0,6,1,6,0,2,4,4,2,3,2,1,0,1,5,3,1,-12.0
+25431,Umana Reyer Venezia,Glynn Watson,1,28.0,10,2,3,2,6,0,0,1,3,3,2,4,0,3,2,0,-15.0
+25431,Umana Reyer Venezia,Kyle Wiltjer,1,15.0,2,1,3,0,2,0,0,1,0,1,1,0,1,1,0,0,-13.0
+25431,Umana Reyer Venezia,Sasha Grant,0,12.0,6,3,7,0,1,0,0,1,0,1,0,0,0,1,1,0,-11.0
+25431,Umana Reyer Venezia,Amedeo Tessitori,0,15.0,6,1,2,0,1,4,6,1,2,1,0,1,2,1,5,0,-2.0
+25600,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,
+25600,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25601,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+25601,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,4,2,0,2,0,0,0,0,0,
+25602,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,5,2,0,0,0,0,0,0,0,
+25602,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,4,2,0,0,0,0,0,0,0,
+25603,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+25603,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
+25604,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,
+25604,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,
+25605,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,1,1,0,0,0,0,
+25605,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,2,3,0,2,2,0,0,0,0,
+25606,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,1,5,0,1,0,0,0,0,0,
+25606,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,4,3,0,1,0,0,0,0,0,
+25607,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,2,3,0,1,0,0,0,0,0,
+25607,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,3,3,0,1,0,0,0,0,0,
+25368,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,1,0,0,0,0,0,
+25368,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,0,0,0,0,0,0,
+25369,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,6,3,0,0,0,0,0,0,0,
+25369,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,
+25371,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,6,2,0,1,0,0,0,0,0,
+25371,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,0,
+25372,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,
+25372,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,
+25373,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,3,5,0,0,0,0,1,0,0,
+25373,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,3,0,0,1,0,0,1,0,0,
+25374,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,
+25374,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25370,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,3,0,1,0,0,0,0,0,
+25370,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
+25375,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,2,3,0,1,0,0,0,0,0,
+25375,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,
+25376,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,2,3,0,0,0,0,0,0,0,
+25376,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,2,1,0,1,0,0,0,0,0,
+25377,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,1,0,0,0,0,0,
+25377,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,
+25378,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,5,0,0,0,0,0,0,0,
+25378,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,
+25379,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,1,0,0,0,0,0,
+25379,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,1,0,0,0,0,0,
+25380,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,
+25380,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,2,0,1,0,0,0,0,0,
+25381,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,2,3,0,1,0,0,0,0,0,
+25381,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,1,0,0,0,0,0,
+25382,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,0,
+25382,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,0,2,0,1,0,0,1,0,0,
+25383,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,
+25383,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
+25384,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,
+25384,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,5,1,0,1,0,0,0,0,0,
+25385,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,
+25385,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,
+25386,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,
+25386,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,2,0,0,3,0,0,1,0,0,
+25387,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,2,0,0,0,0,0,
+25387,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,5,2,0,2,0,0,0,0,0,
+25388,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,
+25388,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,0,0,0,0,0,0,
+25389,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,
+25389,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,0,
+25390,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,0,0,0,0,0,0,
+25390,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+25391,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,5,3,0,1,0,0,0,0,0,
+25391,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,1,0,0,0,0,0,
+25397,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,2,0,0,0,0,0,
+25397,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,
+25399,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,2,4,0,1,0,0,0,0,0,
+25399,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,2,4,0,0,0,0,1,0,0,
+25392,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,
+25392,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,3,5,0,1,0,0,2,0,0,
+25393,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,6,2,0,1,0,0,0,0,0,
+25393,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,4,3,0,0,0,0,1,0,0,
+25394,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,0,0,0,0,0,0,
+25394,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25395,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,4,0,1,0,0,0,0,0,
+25395,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,4,5,0,1,0,0,0,0,0,
+25396,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,
+25396,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,
+25398,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,
+25398,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,6,3,0,0,0,0,0,0,0,
+25401,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,
+25401,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,2,4,0,0,0,0,1,0,0,
+25402,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+25402,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,
+25404,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,0,
+25404,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25405,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,
+25405,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,
+25403,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,
+25403,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,2,4,0,1,0,0,0,0,0,
+25407,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,
+25407,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25400,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25400,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,1,4,0,1,0,0,0,0,0,
+25406,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,2,0,0,0,0,0,
+25406,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,
+25411,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,
+25411,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,1,0,0,0,0,
+25414,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
+25414,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,0,0,0,2,0,0,
+25409,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+25409,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,
+25410,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,2,3,0,2,0,0,0,0,0,
+25410,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,6,1,0,1,0,0,0,0,0,
+25412,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,4,0,1,0,0,0,0,0,
+25412,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,2,5,0,0,0,0,0,0,0,
+25413,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,1,2,0,1,0,0,0,0,0,
+25413,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,
+25415,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
+25415,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,
+25408,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,3,3,0,1,0,0,0,0,0,
+25408,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,4,1,0,2,0,0,0,0,0,
+25416,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,2,3,0,0,0,0,0,0,0,
+25416,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,1,0,0,0,0,0,
+25421,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,
+25421,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,3,3,0,1,0,0,0,0,0,
+25417,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,4,3,0,0,0,0,0,0,0,
+25417,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,1,0,0,0,0,0,
+25418,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
+25418,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,1,0,0,1,0,0,
+25419,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,2,0,0,1,1,0,0,0,0,
+25419,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,
+25420,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,0,5,0,2,0,0,1,0,0,
+25420,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,1,0,0,0,0,0,
+25422,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,5,4,0,0,0,0,0,0,0,
+25422,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+25423,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,6,3,0,1,0,0,0,0,0,
+25423,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25426,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,1,0,0,0,0,0,
+25426,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,2,1,0,1,0,0,0,0,0,
+25428,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,4,1,0,0,0,0,0,0,0,
+25428,UNA Hotels Reggio Emilia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,2,0,0,0,0,1,0,0,
+25424,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,
+25424,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,4,3,0,0,0,0,0,0,0,
+25425,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,1,0,0,0,0,0,
+25425,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,1,1,0,0,0,0,2,0,0,
+25427,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,
+25427,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,3,4,0,2,0,0,0,0,0,
+25429,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,0,
+25429,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
+25430,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,1,0,0,0,0,0,
+25430,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,1,6,0,2,0,0,0,0,0,
+25431,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,3,3,0,2,0,0,0,0,0,
+25431,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,3,4,0,1,0,0,0,0,0,

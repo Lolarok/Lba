@@ -12,13 +12,20 @@ import fake_streamlit as F  # noqa: E402
 
 F.install()
 
+def _last_team():
+    from lba import data as D
+    import pandas as pd
+    g = pd.read_csv(D.pick_data_dir()[0] / "games.csv")
+    return sorted(set(g["home_team"]) | set(g["away_team"]))[-1]
+
+
 PAGES = ["app.py"] + sorted(str(p.relative_to(ROOT)) for p in (ROOT / "pages").glob("*.py"))
 SCENARIOS = [
     ("base", {}),
     ("giocatore ultimo", {"Giocatore": -1}),
     ("lab squadre", {"Cosa vuoi classificare?": "Squadre"}),
     ("lab ricetta", {"Ricette pronte": "Two-way equilibrato"}),
-    ("squadra altra", {"Squadra": "Omega Basket"}),
+    ("squadra altra", {"Squadra": _last_team()}),
 ]
 
 

@@ -1,0 +1,73 @@
+game_id,round,date,home_team,away_team,home_score,away_score
+25602,1,2026-09-26,Nutribullet Treviso Basket,BC Roma,109,94
+25603,1,2026-09-26,Umana Reyer Venezia,Acqua S.Bernardo Cantù,85,73
+25605,1,2026-09-26,UNA Hotels Reggio Emilia,Dolomiti Energia Trentino,78,83
+25600,1,2026-09-27,Armani Olimpia Milano,Pallacanestro Trieste,83,79
+25601,1,2026-09-27,Bertram Derthona Tortona,Tezenis Verona,101,93
+25604,1,2026-09-27,Maxima Roma,Napoli Basketball,75,94
+25606,1,2026-09-27,Openjobmetis Varese,Virtus Costa Bologna,69,90
+25607,1,2026-09-27,APU Old Wild West Udine,Longobardi Scafati Basket,87,63
+25371,2,2026-10-03,Dolomiti Energia Trentino,Nutribullet Treviso Basket,90,93
+25373,2,2026-10-03,Napoli Basketball,UNA Hotels Reggio Emilia,99,93
+25368,2,2026-10-04,Virtus Costa Bologna,Maxima Roma,98,89
+25369,2,2026-10-04,BC Roma,Bertram Derthona Tortona,108,70
+25372,2,2026-10-04,Pallacanestro Trieste,Umana Reyer Venezia,82,87
+25374,2,2026-10-04,Longobardi Scafati Basket,Openjobmetis Varese,77,85
+25370,2,2026-10-05,Tezenis Verona,Armani Olimpia Milano,75,72
+25375,2,2026-10-05,Acqua S.Bernardo Cantù,APU Old Wild West Udine,84,85
+25381,3,2026-10-10,Openjobmetis Varese,Pallacanestro Trieste,85,84
+25383,3,2026-10-10,APU Old Wild West Udine,Dolomiti Energia Trentino,66,74
+25376,3,2026-10-11,Armani Olimpia Milano,Nutribullet Treviso Basket,106,77
+25377,3,2026-10-11,Umana Reyer Venezia,Virtus Costa Bologna,86,93
+25378,3,2026-10-11,Maxima Roma,BC Roma,96,95
+25379,3,2026-10-11,Longobardi Scafati Basket,Tezenis Verona,82,89
+25380,3,2026-10-11,UNA Hotels Reggio Emilia,Bertram Derthona Tortona,93,86
+25382,3,2026-10-11,Acqua S.Bernardo Cantù,Napoli Basketball,80,99
+25385,4,2026-10-17,BC Roma,Umana Reyer Venezia,98,104
+25384,4,2026-10-18,Virtus Costa Bologna,Longobardi Scafati Basket,108,83
+25386,4,2026-10-18,Tezenis Verona,UNA Hotels Reggio Emilia,94,81
+25387,4,2026-10-18,Dolomiti Energia Trentino,Openjobmetis Varese,87,85
+25388,4,2026-10-18,Bertram Derthona Tortona,Maxima Roma,75,89
+25389,4,2026-10-18,Pallacanestro Trieste,Acqua S.Bernardo Cantù,92,72
+25390,4,2026-10-18,Nutribullet Treviso Basket,APU Old Wild West Udine,102,86
+25391,4,2026-10-18,Napoli Basketball,Armani Olimpia Milano,82,98
+25397,5,2026-10-24,Longobardi Scafati Basket,Dolomiti Energia Trentino,87,81
+25399,5,2026-10-24,Openjobmetis Varese,BC Roma,110,103
+25392,5,2026-10-25,Armani Olimpia Milano,Virtus Costa Bologna,94,98
+25393,5,2026-10-25,Bertram Derthona Tortona,Napoli Basketball,90,92
+25394,5,2026-10-25,Pallacanestro Trieste,Tezenis Verona,108,99
+25395,5,2026-10-25,Umana Reyer Venezia,Nutribullet Treviso Basket,89,97
+25396,5,2026-10-25,Maxima Roma,APU Old Wild West Udine,81,75
+25398,5,2026-10-25,UNA Hotels Reggio Emilia,Acqua S.Bernardo Cantù,81,60
+25401,6,2026-10-31,BC Roma,Longobardi Scafati Basket,103,90
+25402,6,2026-10-31,Tezenis Verona,Openjobmetis Varese,88,99
+25404,6,2026-10-31,Nutribullet Treviso Basket,UNA Hotels Reggio Emilia,81,68
+25403,6,2026-11-01,Dolomiti Energia Trentino,Maxima Roma,62,88
+25405,6,2026-11-01,Napoli Basketball,Umana Reyer Venezia,99,81
+25407,6,2026-11-01,APU Old Wild West Udine,Bertram Derthona Tortona,86,77
+25400,6,2026-11-02,Virtus Costa Bologna,Pallacanestro Trieste,93,100
+25406,6,2026-11-02,Acqua S.Bernardo Cantù,Armani Olimpia Milano,82,95
+25414,7,2026-11-07,UNA Hotels Reggio Emilia,Umana Reyer Venezia,78,83
+25409,7,2026-11-08,Armani Olimpia Milano,Dolomiti Energia Trentino,88,86
+25410,7,2026-11-08,Bertram Derthona Tortona,Nutribullet Treviso Basket,87,76
+25411,7,2026-11-08,Pallacanestro Trieste,BC Roma,116,100
+25412,7,2026-11-08,Maxima Roma,Acqua S.Bernardo Cantù,99,87
+25413,7,2026-11-08,Longobardi Scafati Basket,Napoli Basketball,89,91
+25415,7,2026-11-08,Openjobmetis Varese,APU Old Wild West Udine,81,84
+25408,7,2026-11-09,Virtus Costa Bologna,Tezenis Verona,95,81
+25416,8,2026-11-14,BC Roma,Tezenis Verona,88,89
+25421,8,2026-11-14,UNA Hotels Reggio Emilia,Openjobmetis Varese,84,99
+25417,8,2026-11-15,Dolomiti Energia Trentino,Virtus Costa Bologna,75,88
+25418,8,2026-11-15,Nutribullet Treviso Basket,Longobardi Scafati Basket,91,81
+25419,8,2026-11-15,Umana Reyer Venezia,Maxima Roma,88,81
+25420,8,2026-11-15,Napoli Basketball,Pallacanestro Trieste,90,89
+25422,8,2026-11-15,Acqua S.Bernardo Cantù,Bertram Derthona Tortona,92,106
+25423,8,2026-11-15,APU Old Wild West Udine,Armani Olimpia Milano,70,83
+25426,9,2026-11-21,Dolomiti Energia Trentino,Napoli Basketball,100,86
+25428,9,2026-11-21,Pallacanestro Trieste,UNA Hotels Reggio Emilia,89,94
+25424,9,2026-11-22,Virtus Costa Bologna,BC Roma,117,110
+25425,9,2026-11-22,Tezenis Verona,APU Old Wild West Udine,97,89
+25427,9,2026-11-22,Bertram Derthona Tortona,Armani Olimpia Milano,83,80
+25429,9,2026-11-22,Maxima Roma,Nutribullet Treviso Basket,108,91
+25430,9,2026-11-22,Longobardi Scafati Basket,Acqua S.Bernardo Cantù,83,67
+25431,9,2026-11-22,Openjobmetis Varese,Umana Reyer Venezia,96,71
