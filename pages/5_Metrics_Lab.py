@@ -137,7 +137,7 @@ else:
     targets = {"Percentuale vittorie": "win_pct", "Net Rating": "net", "Margine medio": "margin"}
 v = lab.validation(df[mask], idx[mask], targets)
 if len(v):
-    st.dataframe(v.round(2), hide_index=True, use_container_width=True)
+    st.dataframe(v.round(2), hide_index=True, width="stretch")
     st.caption("Correlazione da -1 a +1 con misure di 'impatto' o di risultato. Attenzione: se nell'indice inserisci già una di queste misure "
                "(es. Off Rtg dentro Net Rtg individuale) la correlazione è in parte automatica. Un buon indice dovrebbe correlare "
                "con On/Off e Net Rating in campo senza esserne composto." if scope == "player" else

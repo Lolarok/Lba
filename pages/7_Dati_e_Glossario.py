@@ -41,7 +41,7 @@ with t1:
         cols = pd.read_csv(fp, nrows=1).columns
         miss = [c for c in req if c not in cols]
         rows.append({"File": fname, "Stato": "ok" if not miss else "incompleto", "Colonne mancanti": ", ".join(miss) or "—"})
-    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
     st.markdown("**Controlli di coerenza**")
     tg = b["tg"]
     chk = tg.groupby("game_id").apply(lambda x: abs(x["pts"].sum() - x["score"].sum()), include_groups=False)
@@ -103,7 +103,7 @@ with t3:
         rows = [{"Metrica": m.label + (" ★" if m.new else ""), "Gruppo": m.group,
                  "Meglio": "alto" if m.higher else "basso", "Cosa misura": m.desc,
                  "Richiede PBP": "sì" if m.needs_pbp else ""} for m in K.metrics_for(scope)]
-        st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
     st.markdown("### Convenzioni di calcolo")
     st.markdown(
         "- **Possessi** = FGA + 0,44 × FTA − OREB + TOV; per le squadre si usa la media dei possessi delle due squadre.\n"

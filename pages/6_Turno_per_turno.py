@@ -38,4 +38,4 @@ if len(mv):
     st.subheader("Chi sale e chi scende (graduatoria per Net Rating)")
     d = mv.assign(Squadra=mv["team"], Posizione=mv["rank_now"].astype(int), Variazione=mv["delta_rank"].astype(int),
                   **{"Net Rtg": mv["net_now"]})[["Squadra", "Posizione", "Variazione", "Net Rtg"]]
-    st.dataframe(d.round(1), hide_index=True, use_container_width=True)
+    st.dataframe(d.round(1), hide_index=True, width="stretch")

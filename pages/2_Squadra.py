@@ -56,7 +56,7 @@ with tabs[0]:
     for lab, ko, kd in ff:
         rows.append({"Fattore": lab, "Attacco": f"{r[ko]:.1f}", "Rank att.": int(rk[ko]),
                      "Difesa": f"{r[kd]:.1f}", "Rank dif.": int(rk[kd])})
-    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
     cc1, cc2 = st.columns(2)
     with cc1:
         st.pyplot(P.pct_bars(pc, labels, "Migliori e peggiori indicatori", n=16))
@@ -78,7 +78,7 @@ with tabs[1]:
         m = K.TEAM_BY_KEY.get(k)
         rows.append({"Metrica": lab, "Valore": ui.fmt("team", k, r[k]), "Rank": int(rk[k]) if k in rk and pd.notna(rk[k]) else None,
                      "Lega": ui.fmt("team", k, tm[k].mean())})
-    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True, height=36 * len(rows) + 40)
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", height=36 * len(rows) + 40)
     q1, q2 = st.columns(2)
     with q1:
         qs = [x for x in ["Q1", "Q2", "Q3", "Q4"] if x in tm.columns]
@@ -106,7 +106,7 @@ with tabs[2]:
     z = lambda d: d["zone"].map(SH.ZONE_GROUP).value_counts(normalize=True) * 100   # noqa: E731
     dist = pd.DataFrame({"Squadra": z(sel), "Lega": z(sh)}).reindex(["Ferro", "Area", "Media", "Angolo", "Tripla"]).round(1)
     st.markdown("**Dove tira (% dei tiri)**")
-    st.dataframe(dist.reset_index().rename(columns={"index": "Zona"}), hide_index=True, use_container_width=True)
+    st.dataframe(dist.reset_index().rename(columns={"index": "Zona"}), hide_index=True, width="stretch")
     st.pyplot(P.zone_bars(sel, b["zone_table"]))
 
 # ---------------------------------------------------------------- quintetti
@@ -138,4 +138,4 @@ with tabs[5]:
     d = t.assign(Partita=np.where(t["home"] == 1, "vs ", "@ ") + t["opp"].map(ui.short),
                  Esito=np.where(t["win"] == 1, "V", "P"), Punteggio=t["score"].astype(int).astype(str) + "-" + t["opp_score"].astype(int).astype(str))
     st.dataframe(d[["round", "Partita", "Esito", "Punteggio", "net_game", "cum_net"]].rename(
-        columns={"round": "Turno", "net_game": "Net Rtg gara", "cum_net": "Net Rtg stagione"}).round(1), hide_index=True, use_container_width=True)
+        columns={"round": "Turno", "net_game": "Net Rtg gara", "cum_net": "Net Rtg stagione"}).round(1), hide_index=True, width="stretch")

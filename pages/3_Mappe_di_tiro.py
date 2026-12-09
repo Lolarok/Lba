@@ -64,4 +64,4 @@ st.pyplot(P.zone_bars(d, b["zone_table"]))
 z = d.groupby("zone").agg(Tiri=("made", "size"), Segnati=("made", "sum"), PPS=("pts_fg", "mean"), Attesi=("xpts", "mean")).reindex(SH.ZONES).dropna()
 z.insert(0, "Zona", [SH.ZONE_LABEL[i] for i in z.index])
 z["FG%"] = 100 * z["Segnati"] / z["Tiri"]
-st.dataframe(z.round(2).reset_index(drop=True), hide_index=True, use_container_width=True)
+st.dataframe(z.round(2).reset_index(drop=True), hide_index=True, width="stretch")

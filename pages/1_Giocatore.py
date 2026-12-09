@@ -72,12 +72,12 @@ with t2:
         st.markdown("**A partita**")
         pg = pd.DataFrame({"Min": [r["mpg"]], "Pt": [r["pts_pg"]], "Rimb": [r["reb_pg"]], "Ass": [r["ast_pg"]],
                            "Rub": [r["stl_pg"]], "Stop": [r["blk_pg"]], "PP": [r["tov_pg"]], "Falli": [r["pf_pg"]]})
-        st.dataframe(pg.round(1), hide_index=True, use_container_width=True)
+        st.dataframe(pg.round(1), hide_index=True, width="stretch")
         st.markdown("**Tiro**")
         sh = pd.DataFrame({"2P": [f"{int(r['fg2m'])}/{int(r['fg2a'])} ({r['fg2_pct']:.1f}%)"],
                            "3P": [f"{int(r['fg3m'])}/{int(r['fg3a'])} ({r['fg3_pct']:.1f}%)"],
                            "TL": [f"{int(r['ftm'])}/{int(r['fta'])} ({r['ft_pct']:.1f}%)"]})
-        st.dataframe(sh, hide_index=True, use_container_width=True)
+        st.dataframe(sh, hide_index=True, width="stretch")
     with s2:
         st.markdown("**Avanzate** (con percentile)")
         keys = ["ts", "efg", "usg", "ortg", "drtg", "ast_pct", "tov_pct", "orb_pct", "drb_pct", "stl_pct", "blk_pct", "stop_pct", "pie", "gmsc_pg", "pir_pg"]
@@ -85,7 +85,7 @@ with t2:
         adv = pd.DataFrame({"Metrica": [K.PLAYER_BY_KEY[k].label for k in keys],
                             "Valore": [ui.fmt("player", k, r[k]) for k in keys],
                             "Percentile": [round(float(pc[k])) if k in pc.index and pd.notna(pc[k]) else None for k in keys]})
-        st.dataframe(adv, hide_index=True, use_container_width=True, height=36 * len(keys) + 40)
+        st.dataframe(adv, hide_index=True, width="stretch", height=36 * len(keys) + 40)
     st.markdown("**Partita per partita**")
     sc = bm.player_game_scores(b["box"])
     gl = sc[(sc["player"] == name) & (sc["team"] == team) & (sc["min"] > 0)].merge(
@@ -96,7 +96,7 @@ with t2:
         gl["Partita"] = np.where(gl["home"] == 1, "vs ", "@ ") + gl["opp"].map(ui.short) + " " + gl["score"].astype(int).astype(str) + "-" + gl["opp_score"].astype(int).astype(str)
         d = gl[["round", "Partita", "min", "pts", "reb", "ast", "stl", "blk", "tov", "pf", "gmsc", "pir"]].rename(
             columns={"round": "Turno", "min": "Min", "pts": "Pt", "reb": "Rb", "ast": "As", "stl": "Ru", "blk": "St", "tov": "PP", "pf": "Falli", "gmsc": "GmSc", "pir": "Val"})
-        st.dataframe(d.round(1), hide_index=True, use_container_width=True)
+        st.dataframe(d.round(1), hide_index=True, width="stretch")
 
 # ----------------------------------------------------------------- mappa di tiro
 with t3:
