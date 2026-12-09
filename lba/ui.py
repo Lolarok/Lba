@@ -92,7 +92,8 @@ def table(df: pd.DataFrame, scope: str = "player", labels: dict | None = None, h
             cfg[c] = st.column_config.NumberColumn(lab, format=_col_fmt(scope, c), help=(m.desc if m else None))
         else:
             cfg[c] = st.column_config.TextColumn(lab)
-    st.dataframe(df, column_config=cfg, hide_index=hide_index, width="stretch", height=height)
+    kw = {"height": height} if height else {}
+    st.dataframe(df, column_config=cfg, hide_index=hide_index, width="stretch", **kw)
 
 
 def fmt(scope, key, val):
