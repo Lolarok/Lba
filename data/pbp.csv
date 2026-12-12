@@ -28307,6 +28307,1565 @@ game_id,period,clock,team,player,event,result,points,shot_type,x,y,assist,block,
 25439,4,13.0,Pallacanestro Trieste,Sean Mcdermott,rebound,,0,,,,,,,def,,,81,68
 25439,4,3.0,Pallacanestro Trieste,Michele Ruzzier,shot,made,2,2pt,93.0,56.0,Sean Mcdermott,,,,,,81,70
 25439,4,41.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Michele Ruzzier,Colbey Ross,81,68
+25441,1,597.0,Napoli Basketball,Zac Seljaas,foul,,0,,,,,,,,,,0,0
+25441,1,596.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,1,0
+25441,1,596.0,BC Roma,Kelly Olynyk,ft,missed,0,,,,,,,,,,1,0
+25441,1,596.0,Napoli Basketball,Jahmi'Us Ramsey,rebound,,0,,,,,,,def,,,1,0
+25441,1,557.0,Napoli Basketball,Jeff Dowtin,turnover,,0,,,,,,Niccolò Mannion,,,,1,0
+25441,1,552.0,BC Roma,Niccolò Mannion,shot,missed,0,3pt,28.0,78.0,,,,,,,1,0
+25441,1,552.0,Napoli Basketball,Leonardo Totè,rebound,,0,,,,,,,def,,,1,0
+25441,1,547.0,Napoli Basketball,Zac Seljaas,turnover,,0,,,,,,,,,,1,0
+25441,1,526.0,BC Roma,Niccolò Mannion,shot,made,2,2pt,7.0,51.0,,,,,,,3,0
+25441,1,517.0,Napoli Basketball,Jeff Dowtin,turnover,,0,,,,,,,,,,3,0
+25441,1,500.0,BC Roma,Paul Watson,shot,made,2,2pt,3.0,49.0,Kelly Olynyk,,,,,,5,0
+25441,1,500.0,Napoli Basketball,,timeout,,0,,,,,,,,,,5,0
+25441,1,482.0,BC Roma,Arturs Strautins,foul,,0,,,,,,,,,,5,0
+25441,1,482.0,Napoli Basketball,Leonardo Faggian,ft,made,1,,,,,,,,,,5,1
+25441,1,482.0,Napoli Basketball,Leonardo Faggian,ft,missed,0,,,,,,,,,,5,1
+25441,1,482.0,Napoli Basketball,Leonardo Faggian,ft,made,1,,,,,,,,,,5,2
+25441,1,471.0,BC Roma,Niccolò Mannion,shot,made,2,2pt,5.0,52.0,,,,,,,7,2
+25441,1,464.0,BC Roma,Kelly Olynyk,foul,,0,,,,,,,,,,7,2
+25441,1,464.0,Napoli Basketball,Leonardo Totè,ft,made,1,,,,,,,,,,7,3
+25441,1,464.0,Napoli Basketball,Leonardo Totè,ft,made,1,,,,,,,,,,7,4
+25441,1,441.0,BC Roma,Myles Cale,shot,missed,0,3pt,2.0,5.0,,,,,,,7,4
+25441,1,441.0,Napoli Basketball,Zac Seljaas,rebound,,0,,,,,,,def,,,7,4
+25441,1,424.0,Napoli Basketball,Jeff Dowtin,shot,made,3,3pt,68.0,61.0,,,,,,,7,7
+25441,1,399.0,BC Roma,Niccolò Mannion,shot,missed,0,3pt,30.0,21.0,,,,,,,7,7
+25441,1,399.0,Napoli Basketball,Leonardo Faggian,rebound,,0,,,,,,,def,,,7,7
+25441,1,395.0,BC Roma,Niccolò Mannion,foul,,0,,,,,,,,,,7,7
+25441,1,395.0,BC Roma,Paul Watson,foul,,0,,,,,,,,,,7,7
+25441,1,382.0,Napoli Basketball,Zac Seljaas,shot,missed,0,3pt,73.0,85.0,,,,,,,7,7
+25441,1,382.0,BC Roma,Arturs Strautins,rebound,,0,,,,,,,def,,,7,7
+25441,1,374.0,BC Roma,Kelly Olynyk,shot,made,2,2pt,6.0,48.0,Arturs Strautins,,,,,,9,7
+25441,1,359.0,Napoli Basketball,Jahmi'Us Ramsey,turnover,,0,,,,,,,,,,9,7
+25441,1,339.0,BC Roma,Arturs Strautins,shot,made,2,2pt,6.0,49.0,Kelly Olynyk,,,,,,11,7
+25441,1,326.0,Napoli Basketball,Leonardo Totè,shot,made,2,2pt,94.0,51.0,Leonardo Faggian,,,,,,11,9
+25441,1,326.0,BC Roma,Myles Cale,foul,,0,,,,,,,,,,11,9
+25441,1,326.0,Napoli Basketball,,sub,,0,,,,,,,,Andrej Jakimovski,Leonardo Faggian,11,9
+25441,1,326.0,Napoli Basketball,Leonardo Totè,ft,made,1,,,,,,,,,,11,10
+25441,1,326.0,BC Roma,,sub,,0,,,,,,,,Erik Stevenson,Arturs Strautins,11,10
+25441,1,304.0,BC Roma,Erik Stevenson,shot,missed,0,2pt,7.0,59.0,,,,,,,11,10
+25441,1,304.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,11,10
+25441,1,297.0,Napoli Basketball,Zac Seljaas,shot,missed,0,3pt,73.0,21.0,,,,,,,11,10
+25441,1,297.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,off,,,11,10
+25441,1,297.0,BC Roma,Erik Stevenson,foul,,0,,,,,,,,,,11,10
+25441,1,297.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,11,11
+25441,1,297.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,11,12
+25441,1,283.0,BC Roma,Kelly Olynyk,shot,made,3,3pt,30.0,39.0,Niccolò Mannion,,,,,,14,12
+25441,1,263.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,2pt,82.0,46.0,,,,,,,14,12
+25441,1,263.0,BC Roma,Kelly Olynyk,rebound,,0,,,,,,,def,,,14,12
+25441,1,253.0,BC Roma,Kelly Olynyk,shot,missed,0,3pt,25.0,82.0,,,,,,,14,12
+25441,1,253.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,14,12
+25441,1,232.0,Napoli Basketball,Zac Seljaas,shot,missed,0,3pt,77.0,87.0,,,,,,,14,12
+25441,1,232.0,BC Roma,Erik Stevenson,rebound,,0,,,,,,,def,,,14,12
+25441,1,225.0,Napoli Basketball,Leonardo Totè,foul,,0,,,,,,,,,,14,12
+25441,1,225.0,Napoli Basketball,,sub,,0,,,,,,,,Marco Spissu,Leonardo Totè,14,12
+25441,1,225.0,Napoli Basketball,,sub,,0,,,,,,,,Kaleb Tarczewski,,14,12
+25441,1,221.0,Napoli Basketball,,sub,,0,,,,,,,,Assane Sankare,Zac Seljaas,14,12
+25441,1,214.0,BC Roma,Niccolò Mannion,shot,missed,0,3pt,30.0,31.0,,,,,,,14,12
+25441,1,214.0,BC Roma,Kelly Olynyk,rebound,,0,,,,,,,off,,,14,12
+25441,1,206.0,BC Roma,Erik Stevenson,shot,made,2,2pt,12.0,51.0,,,,,,,16,12
+25441,1,191.0,Napoli Basketball,Kaleb Tarczewski,shot,missed,0,2pt,88.0,45.0,,,,,,,16,12
+25441,1,191.0,BC Roma,Myles Cale,rebound,,0,,,,,,,def,,,16,12
+25441,1,186.0,Napoli Basketball,Kaleb Tarczewski,foul,,0,,,,,,,,,,16,12
+25441,1,186.0,BC Roma,,sub,,0,,,,,,,,Corey Davis,Niccolò Mannion,16,12
+25441,1,186.0,BC Roma,,sub,,0,,,,,,,,Marko Simonovic,Niccolò Mannion,16,12
+25441,1,186.0,Napoli Basketball,,sub,,0,,,,,,,,Jeff Dowtin,Niccolò Mannion,16,12
+25441,1,181.0,BC Roma,Erik Stevenson,shot,missed,0,3pt,8.0,2.0,,,,,,,16,12
+25441,1,181.0,Napoli Basketball,Assane Sankare,rebound,,0,,,,,,,def,,,16,12
+25441,1,158.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,3pt,76.0,17.0,,,,,,,16,12
+25441,1,158.0,BC Roma,Erik Stevenson,rebound,,0,,,,,,,def,,,16,12
+25441,1,150.0,BC Roma,Myles Cale,shot,missed,0,3pt,4.0,3.0,,,,,,,16,12
+25441,1,150.0,Napoli Basketball,Assane Sankare,rebound,,0,,,,,,,def,,,16,12
+25441,1,141.0,Napoli Basketball,Assane Sankare,shot,made,2,2pt,95.0,48.0,Andrej Jakimovski,,,,,,16,14
+25441,1,121.0,BC Roma,Paul Watson,shot,missed,0,3pt,2.0,96.0,,,,,,,16,14
+25441,1,121.0,Napoli Basketball,Marco Spissu,rebound,,0,,,,,,,def,,,16,14
+25441,1,106.0,Napoli Basketball,Andrej Jakimovski,turnover,,0,,,,,,,,,,16,14
+25441,1,106.0,BC Roma,,sub,,0,,,,,,,,Arturs Strautins,Myles Cale,16,14
+25441,1,106.0,Napoli Basketball,,sub,,0,,,,,,,,Jahmi'Us Ramsey,Andrej Jakimovski,16,14
+25441,1,94.0,BC Roma,Marko Simonovic,shot,missed,0,3pt,28.0,26.0,,,,,,,16,14
+25441,1,94.0,Napoli Basketball,,rebound,,0,,,,,,,def,,,16,14
+25441,1,78.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,3pt,69.0,67.0,,,,,,,16,14
+25441,1,78.0,BC Roma,Arturs Strautins,rebound,,0,,,,,,,def,,,16,14
+25441,1,71.0,Napoli Basketball,Assane Sankare,foul,,0,,,,,,,,,,16,14
+25441,1,71.0,Napoli Basketball,,sub,,0,,,,,,,,Zac Seljaas,Kaleb Tarczewski,16,14
+25441,1,71.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Totè,,16,14
+25441,1,53.0,BC Roma,Arturs Strautins,shot,missed,0,3pt,7.0,3.0,,,,,,,16,14
+25441,1,53.0,BC Roma,Marko Simonovic,rebound,,0,,,,,,,off,,,16,14
+25441,1,53.0,BC Roma,Marko Simonovic,shot,made,2,2pt,7.0,3.0,,,,,,,18,14
+25441,1,42.0,Napoli Basketball,Zac Seljaas,shot,missed,0,3pt,77.0,92.0,,,,,,,18,14
+25441,1,42.0,Napoli Basketball,,rebound,,0,,,,,,,off,,,18,14
+25441,1,31.0,Napoli Basketball,Leonardo Totè,shot,missed,0,2pt,90.0,47.0,,,,,,,18,14
+25441,1,31.0,BC Roma,Marko Simonovic,rebound,,0,,,,,,,def,,,18,14
+25441,1,12.0,BC Roma,Paul Watson,shot,made,3,3pt,28.0,29.0,Corey Davis,,,,,,21,14
+25441,1,2.0,Napoli Basketball,Marco Spissu,shot,missed,0,3pt,73.0,18.0,,,,,,,21,14
+25441,2,600.0,BC Roma,,sub,,0,,,,,,,,Giannis Odzebe,Paul Watson,21,14
+25441,2,600.0,Napoli Basketball,,sub,,0,,,,,,,,Guglielmo Caruso,Paul Watson,21,14
+25441,2,583.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,3pt,78.0,9.0,,,,,,,21,14
+25441,2,583.0,BC Roma,Erik Stevenson,rebound,,0,,,,,,,def,,,21,14
+25441,2,574.0,BC Roma,Erik Stevenson,turnover,,0,,,,,,Jahmi'Us Ramsey,,,,21,14
+25441,2,568.0,Napoli Basketball,Jahmi'Us Ramsey,shot,made,2,2pt,95.0,47.0,,,,,,,21,16
+25441,2,550.0,Napoli Basketball,Jahmi'Us Ramsey,foul,,0,,,,,,,,,,21,16
+25441,2,550.0,BC Roma,Marko Simonovic,ft,made,1,,,,,,,,,,22,16
+25441,2,550.0,BC Roma,Marko Simonovic,ft,missed,0,,,,,,,,,,22,16
+25441,2,550.0,BC Roma,Marko Simonovic,rebound,,0,,,,,,,off,,,22,16
+25441,2,548.0,BC Roma,Arturs Strautins,shot,made,2,2pt,5.0,52.0,,,,,,,24,16
+25441,2,548.0,Napoli Basketball,Guglielmo Caruso,shot,made,2,2pt,94.0,50.0,Marco Spissu,,,,,,24,18
+25441,2,548.0,Napoli Basketball,Guglielmo Caruso,foul,,0,,,,,,,,,,24,18
+25441,2,548.0,Napoli Basketball,,sub,,0,,,,,,,,Andrej Jakimovski,Marco Spissu,24,18
+25441,2,537.0,BC Roma,Marko Simonovic,shot,missed,0,2pt,5.0,53.0,,,,,,,24,18
+25441,2,537.0,BC Roma,Giannis Odzebe,rebound,,0,,,,,,,off,,,24,18
+25441,2,537.0,BC Roma,Giannis Odzebe,shot,missed,0,2pt,5.0,53.0,,,,,,,24,18
+25441,2,537.0,BC Roma,,rebound,,0,,,,,,,off,,,24,18
+25441,2,500.0,BC Roma,,sub,,0,,,,,,,,Niccolò Mannion,Guglielmo Caruso,24,18
+25441,2,500.0,Napoli Basketball,,sub,,0,,,,,,,,Kaleb Tarczewski,,24,18
+25441,2,500.0,Napoli Basketball,Andrej Jakimovski,foul,,0,,,,,,,,,,24,18
+25441,2,496.0,BC Roma,Arturs Strautins,shot,made,3,3pt,25.0,88.0,Marko Simonovic,,,,,,27,18
+25441,2,469.0,Napoli Basketball,Jahmi'Us Ramsey,shot,made,3,3pt,76.0,17.0,Kaleb Tarczewski,,,,,,27,21
+25441,2,454.0,BC Roma,Giannis Odzebe,shot,made,3,3pt,4.0,99.0,Marko Simonovic,,,,,,30,21
+25441,2,449.0,Napoli Basketball,Zac Seljaas,turnover,,0,,,,,,,,,,30,21
+25441,2,449.0,BC Roma,,sub,,0,,,,,,,,Myles Cale,Giannis Odzebe,30,21
+25441,2,449.0,Napoli Basketball,,timeout,,0,,,,,,,,,,30,21
+25441,2,431.0,BC Roma,Corey Davis,shot,missed,0,3pt,22.0,10.0,,,,,,,30,21
+25441,2,431.0,Napoli Basketball,Jeff Dowtin,rebound,,0,,,,,,,def,,,30,21
+25441,2,420.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,2pt,88.0,64.0,,,,,,,30,21
+25441,2,420.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,off,,,30,21
+25441,2,416.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,3pt,78.0,88.0,,,,,,,30,21
+25441,2,416.0,BC Roma,,rebound,,0,,,,,,,def,,,30,21
+25441,2,416.0,Napoli Basketball,Kaleb Tarczewski,foul,,0,,,,,,,,,,30,21
+25441,2,416.0,Napoli Basketball,Kaleb Tarczewski,turnover,,0,,,,,,,,,,30,21
+25441,2,412.0,BC Roma,Marko Simonovic,shot,missed,0,2pt,4.0,57.0,,Kaleb Tarczewski,,,,,30,21
+25441,2,412.0,BC Roma,,rebound,,0,,,,,,,off,,,30,21
+25441,2,403.0,BC Roma,,timeout,,0,,,,,,,,,,30,21
+25441,2,399.0,Napoli Basketball,Zac Seljaas,foul,,0,,,,,,,,,,30,21
+25441,2,399.0,BC Roma,Arturs Strautins,ft,made,1,,,,,,,,,,31,21
+25441,2,399.0,BC Roma,Arturs Strautins,ft,made,1,,,,,,,,,,32,21
+25441,2,399.0,BC Roma,,sub,,0,,,,,,,,Giovanni Emejuru,Marko Simonovic,32,21
+25441,2,399.0,BC Roma,,sub,,0,,,,,,,,Kelly Olynyk,,32,21
+25441,2,379.0,Napoli Basketball,Jahmi'Us Ramsey,shot,missed,0,3pt,98.0,3.0,,,,,,,32,21
+25441,2,379.0,BC Roma,Myles Cale,rebound,,0,,,,,,,def,,,32,21
+25441,2,373.0,BC Roma,Giovanni Emejuru,foul,,0,,,,,,,,,,32,21
+25441,2,373.0,BC Roma,Giovanni Emejuru,turnover,,0,,,,,,,,,,32,21
+25441,2,373.0,Napoli Basketball,,sub,,0,,,,,,,,Marco Spissu,Jahmi'Us Ramsey,32,21
+25441,2,373.0,Napoli Basketball,,sub,,0,,,,,,,,Guglielmo Caruso,,32,21
+25441,2,373.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Totè,,32,21
+25441,2,345.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,2pt,91.0,70.0,,,,,,,32,21
+25441,2,345.0,BC Roma,Myles Cale,rebound,,0,,,,,,,def,,,32,21
+25441,2,338.0,BC Roma,Giovanni Emejuru,foul,,0,,,,,,,,,,32,21
+25441,2,338.0,BC Roma,Giovanni Emejuru,turnover,,0,,,,,,,,,,32,21
+25441,2,327.0,Napoli Basketball,Leonardo Totè,foul,,0,,,,,,,,,,32,21
+25441,2,327.0,Napoli Basketball,Leonardo Totè,turnover,,0,,,,,,,,,,32,21
+25441,2,318.0,Napoli Basketball,Guglielmo Caruso,foul,,0,,,,,,,,,,32,21
+25441,2,318.0,Napoli Basketball,,sub,,0,,,,,,,,Assane Sankare,Leonardo Totè,32,21
+25441,2,318.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,33,21
+25441,2,318.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,34,21
+25441,2,296.0,Napoli Basketball,Assane Sankare,shot,missed,0,3pt,66.0,29.0,,,,,,,34,21
+25441,2,296.0,Napoli Basketball,Guglielmo Caruso,rebound,,0,,,,,,,off,,,34,21
+25441,2,296.0,BC Roma,Giovanni Emejuru,foul,,0,,,,,,,,,,34,21
+25441,2,296.0,BC Roma,,sub,,0,,,,,,,,Paul Watson,Giovanni Emejuru,34,21
+25441,2,296.0,Napoli Basketball,Guglielmo Caruso,ft,made,1,,,,,,,,,,34,22
+25441,2,296.0,Napoli Basketball,Guglielmo Caruso,ft,made,1,,,,,,,,,,34,23
+25441,2,281.0,BC Roma,Niccolò Mannion,shot,made,2,2pt,5.0,50.0,,,,,,,36,23
+25441,2,258.0,Napoli Basketball,Marco Spissu,shot,made,2,2pt,82.0,68.0,,,,,,,36,25
+25441,2,244.0,BC Roma,Niccolò Mannion,shot,made,3,3pt,29.0,31.0,,,,,,,39,25
+25441,2,244.0,Napoli Basketball,Assane Sankare,foul,,0,,,,,,,,,,39,25
+25441,2,244.0,Napoli Basketball,,sub,,0,,,,,,,,Zac Seljaas,Guglielmo Caruso,39,25
+25441,2,244.0,Napoli Basketball,,sub,,0,,,,,,,,Kaleb Tarczewski,,39,25
+25441,2,244.0,BC Roma,Niccolò Mannion,ft,made,1,,,,,,,,,,40,25
+25441,2,223.0,Napoli Basketball,Jeff Dowtin,shot,made,3,3pt,79.0,7.0,Marco Spissu,,,,,,40,28
+25441,2,208.0,BC Roma,Paul Watson,shot,missed,0,3pt,24.0,13.0,,,,,,,40,28
+25441,2,208.0,BC Roma,,rebound,,0,,,,,,,off,,,40,28
+25441,2,208.0,Napoli Basketball,Zac Seljaas,foul,,0,,,,,,,,,,40,28
+25441,2,208.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Faggian,Zac Seljaas,40,28
+25441,2,208.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,41,28
+25441,2,208.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,42,28
+25441,2,190.0,BC Roma,Kelly Olynyk,foul,,0,,,,,,,,,,42,28
+25441,2,190.0,BC Roma,,sub,,0,,,,,,,,Erik Stevenson,Corey Davis,42,28
+25441,2,190.0,BC Roma,,sub,,0,,,,,,,,Marko Simonovic,Corey Davis,42,28
+25441,2,190.0,Napoli Basketball,Jeff Dowtin,ft,made,1,,,,,,,,,,42,29
+25441,2,190.0,Napoli Basketball,Jeff Dowtin,ft,made,1,,,,,,,,,,42,30
+25441,2,173.0,BC Roma,Myles Cale,shot,made,2,2pt,5.0,50.0,Niccolò Mannion,,,,,,44,30
+25441,2,165.0,Napoli Basketball,Jeff Dowtin,shot,made,2,2pt,93.0,51.0,,,,,,,44,32
+25441,2,159.0,BC Roma,Erik Stevenson,turnover,,0,,,,,,Leonardo Faggian,,,,44,32
+25441,2,154.0,Napoli Basketball,Kaleb Tarczewski,foul,,0,,,,,,,,,,44,32
+25441,2,154.0,Napoli Basketball,Kaleb Tarczewski,turnover,,0,,,,,,,,,,44,32
+25441,2,130.0,BC Roma,Myles Cale,shot,missed,0,2pt,19.0,32.0,,,,,,,44,32
+25441,2,130.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,44,32
+25441,2,124.0,BC Roma,Myles Cale,foul,,0,,,,,,,,,,44,32
+25441,2,124.0,BC Roma,,sub,,0,,,,,,,,Arturs Strautins,Myles Cale,44,32
+25441,2,124.0,Napoli Basketball,Leonardo Faggian,ft,missed,0,,,,,,,,,,44,32
+25441,2,124.0,Napoli Basketball,Leonardo Faggian,ft,made,1,,,,,,,,,,44,33
+25441,2,124.0,BC Roma,,timeout,,0,,,,,,,,,,44,33
+25441,2,124.0,BC Roma,,sub,,0,,,,,,,,Corey Davis,Niccolò Mannion,44,33
+25441,2,104.0,BC Roma,Paul Watson,foul,,0,,,,,,,,,,44,33
+25441,2,104.0,BC Roma,Paul Watson,turnover,,0,,,,,,,,,,44,33
+25441,2,88.0,BC Roma,,sub,,0,,,,,,,,Niccolò Mannion,Leonardo Faggian,44,33
+25441,2,88.0,Napoli Basketball,,sub,,0,,,,,,,,Jahmi'Us Ramsey,,44,33
+25441,2,80.0,Napoli Basketball,Jahmi'Us Ramsey,shot,missed,0,2pt,78.0,69.0,,,,,,,44,33
+25441,2,80.0,BC Roma,Niccolò Mannion,rebound,,0,,,,,,,def,,,44,33
+25441,2,74.0,BC Roma,Niccolò Mannion,shot,missed,0,2pt,5.0,55.0,,,,,,,44,33
+25441,2,74.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,44,33
+25441,2,69.0,Napoli Basketball,Andrej Jakimovski,shot,made,2,2pt,93.0,51.0,Kaleb Tarczewski,,,,,,44,35
+25441,2,55.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Faggian,Marco Spissu,44,35
+25441,2,51.0,BC Roma,Marko Simonovic,turnover,,0,,,,,,Leonardo Faggian,,,,44,35
+25441,2,48.0,BC Roma,Marko Simonovic,foul,,0,,,,,,,,,,44,35
+25441,2,48.0,Napoli Basketball,,sub,,0,,,,,,,,Marco Spissu,Leonardo Faggian,44,35
+25441,2,48.0,Napoli Basketball,Jeff Dowtin,ft,made,1,,,,,,,,,,44,36
+25441,2,48.0,Napoli Basketball,Jeff Dowtin,ft,made,1,,,,,,,,,,44,37
+25441,2,23.0,BC Roma,Arturs Strautins,shot,missed,0,3pt,6.0,99.0,,,,,,,44,37
+25441,2,23.0,BC Roma,Marko Simonovic,rebound,,0,,,,,,,off,,,44,37
+25441,2,22.0,BC Roma,Marko Simonovic,shot,missed,0,2pt,6.0,54.0,,,,,,,44,37
+25441,2,22.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,def,,,44,37
+25441,2,4.0,Napoli Basketball,Jeff Dowtin,turnover,,0,,,,,,,,,,44,37
+25441,2,0.0,BC Roma,Niccolò Mannion,shot,missed,0,3pt,41.0,87.0,,,,,,,44,37
+25441,3,585.0,BC Roma,,sub,,0,,,,,,,,Paul Watson,Marko Simonovic,44,37
+25441,3,585.0,BC Roma,,sub,,0,,,,,,,,Myles Cale,,44,37
+25441,3,585.0,BC Roma,,sub,,0,,,,,,,,Kelly Olynyk,,44,37
+25441,3,585.0,Napoli Basketball,Kaleb Tarczewski,foul,,0,,,,,,,,,,44,37
+25441,3,585.0,BC Roma,Kelly Olynyk,ft,missed,0,,,,,,,,,,44,37
+25441,3,585.0,BC Roma,Kelly Olynyk,ft,missed,0,,,,,,,,,,44,37
+25441,3,585.0,BC Roma,,rebound,,0,,,,,,,off,,,44,37
+25441,3,580.0,BC Roma,Arturs Strautins,shot,missed,0,2pt,94.0,12.0,,,,,,,44,37
+25441,3,580.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,def,,,44,37
+25441,3,574.0,Napoli Basketball,Jahmi'Us Ramsey,shot,missed,0,2pt,5.0,50.0,,,,,,,44,37
+25441,3,574.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,off,,,44,37
+25441,3,574.0,Napoli Basketball,Kaleb Tarczewski,shot,made,2,2pt,5.0,50.0,,,,,,,44,39
+25441,3,555.0,Napoli Basketball,Jahmi'Us Ramsey,foul,,0,,,,,,,,,,44,39
+25441,3,555.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Faggian,Jahmi'Us Ramsey,44,39
+25441,3,555.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,45,39
+25441,3,555.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,46,39
+25441,3,531.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,3pt,31.0,57.0,,,,,,,46,39
+25441,3,531.0,Napoli Basketball,,rebound,,0,,,,,,,off,,,46,39
+25441,3,531.0,BC Roma,Arturs Strautins,foul,,0,,,,,,,,,,46,39
+25441,3,515.0,Napoli Basketball,Marco Spissu,shot,missed,0,3pt,33.0,37.0,,,,,,,46,39
+25441,3,515.0,Napoli Basketball,,rebound,,0,,,,,,,off,,,46,39
+25441,3,505.0,Napoli Basketball,Leonardo Faggian,shot,missed,0,3pt,32.0,41.0,,,,,,,46,39
+25441,3,505.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,off,,,46,39
+25441,3,500.0,Napoli Basketball,Marco Spissu,shot,missed,0,3pt,20.0,90.0,,,,,,,46,39
+25441,3,500.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,off,,,46,39
+25441,3,500.0,BC Roma,Myles Cale,foul,,0,,,,,,,,,,46,39
+25441,3,500.0,BC Roma,,sub,,0,,,,,,,,Erik Stevenson,Arturs Strautins,46,39
+25441,3,494.0,Napoli Basketball,Kaleb Tarczewski,shot,made,2,2pt,3.0,51.0,Andrej Jakimovski,,,,,,46,41
+25441,3,477.0,BC Roma,Niccolò Mannion,shot,missed,0,2pt,94.0,51.0,,,,,,,46,41
+25441,3,477.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,46,41
+25441,3,466.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,3pt,29.0,29.0,,,,,,,46,41
+25441,3,466.0,BC Roma,Kelly Olynyk,rebound,,0,,,,,,,def,,,46,41
+25441,3,452.0,BC Roma,Erik Stevenson,shot,missed,0,3pt,72.0,22.0,,,,,,,46,41
+25441,3,452.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,46,41
+25441,3,445.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,3pt,5.0,3.0,,,,,,,46,41
+25441,3,445.0,BC Roma,Erik Stevenson,rebound,,0,,,,,,,def,,,46,41
+25441,3,443.0,Napoli Basketball,Leonardo Faggian,foul,,0,,,,,,,,,,46,41
+25441,3,443.0,Napoli Basketball,,sub,,0,,,,,,,,Jahmi'Us Ramsey,Jeff Dowtin,46,41
+25441,3,443.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Totè,Kaleb Tarczewski,46,41
+25441,3,443.0,BC Roma,Paul Watson,shot,missed,0,2pt,80.0,73.0,,,,,,,46,41
+25441,3,443.0,Napoli Basketball,Jahmi'Us Ramsey,rebound,,0,,,,,,,def,,,46,41
+25441,3,443.0,Napoli Basketball,Jahmi'Us Ramsey,shot,made,2,2pt,6.0,50.0,,,,,,,46,43
+25441,3,425.0,BC Roma,,timeout,,0,,,,,,,,,,46,43
+25441,3,412.0,Napoli Basketball,Leonardo Faggian,foul,,0,,,,,,,,,,46,43
+25441,3,395.0,BC Roma,Paul Watson,shot,missed,0,2pt,82.0,57.0,,,,,,,46,43
+25441,3,395.0,BC Roma,Myles Cale,rebound,,0,,,,,,,off,,,46,43
+25441,3,380.0,BC Roma,Myles Cale,shot,missed,0,2pt,93.0,53.0,,Leonardo Faggian,,,,,46,43
+25441,3,380.0,Napoli Basketball,Leonardo Faggian,rebound,,0,,,,,,,def,,,46,43
+25441,3,377.0,Napoli Basketball,Leonardo Totè,turnover,,0,,,,,,Myles Cale,,,,46,43
+25441,3,377.0,Napoli Basketball,Leonardo Totè,foul,,0,,,,,,,,,,46,43
+25441,3,377.0,BC Roma,,sub,,0,,,,,,,,Corey Davis,Niccolò Mannion,46,43
+25441,3,377.0,BC Roma,Kelly Olynyk,ft,made,1,,,,,,,,,,47,43
+25441,3,377.0,BC Roma,Kelly Olynyk,ft,missed,0,,,,,,,,,,47,43
+25441,3,377.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,47,43
+25441,3,366.0,BC Roma,Kelly Olynyk,foul,,0,,,,,,,,,,47,43
+25441,3,366.0,BC Roma,,sub,,0,,,,,,,,Marko Simonovic,Kelly Olynyk,47,43
+25441,3,361.0,Napoli Basketball,Leonardo Faggian,shot,missed,0,2pt,4.0,43.0,,Erik Stevenson,,,,,47,43
+25441,3,361.0,Napoli Basketball,Leonardo Totè,rebound,,0,,,,,,,off,,,47,43
+25441,3,354.0,Napoli Basketball,Leonardo Totè,foul,,0,,,,,,,,,,47,43
+25441,3,354.0,Napoli Basketball,Leonardo Totè,turnover,,0,,,,,,,,,,47,43
+25441,3,354.0,Napoli Basketball,Leonardo Totè,foul,,0,,,,,,,,,,47,43
+25441,3,354.0,Napoli Basketball,,sub,,0,,,,,,,,Guglielmo Caruso,Leonardo Totè,47,43
+25441,3,354.0,BC Roma,Erik Stevenson,ft,missed,0,,,,,,,,,,47,43
+25441,3,334.0,BC Roma,Paul Watson,shot,missed,0,3pt,73.0,81.0,,,,,,,47,43
+25441,3,334.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,47,43
+25441,3,334.0,BC Roma,Marko Simonovic,foul,,0,,,,,,,,,,47,43
+25441,3,318.0,Napoli Basketball,Leonardo Faggian,turnover,,0,,,,,,Myles Cale,,,,47,43
+25441,3,309.0,BC Roma,Paul Watson,shot,made,2,2pt,94.0,49.0,Corey Davis,,,,,,49,43
+25441,3,284.0,Napoli Basketball,Leonardo Faggian,shot,missed,0,3pt,10.0,3.0,,,,,,,49,43
+25441,3,284.0,BC Roma,Paul Watson,rebound,,0,,,,,,,def,,,49,43
+25441,3,273.0,BC Roma,Corey Davis,shot,missed,0,3pt,79.0,13.0,,,,,,,49,43
+25441,3,273.0,Napoli Basketball,Jahmi'Us Ramsey,rebound,,0,,,,,,,def,,,49,43
+25441,3,268.0,Napoli Basketball,Jahmi'Us Ramsey,shot,made,2,2pt,4.0,51.0,Marco Spissu,,,,,,49,45
+25441,3,268.0,BC Roma,Erik Stevenson,foul,,0,,,,,,,,,,49,45
+25441,3,268.0,Napoli Basketball,,sub,,0,,,,,,,,Zac Seljaas,Marco Spissu,49,45
+25441,3,268.0,Napoli Basketball,,sub,,0,,,,,,,,Jeff Dowtin,Marco Spissu,49,45
+25441,3,268.0,Napoli Basketball,Jahmi'Us Ramsey,ft,made,1,,,,,,,,,,49,46
+25441,3,258.0,BC Roma,Corey Davis,foul,,0,,,,,,,,,,49,46
+25441,3,258.0,BC Roma,Corey Davis,turnover,,0,,,,,,,,,,49,46
+25441,3,239.0,Napoli Basketball,Zac Seljaas,shot,missed,0,3pt,34.0,50.0,,,,,,,49,46
+25441,3,239.0,BC Roma,Corey Davis,rebound,,0,,,,,,,def,,,49,46
+25441,3,227.0,BC Roma,Myles Cale,shot,missed,0,3pt,82.0,93.0,,,,,,,49,46
+25441,3,227.0,Napoli Basketball,Zac Seljaas,rebound,,0,,,,,,,def,,,49,46
+25441,3,207.0,Napoli Basketball,Jahmi'Us Ramsey,shot,missed,0,2pt,8.0,57.0,,,,,,,49,46
+25441,3,207.0,Napoli Basketball,Guglielmo Caruso,rebound,,0,,,,,,,off,,,49,46
+25441,3,207.0,BC Roma,,sub,,0,,,,,,,,Arturs Strautins,Myles Cale,49,46
+25441,3,195.0,Napoli Basketball,Jahmi'Us Ramsey,shot,missed,0,3pt,29.0,18.0,,,,,,,49,46
+25441,3,195.0,Napoli Basketball,Jahmi'Us Ramsey,rebound,,0,,,,,,,off,,,49,46
+25441,3,190.0,Napoli Basketball,Jahmi'Us Ramsey,shot,missed,0,2pt,5.0,48.0,,,,,,,49,46
+25441,3,190.0,BC Roma,Arturs Strautins,rebound,,0,,,,,,,def,,,49,46
+25441,3,183.0,BC Roma,Erik Stevenson,shot,missed,0,3pt,76.0,14.0,,,,,,,49,46
+25441,3,183.0,Napoli Basketball,Guglielmo Caruso,rebound,,0,,,,,,,def,,,49,46
+25441,3,176.0,BC Roma,Paul Watson,foul,,0,,,,,,,,,,49,46
+25441,3,176.0,BC Roma,,sub,,0,,,,,,,,Kelly Olynyk,Paul Watson,49,46
+25441,3,176.0,Napoli Basketball,,sub,,0,,,,,,,,Assane Sankare,Paul Watson,49,46
+25441,3,176.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,49,47
+25441,3,176.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,49,48
+25441,3,176.0,Napoli Basketball,,sub,,0,,,,,,,,Marco Spissu,Andrej Jakimovski,49,48
+25441,3,159.0,BC Roma,Marko Simonovic,shot,made,2,2pt,91.0,54.0,Kelly Olynyk,,,,,,51,48
+25441,3,131.0,Napoli Basketball,Jeff Dowtin,shot,made,2,2pt,5.0,8.0,,,,,,,51,50
+25441,3,118.0,BC Roma,Erik Stevenson,shot,made,3,3pt,74.0,86.0,Kelly Olynyk,,,,,,54,50
+25441,3,94.0,Napoli Basketball,Jeff Dowtin,shot,made,2,2pt,9.0,44.0,,,,,,,54,52
+25441,3,73.0,BC Roma,Arturs Strautins,shot,missed,0,3pt,95.0,98.0,,,,,,,54,52
+25441,3,73.0,Napoli Basketball,,rebound,,0,,,,,,,def,,,54,52
+25441,3,53.0,Napoli Basketball,Marco Spissu,turnover,,0,,,,,,Corey Davis,,,,54,52
+25441,3,39.0,BC Roma,Erik Stevenson,shot,missed,0,3pt,89.0,4.0,,,,,,,54,52
+25441,3,39.0,Napoli Basketball,Guglielmo Caruso,rebound,,0,,,,,,,def,,,54,52
+25441,3,22.0,Napoli Basketball,Marco Spissu,shot,made,3,3pt,31.0,61.0,Jeff Dowtin,,,,,,54,55
+25441,3,4.0,BC Roma,Kelly Olynyk,shot,made,2,2pt,95.0,55.0,Corey Davis,,,,,,56,55
+25441,4,600.0,BC Roma,,sub,,0,,,,,,,,Niccolò Mannion,Arturs Strautins,56,55
+25441,4,581.0,Napoli Basketball,Marco Spissu,shot,made,2,2pt,6.0,52.0,Jeff Dowtin,,,,,,56,57
+25441,4,568.0,Napoli Basketball,Assane Sankare,foul,,0,,,,,,,,,,56,57
+25441,4,553.0,BC Roma,Niccolò Mannion,shot,made,2,2pt,76.0,50.0,,,,,,,58,57
+25441,4,537.0,Napoli Basketball,Assane Sankare,shot,missed,0,3pt,3.0,98.0,,,,,,,58,57
+25441,4,537.0,BC Roma,Niccolò Mannion,rebound,,0,,,,,,,def,,,58,57
+25441,4,519.0,BC Roma,Erik Stevenson,shot,made,2,2pt,88.0,18.0,Niccolò Mannion,,,,,,60,57
+25441,4,518.0,Napoli Basketball,,timeout,,0,,,,,,,,,,60,57
+25441,4,518.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Faggian,Jahmi'Us Ramsey,60,57
+25441,4,518.0,Napoli Basketball,,sub,,0,,,,,,,,Andrej Jakimovski,,60,57
+25441,4,518.0,Napoli Basketball,,sub,,0,,,,,,,,Kaleb Tarczewski,,60,57
+25441,4,503.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,3pt,2.0,5.0,,,,,,,60,57
+25441,4,503.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,off,,,60,57
+25441,4,503.0,BC Roma,Marko Simonovic,foul,,0,,,,,,,,,,60,57
+25441,4,496.0,Napoli Basketball,Leonardo Faggian,shot,missed,0,2pt,4.0,52.0,,,,,,,60,57
+25441,4,496.0,BC Roma,Erik Stevenson,rebound,,0,,,,,,,def,,,60,57
+25441,4,474.0,BC Roma,Kelly Olynyk,shot,missed,0,2pt,94.0,54.0,,,,,,,60,57
+25441,4,474.0,BC Roma,Marko Simonovic,rebound,,0,,,,,,,off,,,60,57
+25441,4,474.0,BC Roma,Marko Simonovic,shot,missed,0,2pt,94.0,54.0,,,,,,,60,57
+25441,4,474.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,def,,,60,57
+25441,4,469.0,Napoli Basketball,Jeff Dowtin,shot,made,3,3pt,25.0,83.0,Marco Spissu,,,,,,60,60
+25441,4,450.0,Napoli Basketball,Leonardo Faggian,foul,,0,,,,,,,,,,60,60
+25441,4,439.0,BC Roma,Niccolò Mannion,turnover,,0,,,,,,Andrej Jakimovski,,,,60,60
+25441,4,433.0,Napoli Basketball,Andrej Jakimovski,shot,made,2,2pt,4.0,54.0,,,,,,,60,62
+25441,4,414.0,BC Roma,Marko Simonovic,foul,,0,,,,,,,,,,60,62
+25441,4,414.0,BC Roma,Marko Simonovic,turnover,,0,,,,,,,,,,60,62
+25441,4,414.0,BC Roma,,sub,,0,,,,,,,,Paul Watson,Marko Simonovic,60,62
+25441,4,414.0,BC Roma,,sub,,0,,,,,,,,Myles Cale,,60,62
+25441,4,397.0,Napoli Basketball,Kaleb Tarczewski,shot,missed,0,2pt,12.0,50.0,,,,,,,60,62
+25441,4,397.0,BC Roma,Erik Stevenson,rebound,,0,,,,,,,def,,,60,62
+25441,4,385.0,BC Roma,Niccolò Mannion,shot,made,3,3pt,80.0,92.0,,,,,,,63,62
+25441,4,368.0,Napoli Basketball,Marco Spissu,shot,made,2,2pt,25.0,39.0,Leonardo Faggian,,,,,,63,64
+25441,4,339.0,BC Roma,Niccolò Mannion,shot,missed,0,2pt,91.0,57.0,,,,,,,63,64
+25441,4,339.0,Napoli Basketball,Marco Spissu,rebound,,0,,,,,,,def,,,63,64
+25441,4,321.0,Napoli Basketball,Kaleb Tarczewski,shot,made,2,2pt,6.0,50.0,Marco Spissu,,,,,,63,66
+25441,4,298.0,BC Roma,Niccolò Mannion,shot,missed,0,3pt,77.0,87.0,,,,,,,63,66
+25441,4,298.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,63,66
+25441,4,285.0,Napoli Basketball,Andrej Jakimovski,shot,made,3,3pt,5.0,97.0,Marco Spissu,,,,,,63,69
+25441,4,285.0,BC Roma,,timeout,,0,,,,,,,,,,63,69
+25441,4,285.0,Napoli Basketball,Marco Spissu,foul,,0,,,,,,,,,,63,69
+25441,4,285.0,BC Roma,,sub,,0,,,,,,,,Corey Davis,Paul Watson,63,69
+25441,4,285.0,BC Roma,Myles Cale,shot,made,2,2pt,94.0,56.0,,,,,,,65,69
+25441,4,277.0,BC Roma,,sub,,0,,,,,,,,Paul Watson,Kelly Olynyk,65,69
+25441,4,277.0,BC Roma,,sub,,0,,,,,,,,Marko Simonovic,Erik Stevenson,65,69
+25441,4,277.0,BC Roma,Paul Watson,foul,,0,,,,,,,,,,65,69
+25441,4,277.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,2pt,8.0,42.0,,,,,,,65,69
+25441,4,277.0,BC Roma,Myles Cale,rebound,,0,,,,,,,def,,,65,69
+25441,4,277.0,BC Roma,Paul Watson,shot,missed,0,3pt,92.0,3.0,,,,,,,65,69
+25441,4,277.0,Napoli Basketball,Leonardo Faggian,rebound,,0,,,,,,,def,,,65,69
+25441,4,277.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,3pt,26.0,22.0,,,,,,,65,69
+25441,4,277.0,Napoli Basketball,Kaleb Tarczewski,rebound,,0,,,,,,,off,,,65,69
+25441,4,275.0,BC Roma,Paul Watson,foul,,0,,,,,,,,,,65,69
+25441,4,275.0,BC Roma,,sub,,0,,,,,,,,Kelly Olynyk,Paul Watson,65,69
+25441,4,263.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,3pt,9.0,2.0,,,,,,,65,69
+25441,4,263.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,off,,,65,69
+25441,4,252.0,Napoli Basketball,Marco Spissu,shot,missed,0,3pt,30.0,29.0,,,,,,,65,69
+25441,4,252.0,BC Roma,Niccolò Mannion,rebound,,0,,,,,,,def,,,65,69
+25441,4,247.0,BC Roma,Marko Simonovic,shot,made,2,2pt,93.0,50.0,Niccolò Mannion,,,,,,67,69
+25441,4,222.0,Napoli Basketball,Andrej Jakimovski,shot,made,3,3pt,12.0,97.0,Marco Spissu,,,,,,67,72
+25441,4,206.0,BC Roma,Niccolò Mannion,turnover,,0,,,,,,Kaleb Tarczewski,,,,67,72
+25441,4,203.0,BC Roma,Niccolò Mannion,foul,,0,,,,,,,,,,67,72
+25441,4,203.0,Napoli Basketball,Leonardo Faggian,ft,missed,0,,,,,,,,,,67,72
+25441,4,203.0,Napoli Basketball,Leonardo Faggian,ft,missed,0,,,,,,,,,,67,72
+25441,4,203.0,BC Roma,Niccolò Mannion,shot,missed,0,2pt,84.0,68.0,,,,,,,67,72
+25441,4,203.0,BC Roma,Myles Cale,rebound,,0,,,,,,,off,,,67,72
+25441,4,199.0,Napoli Basketball,,sub,,0,,,,,,,,Jahmi'Us Ramsey,Leonardo Faggian,67,72
+25441,4,101.0,BC Roma,Niccolò Mannion,turnover,,0,,,,,,,,,,67,72
+25441,4,83.0,Napoli Basketball,Jeff Dowtin,shot,missed,0,3pt,28.0,22.0,,,,,,,67,72
+25441,4,83.0,BC Roma,,rebound,,0,,,,,,,def,,,67,72
+25441,4,83.0,BC Roma,,sub,,0,,,,,,,,Erik Stevenson,Marko Simonovic,67,72
+25441,4,77.0,Napoli Basketball,Marco Spissu,foul,,0,,,,,,,,,,67,72
+25441,4,77.0,Napoli Basketball,,sub,,0,,,,,,,,Leonardo Faggian,Marco Spissu,67,72
+25441,4,76.0,BC Roma,Niccolò Mannion,shot,missed,0,2pt,86.0,78.0,,,,,,,67,72
+25441,4,76.0,BC Roma,Myles Cale,rebound,,0,,,,,,,off,,,67,72
+25441,4,73.0,BC Roma,Myles Cale,shot,made,2,2pt,94.0,51.0,,,,,,,69,72
+25441,4,73.0,Napoli Basketball,,timeout,,0,,,,,,,,,,69,72
+25441,4,35.0,Napoli Basketball,Andrej Jakimovski,shot,made,3,3pt,6.0,4.0,Marco Spissu,,,,,,69,75
+25441,4,35.0,BC Roma,,timeout,,0,,,,,,,,,,69,75
+25441,4,35.0,BC Roma,,sub,,0,,,,,,,,Arturs Strautins,Jeff Dowtin,69,75
+25441,4,35.0,Napoli Basketball,,sub,,0,,,,,,,,Marco Spissu,,69,75
+25441,4,28.0,BC Roma,Erik Stevenson,shot,missed,0,3pt,69.0,77.0,,,,,,,69,75
+25441,4,28.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,69,75
+25441,4,28.0,BC Roma,Kelly Olynyk,foul,,0,,,,,,,,,,69,75
+25441,4,28.0,BC Roma,,sub,,0,,,,,,,,Myles Cale,Arturs Strautins,69,75
+25441,4,28.0,Napoli Basketball,,sub,,0,,,,,,,,Jeff Dowtin,Leonardo Faggian,69,75
+25441,4,28.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,69,76
+25441,4,28.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,69,77
+25441,4,15.0,BC Roma,Myles Cale,shot,missed,0,3pt,85.0,6.0,,,,,,,69,77
+25441,4,15.0,Napoli Basketball,Jahmi'Us Ramsey,rebound,,0,,,,,,,def,,,69,77
+25441,4,10.0,BC Roma,Erik Stevenson,foul,,0,,,,,,,,,,69,77
+25441,4,10.0,BC Roma,,sub,,0,,,,,,,,Arturs Strautins,Erik Stevenson,69,77
+25441,4,10.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,69,78
+25441,4,10.0,Napoli Basketball,Andrej Jakimovski,ft,made,1,,,,,,,,,,69,79
+25441,4,10.0,Napoli Basketball,,timeout,,0,,,,,,,,,,69,79
+25441,4,3.0,Napoli Basketball,Andrej Jakimovski,shot,missed,0,2pt,4.0,90.0,,,,,,,69,79
+25441,4,3.0,BC Roma,Kelly Olynyk,rebound,,0,,,,,,,def,,,69,79
+25442,1,582.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,made,2,2pt,79.0,35.0,,,,,,,0,2
+25442,1,556.0,Tezenis Verona,Andrew Andrews,shot,missed,0,2pt,19.0,51.0,,,,,,,0,2
+25442,1,556.0,Tezenis Verona,Mike Tobey,rebound,,0,,,,,,,off,,,0,2
+25442,1,551.0,Tezenis Verona,Mike Tobey,shot,made,2,2pt,8.0,53.0,,,,,,,2,2
+25442,1,546.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,turnover,,0,,,,,,,,,,2,2
+25442,1,540.0,Acqua S.Bernardo Cantù,Liam Udom,foul,,0,,,,,,,,,,2,2
+25442,1,520.0,Tezenis Verona,Andrea Loro,shot,made,2,2pt,7.0,26.0,,,,,,,4,2
+25442,1,495.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,missed,0,2pt,89.0,52.0,,,,,,,4,2
+25442,1,495.0,Tezenis Verona,Mike Tobey,rebound,,0,,,,,,,def,,,4,2
+25442,1,477.0,Tezenis Verona,Jermaine Samuels,turnover,,0,,,,,,Savion Flagg,,,,4,2
+25442,1,471.0,Tezenis Verona,Jermaine Samuels,foul,,0,,,,,,,,,,4,2
+25442,1,461.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,made,3,3pt,67.0,57.0,,,,,,,4,5
+25442,1,445.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,28.0,26.0,,,,,,,4,5
+25442,1,445.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,rebound,,0,,,,,,,def,,,4,5
+25442,1,441.0,Tezenis Verona,Jermaine Samuels,foul,,0,,,,,,,,,,4,5
+25442,1,441.0,Tezenis Verona,,sub,,0,,,,,,,,Rj Melendez,Jermaine Samuels,4,5
+25442,1,429.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,missed,0,3pt,68.0,65.0,,,,,,,4,5
+25442,1,424.0,Tezenis Verona,Mike Tobey,shot,missed,0,2pt,6.0,56.0,,,,,,,4,5
+25442,1,424.0,Acqua S.Bernardo Cantù,Liam Udom,rebound,,0,,,,,,,def,,,4,5
+25442,1,424.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,made,2,2pt,93.0,45.0,,,,,,,4,7
+25442,1,423.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,6.0,54.0,,,,,,,6,7
+25442,1,392.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,missed,0,3pt,70.0,74.0,,,,,,,6,7
+25442,1,392.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,6,7
+25442,1,379.0,Tezenis Verona,Mike Tobey,shot,missed,0,3pt,25.0,16.0,,,,,,,6,7
+25442,1,379.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,off,,,6,7
+25442,1,372.0,Tezenis Verona,Rj Melendez,shot,made,3,3pt,7.0,97.0,Mike Tobey,,,,,,9,7
+25442,1,349.0,Acqua S.Bernardo Cantù,Liam Udom,shot,missed,0,3pt,88.0,3.0,,,,,,,9,7
+25442,1,349.0,Tezenis Verona,Mike Tobey,rebound,,0,,,,,,,def,,,9,7
+25442,1,344.0,Tezenis Verona,Lorenzo Ambrosin,shot,made,2,2pt,7.0,57.0,Rj Melendez,,,,,,11,7
+25442,1,343.0,Acqua S.Bernardo Cantù,,timeout,,0,,,,,,,,,,11,7
+25442,1,343.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,Lorenzo Ambrosin,11,7
+25442,1,343.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Davide Moretti,Lorenzo Ambrosin,11,7
+25442,1,343.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Erick Green,Lorenzo Ambrosin,11,7
+25442,1,331.0,Acqua S.Bernardo Cantù,Kendal Coleman,shot,missed,0,2pt,92.0,46.0,,,,,,,11,7
+25442,1,331.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,11,7
+25442,1,325.0,Acqua S.Bernardo Cantù,Davide Moretti,foul,,0,,,,,,,,,,11,7
+25442,1,316.0,Tezenis Verona,Federico Zampini,turnover,,0,,,,,,Davide Moretti,,,,11,7
+25442,1,305.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,11,7
+25442,1,291.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Andrejs Grazulis,Osvaldas Olisevicius,11,7
+25442,1,290.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,turnover,,0,,,,,,Mike Tobey,,,,11,7
+25442,1,285.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,7.0,46.0,,,,,,,13,9
+25442,1,285.0,Tezenis Verona,Mike Tobey,foul,,0,,,,,,,,,,13,9
+25442,1,285.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Andrew Andrews,13,9
+25442,1,285.0,Acqua S.Bernardo Cantù,Kendal Coleman,ft,made,1,,,,,,,,,,11,8
+25442,1,285.0,Acqua S.Bernardo Cantù,Kendal Coleman,ft,made,1,,,,,,,,,,11,9
+25442,1,279.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Osvaldas Olisevicius,Kendal Coleman,13,9
+25442,1,273.0,Tezenis Verona,Mike Tobey,shot,made,2,2pt,8.0,44.0,Federico Zampini,,,,,,15,9
+25442,1,226.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,made,3,3pt,69.0,47.0,Davide Moretti,,,,,,15,12
+25442,1,209.0,Tezenis Verona,Mike Tobey,shot,made,2,2pt,5.0,54.0,C.J. Massinburg,,,,,,17,12
+25442,1,191.0,Acqua S.Bernardo Cantù,Erick Green,shot,made,3,3pt,83.0,94.0,Savion Flagg,,,,,,17,15
+25442,1,172.0,Tezenis Verona,Federico Zampini,shot,made,2,2pt,6.0,57.0,,,,,,,19,15
+25442,1,161.0,Acqua S.Bernardo Cantù,Davide Moretti,shot,missed,0,2pt,77.0,30.0,,,,,,,19,15
+25442,1,161.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,def,,,19,15
+25442,1,152.0,Acqua S.Bernardo Cantù,Erick Green,foul,,0,,,,,,,,,,19,15
+25442,1,152.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Poser,Davide Moretti,19,15
+25442,1,152.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,,19,15
+25442,1,152.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Riccardo Moraschini,,19,15
+25442,1,152.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Michael Solomon Smith,,19,15
+25442,1,144.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,28.0,21.0,,,,,,,19,15
+25442,1,144.0,Tezenis Verona,Rj Melendez,rebound,,0,,,,,,,off,,,19,15
+25442,1,140.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,6.0,49.0,,,,,,,21,15
+25442,1,120.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,made,3,3pt,70.0,69.0,Erick Green,,,,,,21,18
+25442,1,96.0,Tezenis Verona,Rj Melendez,shot,made,3,3pt,6.0,3.0,C.J. Massinburg,,,,,,24,18
+25442,1,66.0,Acqua S.Bernardo Cantù,Erick Green,shot,missed,0,3pt,94.0,97.0,,,,,,,24,18
+25442,1,66.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,rebound,,0,,,,,,,off,,,24,18
+25442,1,62.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,24,18
+25442,1,62.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,ft,made,1,,,,,,,,,,24,19
+25442,1,62.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,ft,made,1,,,,,,,,,,24,20
+25442,1,47.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,foul,,0,,,,,,,,,,24,20
+25442,1,39.0,Tezenis Verona,C.J. Massinburg,shot,made,2,2pt,9.0,49.0,,,,,,,26,20
+25442,1,23.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,shot,missed,0,3pt,71.0,80.0,,,,,,,26,20
+25442,1,23.0,Tezenis Verona,Federico Poser,rebound,,0,,,,,,,def,,,26,20
+25442,1,9.0,Tezenis Verona,Federico Zampini,turnover,,0,,,,,,,,,,26,20
+25442,1,2.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,shot,missed,0,3pt,88.0,97.0,,,,,,,26,20
+25442,2,600.0,Tezenis Verona,,sub,,0,,,,,,,,Milan Barbitch,C.J. Massinburg,26,20
+25442,2,600.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Savion Flagg,C.J. Massinburg,26,20
+25442,2,600.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Kendal Coleman,C.J. Massinburg,26,20
+25442,2,584.0,Tezenis Verona,Rj Melendez,shot,missed,0,3pt,8.0,3.0,,,,,,,26,20
+25442,2,584.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,rebound,,0,,,,,,,def,,,26,20
+25442,2,570.0,Acqua S.Bernardo Cantù,Erick Green,shot,made,2,2pt,72.0,49.0,,,,,,,26,22
+25442,2,544.0,Tezenis Verona,,turnover,,0,,,,,,,,,,26,22
+25442,2,544.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,Rj Melendez,26,22
+25442,2,532.0,Acqua S.Bernardo Cantù,Erick Green,shot,missed,0,2pt,77.0,40.0,,,,,,,26,22
+25442,2,532.0,Tezenis Verona,Milan Barbitch,rebound,,0,,,,,,,def,,,26,22
+25442,2,510.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,30.0,70.0,,,,,,,26,22
+25442,2,510.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,rebound,,0,,,,,,,def,,,26,22
+25442,2,502.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,26,22
+25442,2,502.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,Lorenzo Ambrosin,26,22
+25442,2,494.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,missed,0,2pt,92.0,41.0,,,,,,,26,22
+25442,2,494.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,26,22
+25442,2,478.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,3pt,32.0,49.0,,,,,,,26,22
+25442,2,478.0,Acqua S.Bernardo Cantù,Savion Flagg,rebound,,0,,,,,,,def,,,26,22
+25442,2,464.0,Acqua S.Bernardo Cantù,Kendal Coleman,shot,made,2,2pt,90.0,53.0,Riccardo Moraschini,,,,,,26,24
+25442,2,464.0,Tezenis Verona,,timeout,,0,,,,,,,,,,26,24
+25442,2,464.0,Tezenis Verona,,sub,,0,,,,,,,,Mike Tobey,Federico Poser,26,24
+25442,2,464.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Federico Poser,26,24
+25442,2,464.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Liam Udom,Federico Poser,26,24
+25442,2,464.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,Andrew Andrews,26,24
+25442,2,446.0,Tezenis Verona,Milan Barbitch,shot,missed,0,2pt,11.0,41.0,,,,,,,26,24
+25442,2,446.0,Tezenis Verona,Milan Barbitch,rebound,,0,,,,,,,off,,,26,24
+25442,2,442.0,Tezenis Verona,Milan Barbitch,shot,missed,0,2pt,11.0,41.0,,,,,,,26,24
+25442,2,442.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,rebound,,0,,,,,,,def,,,26,24
+25442,2,435.0,Acqua S.Bernardo Cantù,Liam Udom,shot,missed,0,2pt,92.0,37.0,,,,,,,26,24
+25442,2,435.0,Acqua S.Bernardo Cantù,Kendal Coleman,rebound,,0,,,,,,,off,,,26,24
+25442,2,430.0,Acqua S.Bernardo Cantù,Kendal Coleman,shot,made,2,2pt,91.0,49.0,,,,,,,26,26
+25442,2,420.0,Tezenis Verona,Mike Tobey,foul,,0,,,,,,,,,,26,26
+25442,2,420.0,Tezenis Verona,Mike Tobey,turnover,,0,,,,,,,,,,26,26
+25442,2,420.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Michael Solomon Smith,26,26
+25442,2,420.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Davide Moretti,,26,26
+25442,2,407.0,Tezenis Verona,Andrea Loro,foul,,0,,,,,,,,,,26,26
+25442,2,401.0,Acqua S.Bernardo Cantù,Davide Moretti,foul,,0,,,,,,,,,,26,26
+25442,2,401.0,Acqua S.Bernardo Cantù,Davide Moretti,turnover,,0,,,,,,,,,,26,26
+25442,2,401.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Federico Zampini,26,26
+25442,2,388.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,23.0,11.0,,,,,,,26,26
+25442,2,388.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,rebound,,0,,,,,,,def,,,26,26
+25442,2,380.0,Acqua S.Bernardo Cantù,Savion Flagg,shot,missed,0,3pt,94.0,3.0,,,,,,,26,26
+25442,2,380.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,26,26
+25442,2,362.0,Acqua S.Bernardo Cantù,Liam Udom,foul,,0,,,,,,,,,,26,26
+25442,2,355.0,Acqua S.Bernardo Cantù,Liam Udom,foul,,0,,,,,,,,,,26,26
+25442,2,355.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Matteo Parravicini,Savion Flagg,26,26
+25442,2,355.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Osvaldas Olisevicius,Savion Flagg,26,26
+25442,2,355.0,Tezenis Verona,C.J. Massinburg,ft,missed,0,,,,,,,,,,26,26
+25442,2,355.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,27,26
+25442,2,355.0,Tezenis Verona,,sub,,0,,,,,,,,Rj Melendez,Jermaine Samuels,27,26
+25442,2,336.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,made,2,2pt,93.0,46.0,Riccardo Moraschini,,,,,,27,28
+25442,2,318.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,foul,,0,,,,,,,,,,27,28
+25442,2,318.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Andrea Loro,27,28
+25442,2,318.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Davide Moretti,Andrea Loro,27,28
+25442,2,318.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Erick Green,Riccardo Moraschini,27,28
+25442,2,310.0,Tezenis Verona,Mike Tobey,shot,missed,0,2pt,10.0,47.0,,,,,,,27,28
+25442,2,310.0,Tezenis Verona,Mike Tobey,rebound,,0,,,,,,,off,,,27,28
+25442,2,307.0,Tezenis Verona,Mike Tobey,shot,made,2,2pt,3.0,56.0,,,,,,,29,28
+25442,2,300.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,29,28
+25442,2,287.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,turnover,,0,,,,,,Lorenzo Ambrosin,,,,29,28
+25442,2,281.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,6.0,55.0,C.J. Massinburg,,,,,,31,28
+25442,2,279.0,Acqua S.Bernardo Cantù,,timeout,,0,,,,,,,,,,31,28
+25442,2,279.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Andrejs Grazulis,Kendal Coleman,31,28
+25442,2,263.0,Acqua S.Bernardo Cantù,Davide Moretti,shot,missed,0,2pt,94.0,27.0,,,,,,,31,28
+25442,2,263.0,Tezenis Verona,Mike Tobey,rebound,,0,,,,,,,def,,,31,28
+25442,2,251.0,Tezenis Verona,Lorenzo Ambrosin,shot,made,3,3pt,24.0,84.0,Mike Tobey,,,,,,34,28
+25442,2,238.0,Acqua S.Bernardo Cantù,Erick Green,shot,missed,0,3pt,69.0,25.0,,,,,,,34,28
+25442,2,238.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,def,,,34,28
+25442,2,231.0,Tezenis Verona,Mike Tobey,shot,made,2,2pt,8.0,50.0,C.J. Massinburg,,,,,,36,28
+25442,2,213.0,Acqua S.Bernardo Cantù,Matteo Parravicini,shot,made,3,3pt,73.0,19.0,Osvaldas Olisevicius,,,,,,36,31
+25442,2,200.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,foul,,0,,,,,,,,,,36,31
+25442,2,200.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,C.J. Massinburg,36,31
+25442,2,200.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Michael Solomon Smith,C.J. Massinburg,36,31
+25442,2,200.0,Tezenis Verona,Andrew Andrews,ft,made,1,,,,,,,,,,37,31
+25442,2,200.0,Tezenis Verona,Andrew Andrews,ft,missed,0,,,,,,,,,,37,31
+25442,2,200.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,rebound,,0,,,,,,,def,,,37,31
+25442,2,185.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,made,3,3pt,71.0,77.0,Matteo Parravicini,,,,,,37,34
+25442,2,174.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,8.0,54.0,Federico Zampini,,,,,,39,34
+25442,2,157.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,missed,0,3pt,78.0,8.0,,,,,,,39,34
+25442,2,157.0,Tezenis Verona,Federico Zampini,rebound,,0,,,,,,,def,,,39,34
+25442,2,142.0,Tezenis Verona,Rj Melendez,turnover,,0,,,,,,Erick Green,,,,39,34
+25442,2,129.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,made,2,2pt,93.0,50.0,,,,,,,39,36
+25442,2,111.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,33.0,55.0,,,,,,,39,36
+25442,2,111.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,rebound,,0,,,,,,,def,,,39,36
+25442,2,93.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,missed,0,3pt,67.0,51.0,,,,,,,39,36
+25442,2,91.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Poser,Osvaldas Olisevicius,39,36
+25442,2,91.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,,39,36
+25442,2,91.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Kendal Coleman,,39,36
+25442,2,77.0,Acqua S.Bernardo Cantù,Erick Green,shot,made,2,2pt,79.0,70.0,,,,,,,39,38
+25442,2,48.0,Tezenis Verona,Federico Poser,shot,made,2,2pt,10.0,52.0,,,,,,,41,38
+25442,2,32.0,Acqua S.Bernardo Cantù,Kendal Coleman,foul,,0,,,,,,,,,,41,38
+25442,2,32.0,Acqua S.Bernardo Cantù,Kendal Coleman,turnover,,0,,,,,,,,,,41,38
+25442,2,32.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Savion Flagg,Matteo Parravicini,41,38
+25442,2,32.0,Tezenis Verona,,timeout,,0,,,,,,,,,,41,38
+25442,2,32.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Riccardo Moraschini,Michael Solomon Smith,41,38
+25442,2,12.0,Tezenis Verona,Federico Zampini,shot,made,2,2pt,14.0,51.0,,,,,,,43,38
+25442,2,3.0,Acqua S.Bernardo Cantù,Erick Green,shot,made,2,2pt,77.0,51.0,,,,,,,43,40
+25442,3,600.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Federico Poser,43,40
+25442,3,600.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Federico Poser,43,40
+25442,3,600.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Michael Solomon Smith,Federico Poser,43,40
+25442,3,600.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Liam Udom,Federico Poser,43,40
+25442,3,600.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Osvaldas Olisevicius,Federico Poser,43,40
+25442,3,585.0,Acqua S.Bernardo Cantù,Savion Flagg,shot,missed,0,2pt,8.0,63.0,,,,,,,43,40
+25442,3,585.0,Tezenis Verona,Andrew Andrews,rebound,,0,,,,,,,def,,,43,40
+25442,3,577.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,93.0,47.0,Andrew Andrews,,,,,,45,40
+25442,3,556.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,made,2,2pt,6.0,53.0,,,,,,,45,42
+25442,3,533.0,Tezenis Verona,,sub,,0,,,,,,,,Mike Tobey,Andrea Loro,45,42
+25442,3,532.0,Tezenis Verona,Mike Tobey,turnover,,0,,,,,,Michael Solomon Smith,,,,45,42
+25442,3,527.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,missed,0,3pt,23.0,87.0,,,,,,,45,42
+25442,3,527.0,Acqua S.Bernardo Cantù,Kendal Coleman,rebound,,0,,,,,,,off,,,45,42
+25442,3,527.0,Tezenis Verona,Mike Tobey,foul,,0,,,,,,,,,,45,42
+25442,3,527.0,Acqua S.Bernardo Cantù,Kendal Coleman,ft,made,1,,,,,,,,,,45,43
+25442,3,527.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,Federico Zampini,45,43
+25442,3,527.0,Acqua S.Bernardo Cantù,Kendal Coleman,ft,missed,0,,,,,,,,,,45,43
+25442,3,527.0,Acqua S.Bernardo Cantù,,rebound,,0,,,,,,,off,,,45,43
+25442,3,514.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,made,2,2pt,27.0,50.0,,,,,,,45,45
+25442,3,496.0,Tezenis Verona,Rj Melendez,shot,missed,0,2pt,90.0,53.0,,,,,,,45,45
+25442,3,496.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,rebound,,0,,,,,,,def,,,45,45
+25442,3,490.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,missed,0,3pt,21.0,90.0,,,,,,,45,45
+25442,3,490.0,Acqua S.Bernardo Cantù,,rebound,,0,,,,,,,off,,,45,45
+25442,3,486.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,missed,0,3pt,9.0,4.0,,,,,,,45,45
+25442,3,486.0,Tezenis Verona,Mike Tobey,rebound,,0,,,,,,,def,,,45,45
+25442,3,460.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,71.0,79.0,,,,,,,45,45
+25442,3,460.0,Acqua S.Bernardo Cantù,Kendal Coleman,rebound,,0,,,,,,,def,,,45,45
+25442,3,449.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,45,45
+25442,3,449.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,Andrew Andrews,45,45
+25442,3,442.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,turnover,,0,,,,,,C.J. Massinburg,,,,45,45
+25442,3,436.0,Tezenis Verona,Federico Zampini,shot,missed,0,3pt,74.0,16.0,,,,,,,45,45
+25442,3,436.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,rebound,,0,,,,,,,def,,,45,45
+25442,3,426.0,Acqua S.Bernardo Cantù,Kendal Coleman,shot,made,2,2pt,6.0,60.0,Michael Solomon Smith,,,,,,45,47
+25442,3,414.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,foul,,0,,,,,,,,,,45,47
+25442,3,414.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,C.J. Massinburg,45,47
+25442,3,414.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Andrejs Grazulis,C.J. Massinburg,45,47
+25442,3,414.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Erick Green,C.J. Massinburg,45,47
+25442,3,404.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,93.0,52.0,Lorenzo Ambrosin,,,,,,47,47
+25442,3,379.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,missed,0,2pt,21.0,46.0,,,,,,,47,47
+25442,3,379.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,47,47
+25442,3,376.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,foul,,0,,,,,,,,,,47,47
+25442,3,376.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Matteo Parravicini,Michael Solomon Smith,47,47
+25442,3,376.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Riccardo Moraschini,Kendal Coleman,47,47
+25442,3,359.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,foul,,0,,,,,,,,,,47,47
+25442,3,359.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Poser,Mike Tobey,47,47
+25442,3,359.0,Tezenis Verona,Rj Melendez,ft,made,1,,,,,,,,,,48,47
+25442,3,359.0,Tezenis Verona,Rj Melendez,ft,made,1,,,,,,,,,,49,47
+25442,3,341.0,Acqua S.Bernardo Cantù,Matteo Parravicini,turnover,,0,,,,,,,,,,49,47
+25442,3,331.0,Acqua S.Bernardo Cantù,Savion Flagg,foul,,0,,,,,,,,,,49,47
+25442,3,331.0,Tezenis Verona,Rj Melendez,ft,made,1,,,,,,,,,,50,47
+25442,3,331.0,Tezenis Verona,Rj Melendez,ft,made,1,,,,,,,,,,51,47
+25442,3,321.0,Tezenis Verona,Federico Poser,foul,,0,,,,,,,,,,51,47
+25442,3,308.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,made,2,2pt,10.0,49.0,Matteo Parravicini,,,,,,51,49
+25442,3,288.0,Acqua S.Bernardo Cantù,Matteo Parravicini,foul,,0,,,,,,,,,,51,49
+25442,3,288.0,Tezenis Verona,Federico Zampini,ft,made,1,,,,,,,,,,52,49
+25442,3,288.0,Tezenis Verona,Federico Zampini,ft,made,1,,,,,,,,,,53,49
+25442,3,278.0,Acqua S.Bernardo Cantù,Savion Flagg,turnover,,0,,,,,,Federico Zampini,,,,53,49
+25442,3,271.0,Tezenis Verona,Rj Melendez,shot,made,3,3pt,82.0,5.0,Federico Zampini,,,,,,56,49
+25442,3,250.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,shot,missed,0,3pt,32.0,64.0,,,,,,,56,49
+25442,3,250.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,rebound,,0,,,,,,,off,,,56,49
+25442,3,246.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,turnover,,0,,,,,,Rj Melendez,,,,56,49
+25442,3,228.0,Tezenis Verona,Federico Zampini,shot,missed,0,3pt,70.0,27.0,,,,,,,56,49
+25442,3,228.0,Acqua S.Bernardo Cantù,Matteo Parravicini,rebound,,0,,,,,,,def,,,56,49
+25442,3,225.0,Tezenis Verona,Federico Zampini,foul,,0,,,,,,,,,,56,49
+25442,3,225.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,Andrea Loro,56,49
+25442,3,214.0,Acqua S.Bernardo Cantù,Erick Green,shot,missed,0,3pt,33.0,53.0,,,,,,,56,49
+25442,3,214.0,Tezenis Verona,Rj Melendez,rebound,,0,,,,,,,def,,,56,49
+25442,3,194.0,Tezenis Verona,Rj Melendez,shot,made,2,2pt,92.0,8.0,Federico Zampini,,,,,,58,49
+25442,3,194.0,Acqua S.Bernardo Cantù,,timeout,,0,,,,,,,,,,58,49
+25442,3,194.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Kendal Coleman,Savion Flagg,58,49
+25442,3,168.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,shot,missed,0,3pt,26.0,16.0,,,,,,,58,49
+25442,3,168.0,Tezenis Verona,Rj Melendez,rebound,,0,,,,,,,def,,,58,49
+25442,3,155.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,2pt,88.0,46.0,,,,,,,58,49
+25442,3,155.0,Acqua S.Bernardo Cantù,Kendal Coleman,rebound,,0,,,,,,,def,,,58,49
+25442,3,150.0,Acqua S.Bernardo Cantù,Erick Green,turnover,,0,,,,,,,,,,58,49
+25442,3,150.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Michael Solomon Smith,Matteo Parravicini,58,49
+25442,3,130.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,71.0,73.0,,,,,,,58,49
+25442,3,130.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,rebound,,0,,,,,,,def,,,58,49
+25442,3,125.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Rj Melendez,58,49
+25442,3,109.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,58,49
+25442,3,109.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Osvaldas Olisevicius,Andrejs Grazulis,58,49
+25442,3,109.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,ft,made,1,,,,,,,,,,58,50
+25442,3,109.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,ft,made,1,,,,,,,,,,58,51
+25442,3,109.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,Lorenzo Ambrosin,58,51
+25442,3,98.0,Tezenis Verona,Federico Poser,foul,,0,,,,,,,,,,58,51
+25442,3,98.0,Tezenis Verona,Federico Poser,turnover,,0,,,,,,,,,,58,51
+25442,3,92.0,Tezenis Verona,Federico Zampini,foul,,0,,,,,,,,,,58,51
+25442,3,92.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,ft,made,1,,,,,,,,,,58,52
+25442,3,92.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,ft,made,1,,,,,,,,,,58,53
+25442,3,73.0,Acqua S.Bernardo Cantù,Kendal Coleman,foul,,0,,,,,,,,,,58,53
+25442,3,73.0,Tezenis Verona,C.J. Massinburg,ft,missed,0,,,,,,,,,,58,53
+25442,3,73.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,59,53
+25442,3,55.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,turnover,,0,,,,,,Federico Zampini,,,,59,53
+25442,3,42.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,3pt,93.0,97.0,,,,,,,59,53
+25442,3,42.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,off,,,59,53
+25442,3,38.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Davide Moretti,Michael Solomon Smith,59,53
+25442,3,34.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,73.0,80.0,,,,,,,59,53
+25442,3,34.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,off,,,59,53
+25442,3,29.0,Tezenis Verona,Jermaine Samuels,shot,made,2,2pt,94.0,47.0,Andrea Loro,,,,,,61,53
+25442,3,10.0,Tezenis Verona,Jermaine Samuels,foul,,0,,,,,,,,,,61,53
+25442,3,10.0,Tezenis Verona,,sub,,0,,,,,,,,Rj Melendez,Erick Green,61,53
+25442,3,10.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Liam Udom,,61,53
+25442,3,10.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Andrejs Grazulis,Kendal Coleman,61,53
+25442,3,10.0,Acqua S.Bernardo Cantù,Davide Moretti,ft,missed,0,,,,,,,,,,61,53
+25442,3,10.0,Acqua S.Bernardo Cantù,Davide Moretti,ft,missed,0,,,,,,,,,,61,53
+25442,3,10.0,Acqua S.Bernardo Cantù,Davide Moretti,rebound,,0,,,,,,,off,,,61,53
+25442,3,6.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,missed,0,3pt,8.0,97.0,,,,,,,61,53
+25442,3,6.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,61,53
+25442,4,600.0,Tezenis Verona,,sub,,0,,,,,,,,Mike Tobey,Federico Poser,61,53
+25442,4,600.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Federico Poser,61,53
+25442,4,582.0,Tezenis Verona,Andrea Loro,shot,made,3,3pt,68.0,51.0,Andrew Andrews,,,,,,64,53
+25442,4,565.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,made,2,2pt,6.0,55.0,Davide Moretti,,,,,,64,55
+25442,4,545.0,Tezenis Verona,Rj Melendez,shot,made,3,3pt,75.0,17.0,Mike Tobey,,,,,,67,55
+25442,4,532.0,Tezenis Verona,C.J. Massinburg,foul,,0,,,,,,,,,,67,55
+25442,4,523.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,missed,0,3pt,31.0,63.0,,,,,,,67,55
+25442,4,523.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,rebound,,0,,,,,,,off,,,67,55
+25442,4,519.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,made,2,2pt,6.0,52.0,,,,,,,67,57
+25442,4,519.0,Tezenis Verona,Andrea Loro,foul,,0,,,,,,,,,,67,57
+25442,4,519.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,ft,missed,0,,,,,,,,,,67,57
+25442,4,519.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,rebound,,0,,,,,,,off,,,67,57
+25442,4,505.0,Acqua S.Bernardo Cantù,Riccardo Moraschini,shot,missed,0,3pt,26.0,85.0,,,,,,,67,57
+25442,4,505.0,Tezenis Verona,,rebound,,0,,,,,,,def,,,67,57
+25442,4,505.0,Acqua S.Bernardo Cantù,Liam Udom,foul,,0,,,,,,,,,,67,57
+25442,4,505.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Savion Flagg,Liam Udom,67,57
+25442,4,505.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Matteo Parravicini,,67,57
+25442,4,505.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Michael Solomon Smith,,67,57
+25442,4,492.0,Acqua S.Bernardo Cantù,Savion Flagg,foul,,0,,,,,,,,,,67,57
+25442,4,492.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,C.J. Massinburg,67,57
+25442,4,492.0,Tezenis Verona,Andrea Loro,ft,missed,0,,,,,,,,,,67,57
+25442,4,492.0,Tezenis Verona,Andrea Loro,ft,made,1,,,,,,,,,,68,57
+25442,4,492.0,Tezenis Verona,Andrea Loro,ft,missed,0,,,,,,,,,,68,57
+25442,4,492.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,rebound,,0,,,,,,,def,,,68,57
+25442,4,482.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,made,3,3pt,29.0,75.0,Savion Flagg,,,,,,68,60
+25442,4,439.0,Tezenis Verona,Rj Melendez,shot,missed,0,3pt,72.0,22.0,,,,,,,68,60
+25442,4,439.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,rebound,,0,,,,,,,def,,,68,60
+25442,4,424.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Erick Green,Matteo Parravicini,68,60
+25442,4,424.0,Acqua S.Bernardo Cantù,Erick Green,shot,missed,0,2pt,19.0,62.0,,,,,,,68,60
+25442,4,424.0,Tezenis Verona,Mike Tobey,rebound,,0,,,,,,,def,,,68,60
+25442,4,419.0,Tezenis Verona,Andrew Andrews,shot,missed,0,2pt,94.0,47.0,,,,,,,68,60
+25442,4,419.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,rebound,,0,,,,,,,def,,,68,60
+25442,4,408.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,missed,0,3pt,27.0,21.0,,,,,,,68,60
+25442,4,408.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,68,60
+25442,4,403.0,Tezenis Verona,Rj Melendez,shot,missed,0,2pt,91.0,49.0,,,,,,,68,60
+25442,4,403.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,rebound,,0,,,,,,,def,,,68,60
+25442,4,396.0,Acqua S.Bernardo Cantù,Savion Flagg,shot,missed,0,3pt,10.0,96.0,,,,,,,68,60
+25442,4,396.0,Tezenis Verona,Rj Melendez,rebound,,0,,,,,,,def,,,68,60
+25442,4,389.0,Tezenis Verona,Andrew Andrews,shot,made,2,2pt,94.0,53.0,Rj Melendez,,,,,,70,60
+25442,4,378.0,Acqua S.Bernardo Cantù,Erick Green,turnover,,0,,,,,,,,,,70,60
+25442,4,378.0,Acqua S.Bernardo Cantù,,timeout,,0,,,,,,,,,,70,60
+25442,4,378.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,Mike Tobey,70,60
+25442,4,349.0,Tezenis Verona,Jermaine Samuels,turnover,,0,,,,,,,,,,70,60
+25442,4,337.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,made,2,2pt,7.0,45.0,,,,,,,70,62
+25442,4,337.0,Tezenis Verona,Rj Melendez,foul,,0,,,,,,,,,,70,62
+25442,4,337.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Kendal Coleman,Erick Green,70,62
+25442,4,337.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,ft,made,1,,,,,,,,,,70,63
+25442,4,337.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Andrea Loro,70,63
+25442,4,324.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,2pt,92.0,53.0,,,,,,,70,63
+25442,4,324.0,Acqua S.Bernardo Cantù,,rebound,,0,,,,,,,def,,,70,63
+25442,4,302.0,Acqua S.Bernardo Cantù,Kendal Coleman,shot,made,2,2pt,6.0,49.0,Michael Solomon Smith,,,,,,70,65
+25442,4,302.0,Tezenis Verona,,timeout,,0,,,,,,,,,,70,65
+25442,4,302.0,Tezenis Verona,,sub,,0,,,,,,,,Mike Tobey,Osvaldas Olisevicius,70,65
+25442,4,302.0,Acqua S.Bernardo Cantù,,sub,,0,,,,,,,,Erick Green,,70,65
+25442,4,291.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,2pt,92.0,42.0,,,,,,,70,65
+25442,4,291.0,Acqua S.Bernardo Cantù,,rebound,,0,,,,,,,def,,,70,65
+25442,4,291.0,Tezenis Verona,,sub,,0,,,,,,,,Rj Melendez,Jermaine Samuels,70,65
+25442,4,271.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,made,2,2pt,19.0,48.0,,,,,,,70,67
+25442,4,248.0,Tezenis Verona,Federico Zampini,shot,made,2,2pt,79.0,67.0,,,,,,,72,67
+25442,4,231.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,missed,0,2pt,21.0,68.0,,,,,,,72,67
+25442,4,231.0,Tezenis Verona,Lorenzo Ambrosin,rebound,,0,,,,,,,def,,,72,67
+25442,4,219.0,Tezenis Verona,Rj Melendez,foul,,0,,,,,,,,,,72,67
+25442,4,219.0,Tezenis Verona,Rj Melendez,turnover,,0,,,,,,,,,,72,67
+25442,4,219.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Andrew Andrews,72,67
+25442,4,199.0,Acqua S.Bernardo Cantù,Savion Flagg,shot,made,3,3pt,23.0,13.0,Erick Green,,,,,,72,70
+25442,4,181.0,Acqua S.Bernardo Cantù,Kendal Coleman,foul,,0,,,,,,,,,,72,70
+25442,4,172.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,95.0,97.0,,,,,,,72,70
+25442,4,172.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,rebound,,0,,,,,,,def,,,72,70
+25442,4,153.0,Acqua S.Bernardo Cantù,Erick Green,shot,made,2,2pt,19.0,37.0,,,,,,,72,72
+25442,4,138.0,Acqua S.Bernardo Cantù,Erick Green,foul,,0,,,,,,,,,,72,72
+25442,4,138.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Federico Zampini,72,72
+25442,4,124.0,Tezenis Verona,Lorenzo Ambrosin,shot,made,2,2pt,83.0,65.0,,,,,,,74,72
+25442,4,97.0,Acqua S.Bernardo Cantù,Erick Green,shot,made,2,2pt,27.0,52.0,,,,,,,74,74
+25442,4,80.0,Acqua S.Bernardo Cantù,Kendal Coleman,foul,,0,,,,,,,,,,74,74
+25442,4,80.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,Mike Tobey,74,74
+25442,4,80.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,75,74
+25442,4,80.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,76,74
+25442,4,80.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,C.J. Massinburg,76,74
+25442,4,64.0,Acqua S.Bernardo Cantù,Erick Green,shot,made,2,2pt,21.0,26.0,,,,,,,76,76
+25442,4,63.0,Tezenis Verona,,sub,,0,,,,,,,,Mike Tobey,Jermaine Samuels,76,76
+25442,4,49.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Lorenzo Ambrosin,76,76
+25442,4,49.0,Tezenis Verona,Andrew Andrews,shot,missed,0,2pt,95.0,83.0,,,,,,,76,76
+25442,4,49.0,Tezenis Verona,Rj Melendez,rebound,,0,,,,,,,off,,,76,76
+25442,4,49.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,foul,,0,,,,,,,,,,76,76
+25442,4,49.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,Mike Tobey,76,76
+25442,4,49.0,Tezenis Verona,Rj Melendez,ft,missed,0,,,,,,,,,,76,76
+25442,4,49.0,Tezenis Verona,Rj Melendez,ft,missed,0,,,,,,,,,,76,76
+25442,4,49.0,Tezenis Verona,Jermaine Samuels,rebound,,0,,,,,,,off,,,76,76
+25442,4,34.0,Tezenis Verona,Federico Zampini,shot,made,3,3pt,68.0,47.0,,,,,,,79,76
+25442,4,34.0,Acqua S.Bernardo Cantù,,timeout,,0,,,,,,,,,,79,76
+25442,4,15.0,Acqua S.Bernardo Cantù,Andrejs Grazulis,shot,missed,0,3pt,33.0,51.0,,Rj Melendez,,,,,79,76
+25442,4,15.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,def,,,79,76
+25442,4,15.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,foul,,0,,,,,,,,,,79,76
+25442,4,15.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Jermaine Samuels,79,76
+25442,4,15.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,80,76
+25442,4,15.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,81,76
+25442,4,11.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,C.J. Massinburg,81,76
+25442,4,5.0,Acqua S.Bernardo Cantù,Michael Solomon Smith,shot,missed,0,2pt,8.0,44.0,,,,,,,81,76
+25444,1,586.0,Bertram Derthona Tortona,Justin Gorham,shot,missed,0,2pt,9.0,65.0,,,,,,,0,0
+25444,1,586.0,Dolomiti Energia Trentino,Quincy Olivari,rebound,,0,,,,,,,def,,,0,0
+25444,1,579.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,3pt,81.0,93.0,,,,,,,0,0
+25444,1,579.0,Bertram Derthona Tortona,Justin Gorham,rebound,,0,,,,,,,def,,,0,0
+25444,1,572.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,2pt,18.0,47.0,,,,,,,0,0
+25444,1,572.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,def,,,0,0
+25444,1,552.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,2pt,92.0,43.0,,,,,,,0,0
+25444,1,552.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,off,,,0,0
+25444,1,552.0,Dolomiti Energia Trentino,Charles Brown,shot,made,2,2pt,92.0,43.0,,,,,,,2,0
+25444,1,533.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,missed,0,2pt,21.0,33.0,,,,,,,2,0
+25444,1,533.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,def,,,2,0
+25444,1,518.0,Dolomiti Energia Trentino,Cheickh Niang,shot,made,3,3pt,70.0,29.0,,,,,,,5,0
+25444,1,507.0,Bertram Derthona Tortona,Justin Gorham,shot,missed,0,2pt,20.0,49.0,,,,,,,5,0
+25444,1,507.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,off,,,5,0
+25444,1,507.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,missed,0,2pt,20.0,49.0,,,,,,,5,0
+25444,1,507.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,off,,,5,0
+25444,1,504.0,Dolomiti Energia Trentino,Selom Mawugbe,foul,,0,,,,,,,,,,5,0
+25444,1,500.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,missed,0,2pt,17.0,65.0,,,,,,,5,0
+25444,1,500.0,Dolomiti Energia Trentino,Alessandro Bertini,rebound,,0,,,,,,,def,,,5,0
+25444,1,486.0,Dolomiti Energia Trentino,Cheickh Niang,shot,made,2,2pt,94.0,59.0,,,,,,,7,0
+25444,1,486.0,Bertram Derthona Tortona,Justin Gorham,foul,,0,,,,,,,,,,7,0
+25444,1,486.0,Dolomiti Energia Trentino,Cheickh Niang,ft,made,1,,,,,,,,,,8,0
+25444,1,472.0,Bertram Derthona Tortona,Christian Vital,shot,made,3,3pt,28.0,82.0,,,,,,,8,3
+25444,1,460.0,Dolomiti Energia Trentino,Charles Brown,turnover,,0,,,,,,,,,,8,3
+25444,1,447.0,Dolomiti Energia Trentino,Alessandro Bertini,foul,,0,,,,,,,,,,8,3
+25444,1,444.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,4.0,4.0,,,,,,,8,3
+25444,1,444.0,Dolomiti Energia Trentino,Selom Mawugbe,rebound,,0,,,,,,,def,,,8,3
+25444,1,435.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,2pt,89.0,53.0,,,,,,,8,3
+25444,1,435.0,Bertram Derthona Tortona,,rebound,,0,,,,,,,def,,,8,3
+25444,1,423.0,Bertram Derthona Tortona,Christian Vital,shot,missed,0,2pt,20.0,39.0,,,,,,,8,3
+25444,1,423.0,Bertram Derthona Tortona,,rebound,,0,,,,,,,off,,,8,3
+25444,1,415.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,missed,0,2pt,12.0,61.0,,,,,,,8,3
+25444,1,415.0,Bertram Derthona Tortona,Justin Gorham,rebound,,0,,,,,,,off,,,8,3
+25444,1,407.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,made,2,2pt,6.0,50.0,Justin Gorham,,,,,,8,5
+25444,1,389.0,Dolomiti Energia Trentino,Quincy Olivari,shot,made,3,3pt,70.0,33.0,Selom Mawugbe,,,,,,11,5
+25444,1,368.0,Bertram Derthona Tortona,Dante Maddox,turnover,,0,,,,,,Cheickh Niang,,,,11,5
+25444,1,361.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,3pt,70.0,26.0,,,,,,,11,5
+25444,1,361.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,def,,,11,5
+25444,1,348.0,Dolomiti Energia Trentino,Alessandro Bertini,foul,,0,,,,,,,,,,11,5
+25444,1,348.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Isaiah Bigelow,Alessandro Bertini,11,5
+25444,1,348.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jordan Bayehe,Alessandro Bertini,11,5
+25444,1,344.0,Bertram Derthona Tortona,Christian Vital,shot,missed,0,3pt,31.0,65.0,,,,,,,11,5
+25444,1,344.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,def,,,11,5
+25444,1,328.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,missed,0,2pt,91.0,76.0,,,,,,,11,5
+25444,1,328.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,def,,,11,5
+25444,1,305.0,Bertram Derthona Tortona,Justin Gorham,shot,made,2,2pt,18.0,65.0,,,,,,,11,7
+25444,1,294.0,Dolomiti Energia Trentino,Quincy Olivari,shot,missed,0,3pt,71.0,30.0,,,,,,,11,7
+25444,1,294.0,Bertram Derthona Tortona,,rebound,,0,,,,,,,def,,,11,7
+25444,1,270.0,Dolomiti Energia Trentino,Isaiah Bigelow,foul,,0,,,,,,,,,,11,7
+25444,1,270.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jaylin Henderson,Charles Brown,11,7
+25444,1,270.0,Bertram Derthona Tortona,Justin Gorham,ft,made,1,,,,,,,,,,11,8
+25444,1,270.0,Bertram Derthona Tortona,Justin Gorham,ft,missed,0,,,,,,,,,,11,8
+25444,1,270.0,Bertram Derthona Tortona,,rebound,,0,,,,,,,off,,,11,8
+25444,1,270.0,Dolomiti Energia Trentino,Jordan Bayehe,foul,,0,,,,,,,,,,11,8
+25444,1,270.0,Bertram Derthona Tortona,Dominik Olejniczak,ft,made,1,,,,,,,,,,11,9
+25444,1,270.0,Bertram Derthona Tortona,Dominik Olejniczak,ft,missed,0,,,,,,,,,,11,9
+25444,1,270.0,Dolomiti Energia Trentino,Jordan Bayehe,rebound,,0,,,,,,,def,,,11,9
+25444,1,254.0,Dolomiti Energia Trentino,Cheickh Niang,shot,missed,0,3pt,70.0,73.0,,,,,,,11,9
+25444,1,254.0,Bertram Derthona Tortona,Justin Gorham,rebound,,0,,,,,,,def,,,11,9
+25444,1,243.0,Bertram Derthona Tortona,Christian Vital,turnover,,0,,,,,,,,,,11,9
+25444,1,243.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Giordano Bortolani,Dante Maddox,11,9
+25444,1,243.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Paul Eboua,,11,9
+25444,1,225.0,Dolomiti Energia Trentino,Cheickh Niang,foul,,0,,,,,,,,,,11,9
+25444,1,225.0,Dolomiti Energia Trentino,Cheickh Niang,turnover,,0,,,,,,,,,,11,9
+25444,1,207.0,Dolomiti Energia Trentino,Jaylin Henderson,foul,,0,,,,,,,,,,11,9
+25444,1,207.0,Bertram Derthona Tortona,Giordano Bortolani,ft,made,1,,,,,,,,,,11,10
+25444,1,207.0,Bertram Derthona Tortona,Giordano Bortolani,ft,made,1,,,,,,,,,,11,11
+25444,1,207.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Amar Alibegovic,Justin Gorham,11,11
+25444,1,194.0,Dolomiti Energia Trentino,Jaylin Henderson,shot,missed,0,2pt,93.0,56.0,,,,,,,11,11
+25444,1,194.0,Bertram Derthona Tortona,Paul Eboua,rebound,,0,,,,,,,def,,,11,11
+25444,1,186.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,31.0,58.0,,,,,,,11,11
+25444,1,186.0,Bertram Derthona Tortona,,rebound,,0,,,,,,,off,,,11,11
+25444,1,184.0,Dolomiti Energia Trentino,Jordan Bayehe,foul,,0,,,,,,,,,,11,11
+25444,1,184.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Mansour Bayo,Jordan Bayehe,11,11
+25444,1,184.0,Bertram Derthona Tortona,Paul Eboua,ft,made,1,,,,,,,,,,11,12
+25444,1,184.0,Bertram Derthona Tortona,Paul Eboua,ft,missed,0,,,,,,,,,,11,12
+25444,1,184.0,Dolomiti Energia Trentino,Isaiah Bigelow,rebound,,0,,,,,,,def,,,11,12
+25444,1,177.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,missed,0,3pt,79.0,11.0,,,,,,,11,12
+25444,1,177.0,Bertram Derthona Tortona,Amar Alibegovic,rebound,,0,,,,,,,def,,,11,12
+25444,1,172.0,Dolomiti Energia Trentino,Quincy Olivari,foul,,0,,,,,,,,,,11,12
+25444,1,172.0,Bertram Derthona Tortona,Christian Vital,ft,made,1,,,,,,,,,,11,13
+25444,1,172.0,Bertram Derthona Tortona,Christian Vital,ft,missed,0,,,,,,,,,,11,13
+25444,1,172.0,Bertram Derthona Tortona,Paul Eboua,rebound,,0,,,,,,,off,,,11,13
+25444,1,166.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,30.0,63.0,,,,,,,11,13
+25444,1,166.0,Dolomiti Energia Trentino,Cheickh Niang,rebound,,0,,,,,,,def,,,11,13
+25444,1,143.0,Dolomiti Energia Trentino,Quincy Olivari,shot,missed,0,2pt,75.0,59.0,,,,,,,11,13
+25444,1,143.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,off,,,11,13
+25444,1,142.0,Bertram Derthona Tortona,Paul Eboua,foul,,0,,,,,,,,,,11,13
+25444,1,142.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Charles Brown,Christian Vital,11,13
+25444,1,142.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Aljami Durham,,11,13
+25444,1,133.0,Dolomiti Energia Trentino,Cheickh Niang,shot,missed,0,2pt,91.0,43.0,,,,,,,11,13
+25444,1,133.0,Bertram Derthona Tortona,Prentiss Hubb,rebound,,0,,,,,,,def,,,11,13
+25444,1,128.0,Bertram Derthona Tortona,Paul Eboua,shot,missed,0,2pt,7.0,57.0,,,,,,,11,13
+25444,1,128.0,Bertram Derthona Tortona,Amar Alibegovic,rebound,,0,,,,,,,off,,,11,13
+25444,1,125.0,Bertram Derthona Tortona,Amar Alibegovic,shot,made,2,2pt,6.0,58.0,,,,,,,11,15
+25444,1,119.0,Dolomiti Energia Trentino,Jaylin Henderson,shot,made,2,2pt,91.0,50.0,Charles Brown,,,,,,13,15
+25444,1,108.0,Bertram Derthona Tortona,Prentiss Hubb,turnover,,0,,,,,,Jaylin Henderson,,,,13,15
+25444,1,103.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,made,2,2pt,95.0,49.0,Jaylin Henderson,,,,,,15,15
+25444,1,86.0,Bertram Derthona Tortona,Amar Alibegovic,shot,missed,0,3pt,14.0,95.0,,,,,,,15,15
+25444,1,86.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,def,,,15,15
+25444,1,68.0,Dolomiti Energia Trentino,Charles Brown,shot,made,2,2pt,94.0,44.0,,,,,,,17,15
+25444,1,50.0,Bertram Derthona Tortona,Paul Eboua,shot,missed,0,3pt,31.0,67.0,,,,,,,17,15
+25444,1,50.0,Dolomiti Energia Trentino,Mansour Bayo,rebound,,0,,,,,,,def,,,17,15
+25444,1,39.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,made,2,2pt,94.0,47.0,,,,,,,19,15
+25444,1,39.0,Bertram Derthona Tortona,,timeout,,0,,,,,,,,,,19,15
+25444,1,39.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Toto Forray,Cheickh Niang,19,15
+25444,1,39.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Dante Maddox,Cheickh Niang,19,15
+25444,1,17.0,Bertram Derthona Tortona,Paul Eboua,shot,made,2,2pt,7.0,51.0,Amar Alibegovic,,,,,,19,17
+25444,1,3.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,2pt,92.0,58.0,,Paul Eboua,,,,,19,17
+25444,1,3.0,Dolomiti Energia Trentino,Mansour Bayo,rebound,,0,,,,,,,off,,,19,17
+25444,1,3.0,Dolomiti Energia Trentino,Toto Forray,shot,missed,0,2pt,92.0,55.0,,,,,,,19,17
+25444,1,3.0,Bertram Derthona Tortona,Dante Maddox,rebound,,0,,,,,,,def,,,19,17
+25444,2,584.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,missed,0,2pt,91.0,77.0,,,,,,,19,17
+25444,2,584.0,Bertram Derthona Tortona,Dante Maddox,rebound,,0,,,,,,,def,,,19,17
+25444,2,575.0,Bertram Derthona Tortona,Amar Alibegovic,shot,made,2,2pt,7.0,46.0,,,,,,,19,19
+25444,2,562.0,Dolomiti Energia Trentino,Jaylin Henderson,shot,made,2,2pt,94.0,56.0,Charles Brown,,,,,,21,19
+25444,2,562.0,Bertram Derthona Tortona,Aljami Durham,foul,,0,,,,,,,,,,21,19
+25444,2,562.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Selom Mawugbe,Mansour Bayo,21,19
+25444,2,562.0,Dolomiti Energia Trentino,Jaylin Henderson,ft,made,1,,,,,,,,,,22,19
+25444,2,555.0,Dolomiti Energia Trentino,Jaylin Henderson,foul,,0,,,,,,,,,,22,19
+25444,2,555.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Quincy Olivari,Jaylin Henderson,22,19
+25444,2,550.0,Bertram Derthona Tortona,Dante Maddox,shot,made,3,3pt,30.0,74.0,,,,,,,22,22
+25444,2,535.0,Bertram Derthona Tortona,Amar Alibegovic,foul,,0,,,,,,,,,,22,22
+25444,2,528.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,3pt,72.0,26.0,,,,,,,22,22
+25444,2,528.0,Bertram Derthona Tortona,Paul Eboua,rebound,,0,,,,,,,def,,,22,22
+25444,2,519.0,Dolomiti Energia Trentino,Quincy Olivari,foul,,0,,,,,,,,,,22,22
+25444,2,509.0,Bertram Derthona Tortona,Dante Maddox,shot,missed,0,3pt,32.0,53.0,,,,,,,22,22
+25444,2,509.0,Dolomiti Energia Trentino,Quincy Olivari,rebound,,0,,,,,,,def,,,22,22
+25444,2,487.0,Dolomiti Energia Trentino,Toto Forray,shot,made,2,2pt,85.0,51.0,,,,,,,24,22
+25444,2,464.0,Bertram Derthona Tortona,Paul Eboua,shot,missed,0,2pt,8.0,57.0,,,,,,,24,22
+25444,2,464.0,Dolomiti Energia Trentino,Selom Mawugbe,rebound,,0,,,,,,,def,,,24,22
+25444,2,453.0,Dolomiti Energia Trentino,Isaiah Bigelow,foul,,0,,,,,,,,,,24,22
+25444,2,453.0,Dolomiti Energia Trentino,Isaiah Bigelow,turnover,,0,,,,,,,,,,24,22
+25444,2,453.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jordan Bayehe,Isaiah Bigelow,24,22
+25444,2,436.0,Bertram Derthona Tortona,Paul Eboua,shot,missed,0,2pt,20.0,64.0,,,,,,,24,22
+25444,2,436.0,Dolomiti Energia Trentino,Selom Mawugbe,rebound,,0,,,,,,,def,,,24,22
+25444,2,424.0,Bertram Derthona Tortona,Aljami Durham,foul,,0,,,,,,,,,,24,22
+25444,2,424.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Christian Vital,Giordano Bortolani,24,22
+25444,2,424.0,Dolomiti Energia Trentino,Charles Brown,ft,made,1,,,,,,,,,,25,22
+25444,2,424.0,Dolomiti Energia Trentino,Charles Brown,ft,made,1,,,,,,,,,,26,22
+25444,2,412.0,Dolomiti Energia Trentino,Charles Brown,foul,,0,,,,,,,,,,26,22
+25444,2,412.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Alessandro Bertini,Toto Forray,26,22
+25444,2,407.0,Bertram Derthona Tortona,Dante Maddox,shot,missed,0,3pt,33.0,45.0,,,,,,,26,22
+25444,2,407.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,def,,,26,22
+25444,2,388.0,Dolomiti Energia Trentino,Alessandro Bertini,shot,made,3,3pt,86.0,98.0,Selom Mawugbe,,,,,,29,22
+25444,2,377.0,Bertram Derthona Tortona,Amar Alibegovic,turnover,,0,,,,,,,,,,29,22
+25444,2,363.0,Dolomiti Energia Trentino,Jordan Bayehe,turnover,,0,,,,,,,,,,29,22
+25444,2,363.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Prentiss Hubb,Aljami Durham,29,22
+25444,2,350.0,Bertram Derthona Tortona,Amar Alibegovic,shot,made,2,2pt,6.0,55.0,Prentiss Hubb,,,,,,29,24
+25444,2,326.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,made,2,2pt,93.0,50.0,,,,,,,31,24
+25444,2,306.0,Bertram Derthona Tortona,Paul Eboua,shot,missed,0,3pt,30.0,31.0,,,,,,,31,24
+25444,2,306.0,Dolomiti Energia Trentino,Quincy Olivari,rebound,,0,,,,,,,def,,,31,24
+25444,2,301.0,Bertram Derthona Tortona,Christian Vital,foul,,0,,,,,,,,,,31,24
+25444,2,301.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Justin Gorham,Paul Eboua,31,24
+25444,2,301.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Dominik Olejniczak,,31,24
+25444,2,282.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,made,2,2pt,78.0,61.0,,,,,,,33,24
+25444,2,266.0,Bertram Derthona Tortona,Christian Vital,shot,made,2,2pt,7.0,27.0,,,,,,,33,26
+25444,2,251.0,Dolomiti Energia Trentino,Alessandro Bertini,shot,missed,0,3pt,68.0,57.0,,,,,,,33,26
+25444,2,251.0,Dolomiti Energia Trentino,Quincy Olivari,rebound,,0,,,,,,,off,,,33,26
+25444,2,246.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,3pt,69.0,33.0,,,,,,,33,26
+25444,2,246.0,Bertram Derthona Tortona,Christian Vital,rebound,,0,,,,,,,def,,,33,26
+25444,2,231.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,missed,0,2pt,26.0,47.0,,,,,,,33,26
+25444,2,231.0,Dolomiti Energia Trentino,Selom Mawugbe,rebound,,0,,,,,,,def,,,33,26
+25444,2,224.0,Dolomiti Energia Trentino,Selom Mawugbe,turnover,,0,,,,,,Prentiss Hubb,,,,33,26
+25444,2,224.0,Bertram Derthona Tortona,Prentiss Hubb,shot,made,2,2pt,9.0,61.0,,,,,,,33,28
+25444,2,224.0,Dolomiti Energia Trentino,,timeout,,0,,,,,,,,,,33,28
+25444,2,224.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Cheickh Niang,Alessandro Bertini,33,28
+25444,2,204.0,Bertram Derthona Tortona,Justin Gorham,foul,,0,,,,,,,,,,33,28
+25444,2,204.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jaylin Henderson,Charles Brown,33,28
+25444,2,204.0,Dolomiti Energia Trentino,Quincy Olivari,ft,made,1,,,,,,,,,,34,28
+25444,2,204.0,Dolomiti Energia Trentino,Quincy Olivari,ft,made,1,,,,,,,,,,35,28
+25444,2,185.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,31.0,77.0,,,,,,,35,28
+25444,2,185.0,Bertram Derthona Tortona,Christian Vital,rebound,,0,,,,,,,off,,,35,28
+25444,2,181.0,Bertram Derthona Tortona,Christian Vital,shot,made,2,2pt,7.0,56.0,,,,,,,35,30
+25444,2,167.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,made,2,2pt,90.0,83.0,Quincy Olivari,,,,,,37,30
+25444,2,148.0,Bertram Derthona Tortona,Christian Vital,shot,made,3,3pt,23.0,16.0,,,,,,,37,33
+25444,2,122.0,Dolomiti Energia Trentino,Selom Mawugbe,shot,missed,0,2pt,87.0,50.0,,,,,,,37,33
+25444,2,122.0,Bertram Derthona Tortona,Justin Gorham,rebound,,0,,,,,,,def,,,37,33
+25444,2,113.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,29.0,74.0,,,,,,,37,33
+25444,2,113.0,Dolomiti Energia Trentino,Cheickh Niang,rebound,,0,,,,,,,def,,,37,33
+25444,2,99.0,Dolomiti Energia Trentino,Selom Mawugbe,shot,missed,0,2pt,90.0,47.0,,,,,,,37,33
+25444,2,99.0,Dolomiti Energia Trentino,Selom Mawugbe,rebound,,0,,,,,,,off,,,37,33
+25444,2,95.0,Dolomiti Energia Trentino,Selom Mawugbe,shot,made,2,2pt,92.0,46.0,,,,,,,39,33
+25444,2,84.0,Bertram Derthona Tortona,Prentiss Hubb,turnover,,0,,,,,,,,,,39,33
+25444,2,84.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Charles Brown,Quincy Olivari,39,33
+25444,2,84.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Amar Alibegovic,Justin Gorham,39,33
+25444,2,76.0,Dolomiti Energia Trentino,Jaylin Henderson,turnover,,0,,,,,,Dante Maddox,,,,39,33
+25444,2,73.0,Bertram Derthona Tortona,Dante Maddox,shot,missed,0,2pt,8.0,53.0,,Cheickh Niang,,,,,39,33
+25444,2,73.0,Dolomiti Energia Trentino,Jaylin Henderson,rebound,,0,,,,,,,def,,,39,33
+25444,2,63.0,Bertram Derthona Tortona,Dominik Olejniczak,foul,,0,,,,,,,,,,39,33
+25444,2,63.0,Dolomiti Energia Trentino,Selom Mawugbe,ft,missed,0,,,,,,,,,,39,33
+25444,2,63.0,Dolomiti Energia Trentino,Selom Mawugbe,ft,missed,0,,,,,,,,,,39,33
+25444,2,63.0,Bertram Derthona Tortona,Amar Alibegovic,rebound,,0,,,,,,,def,,,39,33
+25444,2,53.0,Bertram Derthona Tortona,Christian Vital,shot,missed,0,2pt,25.0,47.0,,Charles Brown,,,,,39,33
+25444,2,53.0,Dolomiti Energia Trentino,Selom Mawugbe,rebound,,0,,,,,,,def,,,39,33
+25444,2,44.0,Dolomiti Energia Trentino,Charles Brown,shot,made,3,3pt,72.0,30.0,Cheickh Niang,,,,,,42,33
+25444,2,43.0,Bertram Derthona Tortona,,timeout,,0,,,,,,,,,,42,33
+25444,2,43.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Federico Cattapan,Jordan Bayehe,42,33
+25444,2,23.0,Bertram Derthona Tortona,Christian Vital,shot,made,3,3pt,25.0,87.0,Prentiss Hubb,,,,,,42,36
+25444,2,6.0,Dolomiti Energia Trentino,Charles Brown,turnover,,0,,,,,,,,,,42,36
+25444,2,3.0,Bertram Derthona Tortona,Christian Vital,shot,missed,0,3pt,30.0,77.0,,,,,,,42,36
+25444,2,3.0,Dolomiti Energia Trentino,Cheickh Niang,rebound,,0,,,,,,,def,,,42,36
+25444,3,600.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Alessandro Bertini,Dante Maddox,42,36
+25444,3,600.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Quincy Olivari,,42,36
+25444,3,600.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Justin Gorham,,42,36
+25444,3,600.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Giordano Bortolani,,42,36
+25444,3,579.0,Bertram Derthona Tortona,Christian Vital,shot,made,3,3pt,65.0,71.0,,,,,,,42,39
+25444,3,562.0,Dolomiti Energia Trentino,Charles Brown,shot,made,2,2pt,6.0,38.0,,,,,,,44,39
+25444,3,547.0,Bertram Derthona Tortona,Prentiss Hubb,turnover,,0,,,,,,Quincy Olivari,,,,44,39
+25444,3,542.0,Dolomiti Energia Trentino,Cheickh Niang,shot,missed,0,2pt,25.0,37.0,,,,,,,44,39
+25444,3,542.0,Bertram Derthona Tortona,Giordano Bortolani,rebound,,0,,,,,,,def,,,44,39
+25444,3,533.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,75.0,19.0,,,,,,,44,39
+25444,3,533.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,def,,,44,39
+25444,3,532.0,Bertram Derthona Tortona,Dominik Olejniczak,foul,,0,,,,,,,,,,44,39
+25444,3,532.0,Bertram Derthona Tortona,Dominik Olejniczak,turnover,,0,,,,,,,,,,44,39
+25444,3,517.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,2pt,10.0,43.0,,,,,,,44,39
+25444,3,517.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,def,,,44,39
+25444,3,511.0,Bertram Derthona Tortona,Giordano Bortolani,shot,made,2,2pt,91.0,46.0,,,,,,,44,41
+25444,3,491.0,Dolomiti Energia Trentino,Charles Brown,shot,made,2,2pt,8.0,49.0,Selom Mawugbe,,,,,,46,41
+25444,3,468.0,Dolomiti Energia Trentino,Selom Mawugbe,foul,,0,,,,,,,,,,46,41
+25444,3,468.0,Bertram Derthona Tortona,Giordano Bortolani,ft,made,1,,,,,,,,,,46,42
+25444,3,468.0,Bertram Derthona Tortona,Giordano Bortolani,ft,made,1,,,,,,,,,,46,43
+25444,3,468.0,Bertram Derthona Tortona,Giordano Bortolani,ft,made,1,,,,,,,,,,46,44
+25444,3,453.0,Dolomiti Energia Trentino,Quincy Olivari,shot,made,3,3pt,27.0,84.0,Selom Mawugbe,,,,,,49,44
+25444,3,432.0,Dolomiti Energia Trentino,Alessandro Bertini,foul,,0,,,,,,,,,,49,44
+25444,3,432.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Isaiah Bigelow,Alessandro Bertini,49,44
+25444,3,425.0,Bertram Derthona Tortona,Justin Gorham,shot,made,3,3pt,92.0,5.0,Giordano Bortolani,,,,,,49,47
+25444,3,413.0,Bertram Derthona Tortona,Giordano Bortolani,foul,,0,,,,,,,,,,49,47
+25444,3,413.0,Dolomiti Energia Trentino,,turnover,,0,,,,,,,,,,49,47
+25444,3,400.0,Bertram Derthona Tortona,Christian Vital,turnover,,0,,,,,,,,,,49,47
+25444,3,379.0,Dolomiti Energia Trentino,Cheickh Niang,shot,missed,0,2pt,9.0,44.0,,,,,,,49,47
+25444,3,379.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,off,,,49,47
+25444,3,373.0,Dolomiti Energia Trentino,Quincy Olivari,shot,made,3,3pt,30.0,79.0,Selom Mawugbe,,,,,,52,47
+25444,3,353.0,Bertram Derthona Tortona,Giordano Bortolani,shot,made,2,2pt,75.0,42.0,Dominik Olejniczak,,,,,,52,49
+25444,3,344.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,missed,0,2pt,9.0,57.0,,,,,,,52,49
+25444,3,344.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,def,,,52,49
+25444,3,339.0,Dolomiti Energia Trentino,Cheickh Niang,foul,,0,,,,,,,,,,52,49
+25444,3,339.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jaylin Henderson,Cheickh Niang,52,49
+25444,3,328.0,Bertram Derthona Tortona,Christian Vital,shot,missed,0,2pt,93.0,57.0,,,,,,,52,49
+25444,3,328.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,off,,,52,49
+25444,3,323.0,Bertram Derthona Tortona,Justin Gorham,shot,missed,0,2pt,94.0,45.0,,,,,,,52,49
+25444,3,323.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,off,,,52,49
+25444,3,321.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,made,2,2pt,93.0,55.0,,,,,,,52,51
+25444,3,321.0,Dolomiti Energia Trentino,Selom Mawugbe,foul,,0,,,,,,,,,,52,51
+25444,3,321.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jordan Bayehe,Selom Mawugbe,52,51
+25444,3,321.0,Bertram Derthona Tortona,Dominik Olejniczak,ft,made,1,,,,,,,,,,52,52
+25444,3,304.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,made,3,3pt,32.0,46.0,Quincy Olivari,,,,,,55,52
+25444,3,282.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,2pt,93.0,57.0,,,,,,,55,52
+25444,3,282.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,off,,,55,52
+25444,3,279.0,Bertram Derthona Tortona,Dominik Olejniczak,shot,missed,0,2pt,89.0,48.0,,,,,,,55,52
+25444,3,279.0,Bertram Derthona Tortona,Justin Gorham,rebound,,0,,,,,,,off,,,55,52
+25444,3,279.0,Bertram Derthona Tortona,Justin Gorham,shot,missed,0,2pt,89.0,48.0,,,,,,,55,52
+25444,3,279.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,def,,,55,52
+25444,3,265.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,made,3,3pt,33.0,49.0,Quincy Olivari,,,,,,58,52
+25444,3,248.0,Bertram Derthona Tortona,Prentiss Hubb,turnover,,0,,,,,,Jaylin Henderson,,,,58,52
+25444,3,245.0,Dolomiti Energia Trentino,Jaylin Henderson,turnover,,0,,,,,,,,,,58,52
+25444,3,245.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Toto Forray,Charles Brown,58,52
+25444,3,245.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Paul Eboua,Charles Brown,58,52
+25444,3,224.0,Bertram Derthona Tortona,Christian Vital,shot,made,3,3pt,70.0,30.0,Giordano Bortolani,,,,,,58,55
+25444,3,208.0,Dolomiti Energia Trentino,Jaylin Henderson,shot,made,3,3pt,30.0,35.0,,,,,,,61,55
+25444,3,184.0,Dolomiti Energia Trentino,Quincy Olivari,foul,,0,,,,,,,,,,61,55
+25444,3,184.0,Dolomiti Energia Trentino,Quincy Olivari,foul,,0,,,,,,,,,,61,55
+25444,3,184.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Charles Brown,Quincy Olivari,61,55
+25444,3,184.0,Bertram Derthona Tortona,Christian Vital,ft,made,1,,,,,,,,,,61,56
+25444,3,184.0,Bertram Derthona Tortona,Paul Eboua,ft,missed,0,,,,,,,,,,61,56
+25444,3,184.0,Bertram Derthona Tortona,Paul Eboua,ft,made,1,,,,,,,,,,61,57
+25444,3,166.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,missed,0,3pt,32.0,53.0,,,,,,,61,57
+25444,3,166.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,off,,,61,57
+25444,3,164.0,Bertram Derthona Tortona,Paul Eboua,foul,,0,,,,,,,,,,61,57
+25444,3,164.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Dante Maddox,Giordano Bortolani,61,57
+25444,3,161.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,made,2,2pt,2.0,75.0,Jaylin Henderson,,,,,,63,57
+25444,3,142.0,Dolomiti Energia Trentino,Jaylin Henderson,foul,,0,,,,,,,,,,63,57
+25444,3,142.0,Bertram Derthona Tortona,Justin Gorham,ft,made,1,,,,,,,,,,63,58
+25444,3,142.0,Bertram Derthona Tortona,Justin Gorham,ft,made,1,,,,,,,,,,63,59
+25444,3,140.0,Dolomiti Energia Trentino,Jordan Bayehe,turnover,,0,,,,,,Justin Gorham,,,,63,59
+25444,3,135.0,Bertram Derthona Tortona,Justin Gorham,shot,made,2,2pt,83.0,56.0,,,,,,,63,61
+25444,3,124.0,Dolomiti Energia Trentino,Jaylin Henderson,shot,missed,0,3pt,31.0,34.0,,,,,,,63,61
+25444,3,124.0,Dolomiti Energia Trentino,Jordan Bayehe,rebound,,0,,,,,,,off,,,63,61
+25444,3,115.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,made,2,2pt,16.0,50.0,,,,,,,65,61
+25444,3,95.0,Bertram Derthona Tortona,Prentiss Hubb,turnover,,0,,,,,,Toto Forray,,,,65,61
+25444,3,79.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,made,2,2pt,10.0,74.0,,,,,,,67,61
+25444,3,63.0,Bertram Derthona Tortona,Dante Maddox,shot,made,3,3pt,68.0,70.0,Prentiss Hubb,,,,,,67,64
+25444,3,44.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,missed,0,2pt,9.0,25.0,,,,,,,67,64
+25444,3,44.0,Bertram Derthona Tortona,Dante Maddox,rebound,,0,,,,,,,def,,,67,64
+25444,3,37.0,Dolomiti Energia Trentino,Jordan Bayehe,foul,,0,,,,,,,,,,67,64
+25444,3,37.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Cheickh Niang,Justin Gorham,67,64
+25444,3,37.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Amar Alibegovic,,67,64
+25444,3,37.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Mansour Bayo,Prentiss Hubb,67,64
+25444,3,37.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Aljami Durham,,67,64
+25444,3,37.0,Bertram Derthona Tortona,Dante Maddox,ft,missed,0,,,,,,,,,,67,64
+25444,3,37.0,Bertram Derthona Tortona,Dante Maddox,ft,missed,0,,,,,,,,,,67,64
+25444,3,37.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,def,,,67,64
+25444,3,19.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,3pt,34.0,47.0,,,,,,,67,64
+25444,3,19.0,Bertram Derthona Tortona,Paul Eboua,rebound,,0,,,,,,,def,,,67,64
+25444,3,14.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Alessandro Bertini,Toto Forray,67,64
+25444,3,4.0,Bertram Derthona Tortona,Christian Vital,turnover,,0,,,,,,Charles Brown,,,,67,64
+25444,3,1.0,Dolomiti Energia Trentino,Charles Brown,turnover,,0,,,,,,Dante Maddox,,,,67,64
+25444,4,591.0,Dolomiti Energia Trentino,Alessandro Bertini,foul,,0,,,,,,,,,,67,64
+25444,4,591.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jaylin Henderson,Alessandro Bertini,67,64
+25444,4,579.0,Bertram Derthona Tortona,Paul Eboua,shot,missed,0,2pt,83.0,42.0,,,,,,,67,64
+25444,4,579.0,Bertram Derthona Tortona,Dante Maddox,rebound,,0,,,,,,,off,,,67,64
+25444,4,572.0,Bertram Derthona Tortona,Dante Maddox,shot,missed,0,2pt,84.0,53.0,,,,,,,67,64
+25444,4,572.0,Bertram Derthona Tortona,Paul Eboua,rebound,,0,,,,,,,off,,,67,64
+25444,4,556.0,Dolomiti Energia Trentino,Mansour Bayo,foul,,0,,,,,,,,,,67,64
+25444,4,556.0,Bertram Derthona Tortona,Dante Maddox,ft,made,1,,,,,,,,,,67,65
+25444,4,556.0,Bertram Derthona Tortona,Dante Maddox,ft,made,1,,,,,,,,,,67,66
+25444,4,544.0,Bertram Derthona Tortona,Amar Alibegovic,foul,,0,,,,,,,,,,67,66
+25444,4,544.0,Dolomiti Energia Trentino,Charles Brown,ft,made,1,,,,,,,,,,68,66
+25444,4,544.0,Dolomiti Energia Trentino,Charles Brown,ft,missed,0,,,,,,,,,,68,66
+25444,4,544.0,Bertram Derthona Tortona,Paul Eboua,rebound,,0,,,,,,,def,,,68,66
+25444,4,537.0,Bertram Derthona Tortona,Aljami Durham,turnover,,0,,,,,,Cheickh Niang,,,,68,66
+25444,4,531.0,Dolomiti Energia Trentino,Charles Brown,shot,made,2,2pt,6.0,35.0,,,,,,,70,66
+25444,4,510.0,Dolomiti Energia Trentino,Mansour Bayo,foul,,0,,,,,,,,,,70,66
+25444,4,510.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Selom Mawugbe,Mansour Bayo,70,66
+25444,4,502.0,Dolomiti Energia Trentino,Selom Mawugbe,foul,,0,,,,,,,,,,70,66
+25444,4,502.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Mansour Bayo,Selom Mawugbe,70,66
+25444,4,502.0,Bertram Derthona Tortona,Aljami Durham,ft,made,1,,,,,,,,,,70,67
+25444,4,502.0,Bertram Derthona Tortona,Aljami Durham,ft,made,1,,,,,,,,,,70,68
+25444,4,495.0,Bertram Derthona Tortona,Amar Alibegovic,foul,,0,,,,,,,,,,70,68
+25444,4,488.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,missed,0,3pt,5.0,5.0,,,,,,,70,68
+25444,4,488.0,Dolomiti Energia Trentino,Cheickh Niang,rebound,,0,,,,,,,off,,,70,68
+25444,4,483.0,Dolomiti Energia Trentino,Cheickh Niang,shot,made,2,2pt,6.0,51.0,,,,,,,72,68
+25444,4,467.0,Bertram Derthona Tortona,Christian Vital,shot,missed,0,3pt,68.0,59.0,,,,,,,72,68
+25444,4,467.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,def,,,72,68
+25444,4,459.0,Dolomiti Energia Trentino,Charles Brown,shot,made,2,2pt,8.0,52.0,Jaylin Henderson,,,,,,74,68
+25444,4,459.0,Bertram Derthona Tortona,,timeout,,0,,,,,,,,,,74,68
+25444,4,459.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Prentiss Hubb,Christian Vital,74,68
+25444,4,436.0,Bertram Derthona Tortona,Prentiss Hubb,shot,made,3,3pt,66.0,55.0,,,,,,,74,71
+25444,4,410.0,Dolomiti Energia Trentino,Jaylin Henderson,shot,missed,0,3pt,11.0,97.0,,,,,,,74,71
+25444,4,410.0,Dolomiti Energia Trentino,Isaiah Bigelow,rebound,,0,,,,,,,off,,,74,71
+25444,4,405.0,Dolomiti Energia Trentino,Isaiah Bigelow,shot,made,2,2pt,7.0,44.0,,,,,,,76,71
+25444,4,386.0,Bertram Derthona Tortona,Paul Eboua,shot,missed,0,2pt,85.0,61.0,,Mansour Bayo,,,,,76,71
+25444,4,386.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,def,,,76,71
+25444,4,380.0,Bertram Derthona Tortona,Aljami Durham,foul,,0,,,,,,,,,,76,71
+25444,4,380.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Jordan Bayehe,Isaiah Bigelow,76,71
+25444,4,380.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Justin Gorham,Isaiah Bigelow,76,71
+25444,4,380.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Dominik Olejniczak,Isaiah Bigelow,76,71
+25444,4,370.0,Dolomiti Energia Trentino,Mansour Bayo,shot,made,2,2pt,7.0,50.0,Charles Brown,,,,,,78,71
+25444,4,370.0,Bertram Derthona Tortona,Dante Maddox,foul,,0,,,,,,,,,,78,71
+25444,4,370.0,Dolomiti Energia Trentino,Mansour Bayo,ft,missed,0,,,,,,,,,,78,71
+25444,4,370.0,Bertram Derthona Tortona,Prentiss Hubb,rebound,,0,,,,,,,def,,,78,71
+25444,4,352.0,Bertram Derthona Tortona,Justin Gorham,shot,missed,0,3pt,72.0,25.0,,,,,,,78,71
+25444,4,352.0,Dolomiti Energia Trentino,Mansour Bayo,rebound,,0,,,,,,,def,,,78,71
+25444,4,333.0,Dolomiti Energia Trentino,Mansour Bayo,shot,made,2,2pt,8.0,55.0,Charles Brown,,,,,,80,71
+25444,4,330.0,Dolomiti Energia Trentino,Cheickh Niang,foul,,0,,,,,,,,,,80,71
+25444,4,330.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Alessandro Bertini,Amar Alibegovic,80,71
+25444,4,330.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Christian Vital,,80,71
+25444,4,330.0,Bertram Derthona Tortona,Dante Maddox,ft,made,1,,,,,,,,,,80,72
+25444,4,330.0,Bertram Derthona Tortona,Dante Maddox,ft,missed,0,,,,,,,,,,80,72
+25444,4,330.0,Dolomiti Energia Trentino,Cheickh Niang,rebound,,0,,,,,,,def,,,80,72
+25444,4,318.0,Dolomiti Energia Trentino,Cheickh Niang,shot,made,2,2pt,10.0,60.0,,,,,,,82,72
+25444,4,306.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,72.0,77.0,,,,,,,82,72
+25444,4,306.0,Bertram Derthona Tortona,Dante Maddox,rebound,,0,,,,,,,off,,,82,72
+25444,4,296.0,Bertram Derthona Tortona,Dante Maddox,shot,missed,0,3pt,70.0,73.0,,,,,,,82,72
+25444,4,296.0,Dolomiti Energia Trentino,Alessandro Bertini,rebound,,0,,,,,,,def,,,82,72
+25444,4,280.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,missed,0,2pt,18.0,56.0,,,,,,,82,72
+25444,4,280.0,Bertram Derthona Tortona,Christian Vital,rebound,,0,,,,,,,def,,,82,72
+25444,4,269.0,Bertram Derthona Tortona,Dante Maddox,shot,missed,0,3pt,66.0,61.0,,,,,,,82,72
+25444,4,269.0,Dolomiti Energia Trentino,Mansour Bayo,rebound,,0,,,,,,,def,,,82,72
+25444,4,256.0,Bertram Derthona Tortona,Dominik Olejniczak,foul,,0,,,,,,,,,,82,72
+25444,4,256.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Quincy Olivari,Dante Maddox,82,72
+25444,4,256.0,Bertram Derthona Tortona,,sub,,0,,,,,,,,Giordano Bortolani,,82,72
+25444,4,256.0,Dolomiti Energia Trentino,Charles Brown,ft,made,1,,,,,,,,,,83,72
+25444,4,256.0,Dolomiti Energia Trentino,Charles Brown,ft,made,1,,,,,,,,,,84,72
+25444,4,239.0,Bertram Derthona Tortona,Justin Gorham,shot,made,2,2pt,87.0,51.0,,,,,,,84,74
+25444,4,224.0,Dolomiti Energia Trentino,Charles Brown,turnover,,0,,,,,,Christian Vital,,,,84,74
+25444,4,220.0,Bertram Derthona Tortona,Prentiss Hubb,shot,made,2,2pt,91.0,55.0,Christian Vital,,,,,,84,76
+25444,4,220.0,Dolomiti Energia Trentino,,timeout,,0,,,,,,,,,,84,76
+25444,4,217.0,Bertram Derthona Tortona,Christian Vital,foul,,0,,,,,,,,,,84,76
+25444,4,215.0,Dolomiti Energia Trentino,Quincy Olivari,ft,missed,0,,,,,,,,,,84,76
+25444,4,215.0,Dolomiti Energia Trentino,Quincy Olivari,ft,made,1,,,,,,,,,,85,76
+25444,4,200.0,Bertram Derthona Tortona,Justin Gorham,shot,missed,0,2pt,84.0,54.0,,,,,,,85,76
+25444,4,200.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,off,,,85,76
+25444,4,194.0,Bertram Derthona Tortona,Prentiss Hubb,shot,missed,0,3pt,68.0,70.0,,,,,,,85,76
+25444,4,194.0,Dolomiti Energia Trentino,,rebound,,0,,,,,,,def,,,85,76
+25444,4,194.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Selom Mawugbe,Alessandro Bertini,85,76
+25444,4,179.0,Dolomiti Energia Trentino,Cheickh Niang,shot,missed,0,3pt,33.0,41.0,,,,,,,85,76
+25444,4,179.0,Bertram Derthona Tortona,Giordano Bortolani,rebound,,0,,,,,,,def,,,85,76
+25444,4,162.0,Bertram Derthona Tortona,Giordano Bortolani,shot,made,2,2pt,88.0,53.0,Prentiss Hubb,,,,,,85,78
+25444,4,141.0,Dolomiti Energia Trentino,Quincy Olivari,shot,missed,0,3pt,30.0,75.0,,,,,,,85,78
+25444,4,141.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,def,,,85,78
+25444,4,128.0,Bertram Derthona Tortona,Christian Vital,shot,made,3,3pt,74.0,84.0,Prentiss Hubb,,,,,,85,81
+25444,4,104.0,Dolomiti Energia Trentino,Jordan Bayehe,shot,missed,0,3pt,6.0,4.0,,,,,,,85,81
+25444,4,104.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,off,,,85,81
+25444,4,100.0,Bertram Derthona Tortona,Prentiss Hubb,foul,,0,,,,,,,,,,85,81
+25444,4,100.0,Dolomiti Energia Trentino,Quincy Olivari,ft,made,1,,,,,,,,,,86,81
+25444,4,100.0,Dolomiti Energia Trentino,Quincy Olivari,ft,made,1,,,,,,,,,,87,81
+25444,4,97.0,Bertram Derthona Tortona,,timeout,,0,,,,,,,,,,87,81
+25444,4,97.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Alessandro Bertini,Quincy Olivari,87,81
+25444,4,91.0,Bertram Derthona Tortona,Giordano Bortolani,shot,missed,0,3pt,68.0,79.0,,,,,,,87,81
+25444,4,91.0,Dolomiti Energia Trentino,Alessandro Bertini,rebound,,0,,,,,,,def,,,87,81
+25444,4,75.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,3pt,29.0,27.0,,,,,,,87,81
+25444,4,75.0,Bertram Derthona Tortona,Prentiss Hubb,rebound,,0,,,,,,,def,,,87,81
+25444,4,57.0,Bertram Derthona Tortona,Justin Gorham,shot,made,2,2pt,92.0,45.0,,,,,,,87,83
+25444,4,57.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Quincy Olivari,Alessandro Bertini,87,83
+25444,4,32.0,Dolomiti Energia Trentino,Charles Brown,shot,missed,0,2pt,20.0,62.0,,,,,,,87,83
+25444,4,32.0,Bertram Derthona Tortona,Dominik Olejniczak,rebound,,0,,,,,,,def,,,87,83
+25444,4,17.0,Bertram Derthona Tortona,Prentiss Hubb,shot,made,3,3pt,70.0,75.0,,,,,,,87,86
+25444,4,16.0,Dolomiti Energia Trentino,,timeout,,0,,,,,,,,,,87,86
+25444,4,16.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Alessandro Bertini,Selom Mawugbe,87,86
+25444,4,16.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Isaiah Bigelow,,87,86
+25444,4,14.0,Bertram Derthona Tortona,Justin Gorham,foul,,0,,,,,,,,,,87,86
+25444,4,14.0,Dolomiti Energia Trentino,Charles Brown,ft,made,1,,,,,,,,,,88,86
+25444,4,14.0,Dolomiti Energia Trentino,Charles Brown,ft,made,1,,,,,,,,,,89,86
+25444,4,14.0,Bertram Derthona Tortona,,timeout,,0,,,,,,,,,,89,86
+25444,4,14.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Cheickh Niang,Isaiah Bigelow,89,86
+25444,4,14.0,Dolomiti Energia Trentino,,sub,,0,,,,,,,,Selom Mawugbe,,89,86
+25444,4,7.0,Bertram Derthona Tortona,Christian Vital,shot,missed,0,3pt,74.0,18.0,,,,,,,89,86
+25444,4,7.0,Dolomiti Energia Trentino,Selom Mawugbe,rebound,,0,,,,,,,def,,,89,86
+25446,1,587.0,Longobardi Scafati Basket,Bruno Mascolo,shot,made,2,2pt,89.0,78.0,,,,,,,2,0
+25446,1,574.0,Longobardi Scafati Basket,Jerrell Bellamy,foul,,0,,,,,,,,,,2,0
+25446,1,564.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,2,2pt,8.0,76.0,Glynn Watson,,,,,,2,2
+25446,1,549.0,Longobardi Scafati Basket,Mezie Offurum,shot,missed,0,3pt,80.0,95.0,,,,,,,2,2
+25446,1,549.0,Umana Reyer Venezia,Leonardo Candi,rebound,,0,,,,,,,def,,,2,2
+25446,1,535.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,2,2pt,5.0,82.0,,,,,,,2,4
+25446,1,522.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,made,2,2pt,90.0,54.0,Charlie Edward Moore,,,,,,4,4
+25446,1,500.0,Umana Reyer Venezia,Kyle Wiltjer,shot,missed,0,3pt,3.0,97.0,,,,,,,4,4
+25446,1,500.0,Longobardi Scafati Basket,Mezie Offurum,rebound,,0,,,,,,,def,,,4,4
+25446,1,490.0,Umana Reyer Venezia,Jordan Parks,foul,,0,,,,,,,,,,6,4
+25446,1,491.0,Longobardi Scafati Basket,Mezie Offurum,ft,made,1,,,,,,,,,,5,4
+25446,1,491.0,Longobardi Scafati Basket,Mezie Offurum,ft,made,1,,,,,,,,,,6,4
+25446,1,464.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,2pt,20.0,76.0,,,,,,,6,4
+25446,1,464.0,Longobardi Scafati Basket,Jerrell Bellamy,rebound,,0,,,,,,,def,,,6,4
+25446,1,456.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,6,4
+25446,1,456.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,7,4
+25446,1,456.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,8,4
+25446,1,440.0,Umana Reyer Venezia,Kyle Wiltjer,shot,missed,0,2pt,10.0,84.0,,,,,,,8,4
+25446,1,440.0,Longobardi Scafati Basket,Jerrell Bellamy,rebound,,0,,,,,,,def,,,8,4
+25446,1,434.0,Longobardi Scafati Basket,Bruno Mascolo,shot,made,2,2pt,95.0,58.0,,,,,,,10,4
+25446,1,427.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,3pt,68.0,85.0,,,,,,,10,4
+25446,1,421.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,missed,0,2pt,91.0,43.0,,,,,,,10,4
+25446,1,411.0,Umana Reyer Venezia,Kyle Wiltjer,shot,missed,0,3pt,30.0,77.0,,,,,,,10,4
+25446,1,411.0,Longobardi Scafati Basket,Mezie Offurum,rebound,,0,,,,,,,def,,,10,4
+25446,1,402.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,made,2,2pt,79.0,71.0,,,,,,,12,4
+25446,1,402.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,12,4
+25446,1,388.0,Umana Reyer Venezia,Leonardo Candi,shot,made,2,2pt,13.0,71.0,,,,,,,12,6
+25446,1,366.0,Longobardi Scafati Basket,Bruno Mascolo,shot,made,2,2pt,89.0,27.0,,,,,,,14,6
+25446,1,355.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,3pt,32.0,68.0,,,,,,,14,6
+25446,1,355.0,Longobardi Scafati Basket,Mezie Offurum,rebound,,0,,,,,,,def,,,14,6
+25446,1,346.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,made,2,2pt,96.0,49.0,Charlie Edward Moore,,,,,,16,6
+25446,1,332.0,Umana Reyer Venezia,Amedeo Tessitori,shot,missed,0,2pt,7.0,52.0,,Jerrell Bellamy,,,,,16,6
+25446,1,324.0,Longobardi Scafati Basket,Mezie Offurum,shot,made,2,2pt,93.0,43.0,,,,,,,18,6
+25446,1,316.0,Umana Reyer Venezia,Glynn Watson,shot,made,2,2pt,4.0,42.0,Amedeo Tessitori,,,,,,20,8
+25446,1,316.0,Longobardi Scafati Basket,Bruno Mascolo,foul,,0,,,,,,,,,,20,8
+25446,1,316.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mehdy Ngouama,Bruno Mascolo,20,8
+25446,1,320.0,Longobardi Scafati Basket,Mezie Offurum,shot,made,2,2pt,79.0,66.0,,,,,,,20,6
+25446,1,306.0,Umana Reyer Venezia,Jordan Parks,shot,missed,0,3pt,4.0,5.0,,,,,,,20,8
+25446,1,306.0,Longobardi Scafati Basket,Mehdy Ngouama,rebound,,0,,,,,,,def,,,20,8
+25446,1,298.0,Longobardi Scafati Basket,Mezie Offurum,shot,made,2,2pt,93.0,50.0,,,,,,,22,8
+25446,1,287.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,7.0,59.0,,,,,,,22,10
+25446,1,271.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,made,2,2pt,81.0,30.0,,,,,,,24,10
+25446,1,258.0,Longobardi Scafati Basket,Mehdy Ngouama,foul,,0,,,,,,,,,,24,10
+25446,1,239.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Alessandro Lever,Kyle Wiltjer,24,10
+25446,1,239.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Ky Bowman,,24,10
+25446,1,239.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Giovanni De Nicolao,,24,10
+25446,1,239.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Louis Olinde,,24,10
+25446,1,227.0,Longobardi Scafati Basket,Alessandro Lever,foul,,0,,,,,,,,,,24,10
+25446,1,227.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,24,11
+25446,1,219.0,Umana Reyer Venezia,Jordan Parks,shot,made,3,3pt,5.0,98.0,Ky Bowman,,,,,,24,14
+25446,1,209.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Rodney Mcgruder,Mezie Offurum,24,14
+25446,1,205.0,Longobardi Scafati Basket,Brandon Johnson,shot,missed,0,3pt,71.0,25.0,,,,,,,24,14
+25446,1,205.0,Umana Reyer Venezia,Ky Bowman,rebound,,0,,,,,,,def,,,24,14
+25446,1,191.0,Umana Reyer Venezia,Amedeo Tessitori,shot,missed,0,2pt,9.0,39.0,,,,,,,24,14
+25446,1,191.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,off,,,24,14
+25446,1,185.0,Umana Reyer Venezia,Amedeo Tessitori,shot,missed,0,2pt,12.0,51.0,,,,,,,24,14
+25446,1,185.0,Longobardi Scafati Basket,,rebound,,0,,,,,,,def,,,24,14
+25446,1,180.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mezie Offurum,Charlie Edward Moore,24,14
+25446,1,180.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Bruno Mascolo,Charlie Edward Moore,24,14
+25446,1,180.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Enoch Boakye,Amedeo Tessitori,24,14
+25446,1,180.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Octavio Maretto,Jordan Parks,24,14
+25446,1,164.0,Longobardi Scafati Basket,Rodney Mcgruder,turnover,,0,,,,,,Ky Bowman,,,,24,14
+25446,1,158.0,Umana Reyer Venezia,Enoch Boakye,shot,made,2,2pt,3.0,56.0,Ky Bowman,,,,,,24,16
+25446,1,144.0,Umana Reyer Venezia,Giovanni De Nicolao,foul,,0,,,,,,,,,,24,16
+25446,1,135.0,Longobardi Scafati Basket,Alessandro Lever,shot,missed,0,2pt,92.0,59.0,,,,,,,24,16
+25446,1,135.0,Umana Reyer Venezia,Octavio Maretto,rebound,,0,,,,,,,def,,,24,16
+25446,1,124.0,Umana Reyer Venezia,Louis Olinde,shot,missed,0,3pt,34.0,60.0,,,,,,,24,16
+25446,1,124.0,Umana Reyer Venezia,Giovanni De Nicolao,rebound,,0,,,,,,,off,,,24,16
+25446,1,111.0,Umana Reyer Venezia,Octavio Maretto,shot,missed,0,3pt,23.0,90.0,,,,,,,24,16
+25446,1,111.0,Umana Reyer Venezia,Louis Olinde,rebound,,0,,,,,,,off,,,24,16
+25446,1,106.0,Umana Reyer Venezia,Ky Bowman,shot,made,2,2pt,5.0,54.0,,,,,,,24,18
+25446,1,110.0,Longobardi Scafati Basket,,timeout,,0,,,,,,,,,,24,16
+25446,1,94.0,Longobardi Scafati Basket,Bruno Mascolo,shot,missed,0,2pt,91.0,73.0,,,,,,,24,18
+25446,1,94.0,Umana Reyer Venezia,Ky Bowman,rebound,,0,,,,,,,def,,,24,18
+25446,1,83.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,3pt,33.0,52.0,,,,,,,24,18
+25446,1,83.0,Umana Reyer Venezia,,rebound,,0,,,,,,,off,,,24,18
+25446,1,68.0,Umana Reyer Venezia,Octavio Maretto,shot,missed,0,2pt,9.0,69.0,,,,,,,24,18
+25446,1,57.0,Longobardi Scafati Basket,Mezie Offurum,turnover,,0,,,,,,Octavio Maretto,,,,24,18
+25446,1,48.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,2pt,11.0,59.0,,,,,,,24,18
+25446,1,48.0,Longobardi Scafati Basket,Mezie Offurum,rebound,,0,,,,,,,def,,,24,18
+25446,1,42.0,Longobardi Scafati Basket,Bruno Mascolo,shot,made,2,2pt,94.0,54.0,Rodney Mcgruder,,,,,,26,18
+25446,1,24.0,Umana Reyer Venezia,Louis Olinde,shot,missed,0,2pt,16.0,66.0,,,,,,,26,18
+25446,1,24.0,Longobardi Scafati Basket,Mehdy Ngouama,rebound,,0,,,,,,,def,,,26,18
+25446,1,4.0,Longobardi Scafati Basket,Rodney Mcgruder,shot,made,2,2pt,94.0,65.0,Alessandro Lever,,,,,,28,18
+25446,2,584.0,Umana Reyer Venezia,Octavio Maretto,shot,missed,0,3pt,34.0,40.0,,,,,,,28,18
+25446,2,584.0,Longobardi Scafati Basket,Alessandro Lever,rebound,,0,,,,,,,def,,,28,18
+25446,2,568.0,Longobardi Scafati Basket,Alessandro Lever,shot,missed,0,3pt,75.0,84.0,,,,,,,28,18
+25446,2,568.0,Umana Reyer Venezia,,rebound,,0,,,,,,,def,,,28,18
+25446,2,563.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Jerrell Bellamy,Alessandro Lever,28,18
+25446,2,563.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Brandon Johnson,Alessandro Lever,28,18
+25446,2,563.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Jordan Parks,Alessandro Lever,28,18
+25446,2,560.0,Umana Reyer Venezia,Giovanni De Nicolao,shot,made,2,2pt,15.0,76.0,,,,,,,28,20
+25446,2,560.0,Longobardi Scafati Basket,Rodney Mcgruder,foul,,0,,,,,,,,,,28,20
+25446,2,560.0,Longobardi Scafati Basket,Rodney Mcgruder,turnover,,0,,,,,,,,,,28,20
+25446,2,536.0,Umana Reyer Venezia,Giovanni De Nicolao,turnover,,0,,,,,,Mehdy Ngouama,,,,28,20
+25446,2,518.0,Umana Reyer Venezia,Louis Olinde,foul,,0,,,,,,,,,,28,20
+25446,2,518.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Charlie Edward Moore,Mezie Offurum,28,20
+25446,2,512.0,Umana Reyer Venezia,Giovanni De Nicolao,foul,,0,,,,,,,,,,28,20
+25446,2,502.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,made,2,2pt,89.0,57.0,Mehdy Ngouama,,,,,,30,20
+25446,2,488.0,Umana Reyer Venezia,Giovanni De Nicolao,shot,made,3,3pt,14.0,100.0,Jordan Parks,,,,,,30,23
+25446,2,477.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,missed,0,2pt,88.0,66.0,,,,,,,30,23
+25446,2,477.0,Longobardi Scafati Basket,Jerrell Bellamy,rebound,,0,,,,,,,off,,,30,23
+25446,2,471.0,Longobardi Scafati Basket,Rodney Mcgruder,shot,missed,0,3pt,77.0,91.0,,,,,,,30,23
+25446,2,471.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,def,,,30,23
+25446,2,455.0,Longobardi Scafati Basket,Rodney Mcgruder,foul,,0,,,,,,,,,,30,23
+25446,2,455.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mezie Offurum,Louis Olinde,30,23
+25446,2,455.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Tommaso Laquintana,,30,23
+25446,2,455.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Leonardo Candi,,30,23
+25446,2,455.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sasha Grant,,30,23
+25446,2,455.0,Umana Reyer Venezia,Jordan Parks,ft,made,1,,,,,,,,,,30,24
+25446,2,455.0,Umana Reyer Venezia,Jordan Parks,ft,made,1,,,,,,,,,,30,25
+25446,2,455.0,Umana Reyer Venezia,Jordan Parks,ft,made,1,,,,,,,,,,30,26
+25446,2,444.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,missed,0,2pt,94.0,61.0,,Enoch Boakye,,,,,30,26
+25446,2,444.0,Umana Reyer Venezia,,rebound,,0,,,,,,,def,,,30,26
+25446,2,429.0,Umana Reyer Venezia,Ky Bowman,shot,made,2,2pt,9.0,52.0,,,,,,,30,28
+25446,2,414.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,made,3,3pt,69.0,80.0,Mezie Offurum,,,,,,33,28
+25446,2,396.0,Umana Reyer Venezia,Sasha Grant,shot,made,3,3pt,30.0,82.0,Ky Bowman,,,,,,33,31
+25446,2,385.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,3pt,70.0,76.0,,,,,,,33,31
+25446,2,385.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,def,,,33,31
+25446,2,369.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,2pt,17.0,51.0,,,,,,,33,31
+25446,2,369.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,off,,,33,31
+25446,2,364.0,Umana Reyer Venezia,Enoch Boakye,shot,missed,0,2pt,9.0,57.0,,,,,,,33,31
+25446,2,367.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Bruno Mascolo,Tommaso Laquintana,33,31
+25446,2,357.0,Umana Reyer Venezia,Ky Bowman,shot,made,2,2pt,8.0,22.0,,,,,,,33,33
+25446,2,347.0,Longobardi Scafati Basket,Bruno Mascolo,shot,made,2,2pt,92.0,33.0,,,,,,,35,33
+25446,2,347.0,Umana Reyer Venezia,Sasha Grant,foul,,0,,,,,,,,,,35,33
+25446,2,347.0,Longobardi Scafati Basket,Bruno Mascolo,ft,made,1,,,,,,,,,,36,33
+25446,2,330.0,Umana Reyer Venezia,Jordan Parks,shot,missed,0,3pt,33.0,55.0,,,,,,,36,33
+25446,2,330.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,off,,,36,33
+25446,2,324.0,Umana Reyer Venezia,Enoch Boakye,shot,made,2,2pt,6.0,48.0,,,,,,,36,35
+25446,2,311.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,missed,0,3pt,68.0,35.0,,,,,,,36,35
+25446,2,300.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,2pt,7.0,79.0,,,,,,,36,35
+25446,2,278.0,Longobardi Scafati Basket,Mezie Offurum,shot,missed,0,2pt,85.0,60.0,,,,,,,36,35
+25446,2,278.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,def,,,36,35
+25446,2,260.0,Umana Reyer Venezia,Jordan Parks,shot,made,3,3pt,6.0,5.0,Ky Bowman,,,,,,36,38
+25446,2,260.0,Longobardi Scafati Basket,,timeout,,0,,,,,,,,,,36,38
+25446,2,260.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Amedeo Tessitori,Enoch Boakye,36,38
+25446,2,245.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,2pt,92.0,45.0,,,,,,,36,38
+25446,2,245.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,def,,,36,38
+25446,2,235.0,Umana Reyer Venezia,Sasha Grant,shot,made,3,3pt,22.0,94.0,Leonardo Candi,,,,,,36,41
+25446,2,213.0,Longobardi Scafati Basket,Brandon Johnson,shot,missed,0,2pt,95.0,48.0,,,,,,,36,41
+25446,2,213.0,Umana Reyer Venezia,Jordan Parks,rebound,,0,,,,,,,def,,,36,41
+25446,2,194.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,7.0,71.0,,,,,,,36,43
+25446,2,172.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,made,3,3pt,68.0,70.0,,,,,,,39,43
+25446,2,154.0,Umana Reyer Venezia,Leonardo Candi,shot,made,3,3pt,29.0,25.0,,,,,,,39,46
+25446,2,145.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,41,46
+25446,2,145.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Rodney Mcgruder,Mezie Offurum,41,46
+25446,2,145.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mehdy Ngouama,Mezie Offurum,41,46
+25446,2,145.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,40,46
+25446,2,145.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,41,46
+25446,2,139.0,Longobardi Scafati Basket,Rodney Mcgruder,shot,made,3,3pt,70.0,26.0,Charlie Edward Moore,,,,,,44,46
+25446,2,138.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,44,46
+25446,2,138.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Glynn Watson,Leonardo Candi,44,46
+25446,2,115.0,Umana Reyer Venezia,Ky Bowman,shot,made,2,2pt,4.0,61.0,,,,,,,44,48
+25446,2,92.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,missed,0,3pt,73.0,19.0,,,,,,,44,48
+25446,2,92.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,def,,,44,48
+25446,2,83.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,3pt,31.0,63.0,,,,,,,44,48
+25446,2,83.0,Longobardi Scafati Basket,Charlie Edward Moore,rebound,,0,,,,,,,def,,,44,48
+25446,2,77.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,2pt,92.0,53.0,,,,,,,44,48
+25446,2,77.0,Longobardi Scafati Basket,Rodney Mcgruder,rebound,,0,,,,,,,off,,,44,48
+25446,2,70.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,made,2,2pt,98.0,48.0,,,,,,,46,48
+25446,2,50.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,6.0,55.0,,,,,,,46,50
+25446,2,50.0,Longobardi Scafati Basket,Jerrell Bellamy,foul,,0,,,,,,,,,,46,50
+25446,2,50.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Alessandro Lever,Jerrell Bellamy,46,50
+25446,2,50.0,Umana Reyer Venezia,Amedeo Tessitori,ft,missed,0,,,,,,,,,,46,50
+25446,2,50.0,Longobardi Scafati Basket,Brandon Johnson,rebound,,0,,,,,,,def,,,46,50
+25446,2,37.0,Longobardi Scafati Basket,Charlie Edward Moore,turnover,,0,,,,,,Amedeo Tessitori,,,,46,50
+25446,2,30.0,Umana Reyer Venezia,Sasha Grant,shot,made,2,2pt,7.0,62.0,Glynn Watson,,,,,,46,52
+25446,2,7.0,Longobardi Scafati Basket,Brandon Johnson,turnover,,0,,,,,,Glynn Watson,,,,46,52
+25446,2,0.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,2pt,9.0,44.0,,Alessandro Lever,,,,,46,52
+25446,3,600.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,3pt,23.0,91.0,,,,,,,46,52
+25446,2,0.0,Longobardi Scafati Basket,Alessandro Lever,rebound,,0,,,,,,,def,,,46,52
+25446,3,599.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Jerrell Bellamy,Alessandro Lever,46,52
+25446,3,599.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mezie Offurum,Alessandro Lever,46,52
+25446,3,599.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Bruno Mascolo,Alessandro Lever,46,52
+25446,3,599.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Kyle Wiltjer,Alessandro Lever,46,52
+25446,3,586.0,Longobardi Scafati Basket,Brandon Johnson,shot,missed,0,2pt,7.0,62.0,,,,,,,46,52
+25446,3,586.0,Umana Reyer Venezia,Kyle Wiltjer,rebound,,0,,,,,,,def,,,46,52
+25446,3,571.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,96.0,64.0,,,,,,,46,54
+25446,3,554.0,Longobardi Scafati Basket,Bruno Mascolo,shot,made,3,3pt,31.0,31.0,Mezie Offurum,,,,,,49,54
+25446,3,536.0,Umana Reyer Venezia,Glynn Watson,shot,made,2,2pt,88.0,70.0,,,,,,,49,56
+25446,3,515.0,Longobardi Scafati Basket,Brandon Johnson,shot,made,2,2pt,20.0,39.0,,,,,,,51,56
+25446,3,502.0,Umana Reyer Venezia,Ky Bowman,turnover,,0,,,,,,Mezie Offurum,,,,51,56
+25446,3,495.0,Longobardi Scafati Basket,Mezie Offurum,shot,missed,0,2pt,6.0,54.0,,,,,,,51,56
+25446,3,495.0,Longobardi Scafati Basket,Jerrell Bellamy,rebound,,0,,,,,,,off,,,51,56
+25446,3,490.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,made,2,2pt,8.0,53.0,,,,,,,53,56
+25446,3,475.0,Umana Reyer Venezia,Jordan Parks,turnover,,0,,,,,,Mezie Offurum,,,,53,56
+25446,3,469.0,Longobardi Scafati Basket,Mezie Offurum,shot,missed,0,2pt,4.0,47.0,,,,,,,53,56
+25446,3,469.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,def,,,53,56
+25446,3,464.0,Longobardi Scafati Basket,Bruno Mascolo,foul,,0,,,,,,,,,,53,56
+25446,3,452.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,93.0,55.0,Kyle Wiltjer,,,,,,53,58
+25446,3,442.0,Umana Reyer Venezia,Glynn Watson,foul,,0,,,,,,,,,,53,58
+25446,3,442.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Alessandro Lever,Jerrell Bellamy,53,58
+25446,3,442.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Leonardo Candi,Ky Bowman,53,58
+25446,3,435.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,3pt,31.0,51.0,,,,,,,53,58
+25446,3,435.0,Longobardi Scafati Basket,Alessandro Lever,rebound,,0,,,,,,,off,,,53,58
+25446,3,431.0,Umana Reyer Venezia,Kyle Wiltjer,foul,,0,,,,,,,,,,53,58
+25446,3,418.0,Longobardi Scafati Basket,,turnover,,0,,,,,,,,,,53,58
+25446,3,396.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,94.0,48.0,,,,,,,53,60
+25446,3,378.0,Longobardi Scafati Basket,Bruno Mascolo,shot,made,2,2pt,19.0,36.0,,,,,,,55,60
+25446,3,358.0,Umana Reyer Venezia,Amedeo Tessitori,shot,missed,0,2pt,93.0,42.0,,,,,,,55,60
+25446,3,358.0,Longobardi Scafati Basket,Charlie Edward Moore,rebound,,0,,,,,,,def,,,55,60
+25446,3,352.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,57,60
+25446,3,353.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Giovanni De Nicolao,Glynn Watson,55,60
+25446,3,353.0,Longobardi Scafati Basket,Mezie Offurum,ft,made,1,,,,,,,,,,56,60
+25446,3,353.0,Longobardi Scafati Basket,Mezie Offurum,ft,made,1,,,,,,,,,,57,60
+25446,3,334.0,Umana Reyer Venezia,Kyle Wiltjer,shot,missed,0,2pt,85.0,72.0,,,,,,,57,60
+25446,3,334.0,Longobardi Scafati Basket,Brandon Johnson,rebound,,0,,,,,,,def,,,57,60
+25446,3,323.0,Longobardi Scafati Basket,Brandon Johnson,shot,made,3,3pt,30.0,35.0,Charlie Edward Moore,,,,,,60,60
+25446,3,323.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,60,60
+25446,3,310.0,Longobardi Scafati Basket,Charlie Edward Moore,foul,,0,,,,,,,,,,60,60
+25446,3,302.0,Umana Reyer Venezia,Amedeo Tessitori,turnover,,0,,,,,,Charlie Edward Moore,,,,60,60
+25446,3,288.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,60,60
+25446,3,288.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Enoch Boakye,Amedeo Tessitori,60,60
+25446,3,288.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sasha Grant,,60,60
+25446,3,280.0,Umana Reyer Venezia,Enoch Boakye,foul,,0,,,,,,,,,,61,60
+25446,3,281.0,Longobardi Scafati Basket,Alessandro Lever,ft,missed,0,,,,,,,,,,60,60
+25446,3,281.0,Longobardi Scafati Basket,Alessandro Lever,ft,made,1,,,,,,,,,,61,60
+25446,3,269.0,Longobardi Scafati Basket,Bruno Mascolo,foul,,0,,,,,,,,,,61,60
+25446,3,269.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mehdy Ngouama,Bruno Mascolo,61,60
+25446,3,268.0,Umana Reyer Venezia,Sasha Grant,ft,made,1,,,,,,,,,,61,61
+25446,3,268.0,Umana Reyer Venezia,Sasha Grant,ft,made,1,,,,,,,,,,61,62
+25446,3,245.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,63,62
+25446,3,248.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,62,62
+25446,3,248.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,63,62
+25446,3,240.0,Longobardi Scafati Basket,Mehdy Ngouama,foul,,0,,,,,,,,,,63,62
+25446,3,231.0,Umana Reyer Venezia,Giovanni De Nicolao,shot,made,2,2pt,78.0,70.0,,,,,,,63,64
+25446,3,204.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,missed,0,3pt,25.0,83.0,,,,,,,63,64
+25446,3,204.0,Longobardi Scafati Basket,Brandon Johnson,rebound,,0,,,,,,,off,,,63,64
+25446,3,198.0,Longobardi Scafati Basket,Alessandro Lever,shot,made,2,2pt,2.0,57.0,Brandon Johnson,,,,,,65,64
+25446,3,198.0,Umana Reyer Venezia,Jordan Parks,foul,,0,,,,,,,,,,65,64
+25446,3,198.0,Umana Reyer Venezia,Jordan Parks,turnover,,0,,,,,,,,,,65,64
+25446,3,197.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Ky Bowman,Jordan Parks,65,64
+25446,3,184.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,2pt,12.0,40.0,,,,,,,65,64
+25446,3,169.0,Umana Reyer Venezia,Giovanni De Nicolao,shot,made,2,2pt,92.0,61.0,,,,,,,65,66
+25446,3,160.0,Longobardi Scafati Basket,Mehdy Ngouama,turnover,,0,,,,,,Ky Bowman,,,,65,66
+25446,3,155.0,Longobardi Scafati Basket,Mezie Offurum,foul,,0,,,,,,,,,,65,68
+25446,3,155.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Jerrell Bellamy,Alessandro Lever,65,68
+25446,3,155.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Rodney Mcgruder,Alessandro Lever,65,68
+25446,3,159.0,Umana Reyer Venezia,Ky Bowman,ft,made,1,,,,,,,,,,65,67
+25446,3,159.0,Umana Reyer Venezia,Ky Bowman,ft,made,1,,,,,,,,,,65,68
+25446,3,137.0,Longobardi Scafati Basket,Brandon Johnson,shot,made,3,3pt,32.0,71.0,,,,,,,68,68
+25446,3,121.0,Umana Reyer Venezia,Ky Bowman,turnover,,0,,,,,,,,,,68,68
+25446,3,95.0,Longobardi Scafati Basket,Brandon Johnson,shot,made,2,2pt,9.0,61.0,,,,,,,70,68
+25446,3,86.0,Umana Reyer Venezia,Sasha Grant,shot,made,2,2pt,89.0,57.0,Leonardo Candi,,,,,,70,70
+25446,3,73.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,missed,0,3pt,2.0,5.0,,,,,,,70,70
+25446,3,73.0,Longobardi Scafati Basket,Rodney Mcgruder,rebound,,0,,,,,,,off,,,70,70
+25446,3,68.0,Longobardi Scafati Basket,Rodney Mcgruder,shot,made,2,2pt,3.0,52.0,,,,,,,72,70
+25446,3,50.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,made,2,2pt,8.0,46.0,Charlie Edward Moore,,,,,,75,70
+25446,3,43.0,Umana Reyer Venezia,Enoch Boakye,foul,,0,,,,,,,,,,75,72
+25446,3,43.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mezie Offurum,Jerrell Bellamy,75,72
+25446,3,55.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Jerrell Bellamy,Charlie Edward Moore,72,70
+25446,3,55.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Jordan Parks,Charlie Edward Moore,72,70
+25446,3,55.0,Longobardi Scafati Basket,Mehdy Ngouama,ft,made,1,,,,,,,,,,73,70
+25446,3,47.0,Umana Reyer Venezia,Leonardo Candi,shot,made,2,2pt,97.0,53.0,,,,,,,75,72
+25446,3,25.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,missed,0,2pt,4.0,60.0,,,,,,,75,72
+25446,3,25.0,Umana Reyer Venezia,Jordan Parks,rebound,,0,,,,,,,def,,,75,72
+25446,3,1.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,3pt,84.0,98.0,,,,,,,75,72
+25446,3,1.0,Longobardi Scafati Basket,Jerrell Bellamy,rebound,,0,,,,,,,def,,,75,72
+25446,4,600.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Enoch Boakye,Giovanni De Nicolao,75,72
+25446,4,600.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Glynn Watson,Giovanni De Nicolao,75,72
+25446,4,583.0,Umana Reyer Venezia,Glynn Watson,shot,made,3,3pt,71.0,79.0,Ky Bowman,,,,,,75,75
+25446,4,567.0,Longobardi Scafati Basket,Jerrell Bellamy,shot,made,2,2pt,5.0,61.0,,,,,,,77,75
+25446,4,547.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,3pt,71.0,24.0,,,,,,,77,75
+25446,4,547.0,Longobardi Scafati Basket,Mezie Offurum,rebound,,0,,,,,,,def,,,77,75
+25446,4,531.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,missed,0,2pt,5.0,52.0,,,,,,,77,75
+25446,4,531.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,def,,,77,75
+25446,4,505.0,Umana Reyer Venezia,Leonardo Candi,shot,made,3,3pt,73.0,17.0,Enoch Boakye,,,,,,77,78
+25446,4,486.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,made,3,3pt,27.0,84.0,Brandon Johnson,,,,,,80,78
+25446,4,465.0,Umana Reyer Venezia,Ky Bowman,shot,made,3,3pt,71.0,86.0,,,,,,,80,81
+25446,4,447.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,made,2,2pt,22.0,38.0,,,,,,,82,81
+25446,4,440.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,2pt,95.0,44.0,,,,,,,82,81
+25446,4,440.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,off,,,82,81
+25446,4,434.0,Umana Reyer Venezia,,turnover,,0,,,,,,,,,,82,81
+25446,4,434.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Bruno Mascolo,Brandon Johnson,82,81
+25446,4,426.0,Longobardi Scafati Basket,Bruno Mascolo,shot,missed,0,2pt,2.0,45.0,,Enoch Boakye,,,,,82,81
+25446,4,426.0,Umana Reyer Venezia,,rebound,,0,,,,,,,def,,,82,81
+25446,4,416.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,3pt,70.0,69.0,,,,,,,82,81
+25446,4,416.0,Longobardi Scafati Basket,Rodney Mcgruder,rebound,,0,,,,,,,def,,,82,81
+25446,4,404.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,missed,0,2pt,6.0,37.0,,,,,,,82,81
+25446,4,404.0,Umana Reyer Venezia,Glynn Watson,rebound,,0,,,,,,,def,,,82,81
+25446,4,392.0,Longobardi Scafati Basket,Mehdy Ngouama,foul,,0,,,,,,,,,,82,81
+25446,4,392.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Alessandro Lever,Jerrell Bellamy,82,81
+25446,4,392.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Charlie Edward Moore,Leonardo Candi,82,81
+25446,4,392.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Giovanni De Nicolao,,82,81
+25446,4,379.0,Umana Reyer Venezia,Jordan Parks,shot,made,2,2pt,91.0,28.0,,,,,,,82,83
+25446,4,361.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,made,2,2pt,21.0,50.0,,,,,,,84,83
+25446,4,344.0,Umana Reyer Venezia,Glynn Watson,shot,made,2,2pt,95.0,51.0,,,,,,,84,85
+25446,4,317.0,Longobardi Scafati Basket,Bruno Mascolo,shot,missed,0,2pt,21.0,44.0,,,,,,,84,85
+25446,4,317.0,Umana Reyer Venezia,Jordan Parks,rebound,,0,,,,,,,def,,,84,85
+25446,4,287.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Amedeo Tessitori,Enoch Boakye,84,85
+25446,4,293.0,Umana Reyer Venezia,Enoch Boakye,shot,missed,0,2pt,94.0,56.0,,,,,,,84,85
+25446,4,277.0,Longobardi Scafati Basket,Alessandro Lever,shot,missed,0,3pt,29.0,23.0,,,,,,,84,85
+25446,4,277.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,def,,,84,85
+25446,4,269.0,Longobardi Scafati Basket,Alessandro Lever,foul,,0,,,,,,,,,,84,85
+25446,4,269.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Jerrell Bellamy,Alessandro Lever,84,85
+25446,4,269.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mehdy Ngouama,Alessandro Lever,84,85
+25446,4,254.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,3pt,69.0,40.0,,,,,,,84,85
+25446,4,254.0,Longobardi Scafati Basket,Mezie Offurum,rebound,,0,,,,,,,def,,,84,85
+25446,4,231.0,Longobardi Scafati Basket,Mezie Offurum,shot,missed,0,2pt,5.0,29.0,,,,,,,84,85
+25446,4,231.0,Umana Reyer Venezia,Giovanni De Nicolao,rebound,,0,,,,,,,def,,,84,85
+25446,4,226.0,Longobardi Scafati Basket,Mezie Offurum,foul,,0,,,,,,,,,,84,85
+25446,4,225.0,Longobardi Scafati Basket,Jerrell Bellamy,foul,,0,,,,,,,,,,84,85
+25446,4,214.0,Umana Reyer Venezia,Jordan Parks,shot,missed,0,2pt,88.0,23.0,,,,,,,84,85
+25446,4,214.0,Longobardi Scafati Basket,Charlie Edward Moore,rebound,,0,,,,,,,def,,,84,85
+25446,4,205.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,missed,0,3pt,35.0,49.0,,,,,,,84,85
+25446,4,201.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,84,85
+25446,4,200.0,Longobardi Scafati Basket,Charlie Edward Moore,shot,made,2,2pt,7.0,58.0,,,,,,,86,85
+25446,4,200.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,86,85
+25446,4,200.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Leonardo Candi,Giovanni De Nicolao,86,85
+25446,4,184.0,Umana Reyer Venezia,Amedeo Tessitori,turnover,,0,,,,,,Bruno Mascolo,,,,86,85
+25446,4,177.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,88,85
+25446,4,182.0,Longobardi Scafati Basket,Mehdy Ngouama,ft,made,1,,,,,,,,,,87,85
+25446,4,182.0,Longobardi Scafati Basket,Mehdy Ngouama,ft,made,1,,,,,,,,,,88,85
+25446,4,175.0,Longobardi Scafati Basket,Mehdy Ngouama,foul,,0,,,,,,,,,,88,85
+25446,4,173.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,88,86
+25446,4,173.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,88,87
+25446,4,152.0,Longobardi Scafati Basket,Mehdy Ngouama,shot,missed,0,3pt,31.0,73.0,,,,,,,88,87
+25446,4,152.0,Umana Reyer Venezia,Leonardo Candi,rebound,,0,,,,,,,def,,,88,87
+25446,4,143.0,Umana Reyer Venezia,Glynn Watson,shot,made,2,2pt,91.0,45.0,,,,,,,88,89
+25446,4,137.0,Umana Reyer Venezia,Ky Bowman,foul,,0,,,,,,,,,,88,89
+25446,4,139.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Brandon Johnson,Mehdy Ngouama,88,89
+25446,4,139.0,Longobardi Scafati Basket,,timeout,,0,,,,,,,,,,88,89
+25446,4,125.0,Longobardi Scafati Basket,Mezie Offurum,shot,missed,0,3pt,34.0,52.0,,,,,,,88,89
+25446,4,125.0,Umana Reyer Venezia,Leonardo Candi,rebound,,0,,,,,,,def,,,88,89
+25446,4,105.0,Umana Reyer Venezia,Ky Bowman,shot,made,3,3pt,75.0,91.0,Amedeo Tessitori,,,,,,88,92
+25446,4,94.0,Longobardi Scafati Basket,Bruno Mascolo,shot,missed,0,3pt,27.0,15.0,,,,,,,88,92
+25446,4,94.0,Longobardi Scafati Basket,Brandon Johnson,rebound,,0,,,,,,,off,,,88,92
+25446,4,88.0,Umana Reyer Venezia,Jordan Parks,foul,,0,,,,,,,,,,88,92
+25446,4,88.0,Longobardi Scafati Basket,Charlie Edward Moore,turnover,,0,,,,,,Ky Bowman,,,,88,92
+25446,4,88.0,Longobardi Scafati Basket,Jerrell Bellamy,foul,,0,,,,,,,,,,88,92
+25446,4,88.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Mehdy Ngouama,Jerrell Bellamy,88,92
+25446,4,88.0,Umana Reyer Venezia,Ky Bowman,ft,made,1,,,,,,,,,,88,93
+25446,4,88.0,Umana Reyer Venezia,Ky Bowman,ft,made,1,,,,,,,,,,88,94
+25446,4,83.0,Longobardi Scafati Basket,Mezie Offurum,shot,made,2,2pt,10.0,51.0,Charlie Edward Moore,,,,,,90,94
+25446,4,83.0,Umana Reyer Venezia,Jordan Parks,foul,,0,,,,,,,,,,90,94
+25446,4,83.0,Umana Reyer Venezia,Jordan Parks,turnover,,0,,,,,,,,,,90,94
+25446,4,54.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Giovanni De Nicolao,Glynn Watson,90,94
+25446,4,45.0,Umana Reyer Venezia,Giovanni De Nicolao,foul,,0,,,,,,,,,,90,94
+25446,4,45.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,91,94
+25446,4,45.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,92,94
+25446,4,22.0,Umana Reyer Venezia,Leonardo Candi,turnover,,0,,,,,,Mehdy Ngouama,,,,92,94
+25446,4,18.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Glynn Watson,Giovanni De Nicolao,92,94
+25446,4,18.0,Umana Reyer Venezia,Glynn Watson,foul,,0,,,,,,,,,,92,94
+25446,4,18.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,93,94
+25446,4,18.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,94,94
+25446,4,18.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,made,1,,,,,,,,,,95,94
+25446,4,18.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,95,94
+25446,4,7.0,Longobardi Scafati Basket,Mehdy Ngouama,foul,,0,,,,,,,,,,95,94
+25446,4,6.0,Longobardi Scafati Basket,,sub,,0,,,,,,,,Rodney Mcgruder,Mehdy Ngouama,95,94
+25446,4,6.0,Umana Reyer Venezia,Glynn Watson,ft,missed,0,,,,,,,,,,95,94
+25446,4,6.0,Umana Reyer Venezia,Glynn Watson,ft,missed,0,,,,,,,,,,95,94
+25446,4,6.0,Longobardi Scafati Basket,Brandon Johnson,rebound,,0,,,,,,,def,,,95,94
+25446,4,3.0,Umana Reyer Venezia,Ky Bowman,foul,,0,,,,,,,,,,95,94
+25446,4,3.0,Longobardi Scafati Basket,Brandon Johnson,ft,made,1,,,,,,,,,,96,94
+25446,4,3.0,Longobardi Scafati Basket,Brandon Johnson,ft,made,1,,,,,,,,,,97,94
+25446,4,0.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,3pt,55.0,53.0,,,,,,,97,94
 25600,1,574.0,Armani Olimpia Milano,Jason Burnell,shot,made,2,2pt,95.0,14.0,,,,,,,2,0
 25600,1,562.0,Armani Olimpia Milano,Moses Wright,foul,,0,,,,,,,,,,2,0
 25600,1,552.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,2pt,17.0,57.0,,,,,,,2,0

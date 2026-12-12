@@ -1623,6 +1623,86 @@ game_id,team,player,starter,min,pts,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,ast,to
 25434,Virtus Costa Bologna,Francesco Ferrari,0,11.0,3,0,1,1,3,0,0,1,2,1,0,0,0,1,0,0,-5.0
 25434,Virtus Costa Bologna,Mouhamet Rassoul Diouf,1,26.0,2,1,5,0,0,0,0,3,5,1,3,0,3,3,0,0,20.0
 25434,Virtus Costa Bologna,Abass Awudu Abass,1,19.0,13,5,5,1,4,0,1,2,1,1,1,3,0,3,2,0,24.0
+25441,BC Roma,Niccolò Mannion,1,28.0,15,4,9,2,7,1,1,0,3,6,3,1,0,2,3,0,-10.0
+25441,BC Roma,Paul Watson,1,23.0,7,2,4,1,5,0,0,0,1,0,1,0,0,5,1,0,-3.0
+25441,BC Roma,Corey Davis,0,26.0,0,0,0,0,2,0,0,0,1,3,1,1,0,1,1,0,-3.0
+25441,BC Roma,Giovanni Emejuru,0,2.0,0,0,0,0,0,0,0,0,0,0,2,0,0,3,0,0,2.0
+25441,BC Roma,Erik Stevenson,0,25.0,7,2,3,1,6,0,1,0,6,0,2,0,1,3,1,0,-16.0
+25441,BC Roma,Arturs Strautins,1,17.0,9,2,3,1,4,2,2,0,3,2,0,0,0,2,1,0,1.0
+25441,BC Roma,Giannis Odzebe,0,3.0,3,0,1,1,1,0,0,1,0,0,0,0,0,0,1,0,2.0
+25441,BC Roma,Marko Simonovic,0,22.0,7,3,7,0,1,1,2,4,1,2,2,0,0,4,5,1,-7.0
+25441,BC Roma,Myles Cale,1,27.0,6,3,5,0,4,0,0,3,4,0,0,2,0,3,1,1,-7.0
+25441,BC Roma,Kelly Olynyk,1,27.0,15,2,3,1,2,8,12,1,3,4,0,0,0,4,10,0,-9.0
+25441,Napoli Basketball,Marco Spissu,0,28.0,9,3,3,1,5,0,0,0,2,8,1,0,0,2,1,0,13.0
+25441,Napoli Basketball,Zac Seljaas,1,13.0,0,0,0,0,5,0,0,0,2,1,2,0,0,3,2,0,-8.0
+25441,Napoli Basketball,Jeff Dowtin,1,36.0,19,3,5,3,9,4,4,0,1,2,3,0,0,0,2,0,11.0
+25441,Napoli Basketball,Leonardo Faggian,1,18.0,3,0,2,0,2,3,7,0,3,2,1,2,1,3,4,1,9.0
+25441,Napoli Basketball,Assane Sankare,0,8.0,2,1,1,0,2,0,0,0,2,0,0,0,0,3,0,0,-3.0
+25441,Napoli Basketball,Andrej Jakimovski,0,29.0,21,2,5,3,8,8,8,2,10,2,1,1,0,1,7,0,18.0
+25441,Napoli Basketball,Kaleb Tarczewski,0,20.0,6,3,5,0,0,0,0,6,3,2,2,1,1,4,4,0,17.0
+25441,Napoli Basketball,Guglielmo Caruso,0,11.0,4,1,1,0,0,2,2,2,2,0,0,0,0,2,2,0,-1.0
+25441,Napoli Basketball,Leonardo Totè,1,10.0,5,1,2,0,0,3,3,1,1,0,3,0,0,5,4,0,-6.0
+25441,Napoli Basketball,Jahmi'Us Ramsey,1,27.0,10,3,7,1,3,1,1,1,4,1,1,1,0,2,1,0,0.0
+25442,Tezenis Verona,Federico Poser,0,12.0,2,1,1,0,0,0,0,0,1,0,1,0,0,2,0,0,6.0
+25442,Tezenis Verona,C.J. Massinburg,0,18.0,8,1,1,0,3,6,8,0,3,4,0,1,0,1,7,0,5.0
+25442,Tezenis Verona,Mike Tobey,1,24.0,10,5,7,0,1,0,0,2,5,3,2,1,0,3,1,0,-1.0
+25442,Tezenis Verona,Andrea Loro,1,25.0,6,1,1,1,2,1,3,3,7,1,0,0,0,2,1,0,4.0
+25442,Tezenis Verona,Andrew Andrews,1,22.0,3,1,4,0,0,1,2,0,1,2,0,0,0,3,4,0,6.0
+25442,Tezenis Verona,Lorenzo Ambrosin,1,24.0,7,2,2,1,6,0,0,0,1,1,0,1,0,3,0,0,12.0
+25442,Tezenis Verona,Federico Zampini,0,29.0,11,3,3,1,3,2,2,0,1,4,2,2,0,2,5,0,-6.0
+25442,Tezenis Verona,Rj Melendez,0,32.0,32,8,10,4,6,4,6,2,3,2,2,1,1,2,5,0,10.0
+25442,Tezenis Verona,Milan Barbitch,0,3.0,0,0,2,0,0,0,0,1,1,0,0,0,0,0,0,0,-6.0
+25442,Tezenis Verona,Jermaine Samuels,1,11.0,2,1,4,0,2,0,0,1,0,0,2,0,0,3,0,0,-5.0
+25442,Acqua S.Bernardo Cantù,Savion Flagg,1,27.0,3,0,1,1,3,0,0,0,1,2,1,1,0,2,3,0,1.0
+25442,Acqua S.Bernardo Cantù,Kendal Coleman,1,25.0,11,4,5,0,0,3,4,2,2,0,1,0,0,4,3,0,6.0
+25442,Acqua S.Bernardo Cantù,Riccardo Moraschini,0,15.0,2,0,0,0,5,2,2,2,3,2,0,0,0,1,1,0,-5.0
+25442,Acqua S.Bernardo Cantù,Matteo Parravicini,0,11.0,3,0,0,1,1,0,0,0,1,2,1,0,0,1,1,0,-10.0
+25442,Acqua S.Bernardo Cantù,Mike Smith,1,27.0,18,5,9,1,4,5,5,0,4,2,2,1,0,4,5,0,13.0
+25442,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,25.0,13,2,2,3,6,0,0,1,2,0,2,0,0,2,0,1,-10.0
+25442,Acqua S.Bernardo Cantù,Davide Moretti,0,8.0,0,0,2,0,0,0,2,1,0,2,1,1,0,2,2,0,-10.0
+25442,Acqua S.Bernardo Cantù,Liam Udom,1,11.0,0,0,1,0,1,0,0,0,1,0,0,0,0,4,0,0,2.0
+25442,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,24.0,11,4,5,1,6,0,1,1,6,1,2,0,0,1,5,0,0.0
+25442,Acqua S.Bernardo Cantù,Erick Green,0,27.0,15,6,8,1,4,0,0,0,0,2,2,1,0,2,1,0,-12.0
+25444,Dolomiti Energia Trentino,Charles Brown,1,35.0,22,6,11,1,7,7,8,2,6,4,4,1,1,1,5,1,8.0
+25444,Dolomiti Energia Trentino,Alessandro Bertini,1,14.0,3,0,0,1,2,0,0,0,3,0,0,0,0,4,0,0,6.0
+25444,Dolomiti Energia Trentino,Cheickh Niang,1,28.0,10,3,6,1,3,1,1,1,4,1,1,2,1,3,2,0,0.0
+25444,Dolomiti Energia Trentino,Quincy Olivari,1,26.0,14,0,1,3,5,5,6,1,3,3,0,1,0,4,4,0,-4.0
+25444,Dolomiti Energia Trentino,Toto Forray,0,8.0,2,1,2,0,0,0,0,0,0,0,0,1,0,0,0,0,-3.0
+25444,Dolomiti Energia Trentino,Federico Cattapan,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3.0
+25444,Dolomiti Energia Trentino,Selom Mawugbe,1,21.0,2,1,3,0,0,0,2,1,6,5,1,0,0,4,2,0,-3.0
+25444,Dolomiti Energia Trentino,Jaylin Henderson,0,18.0,8,2,3,1,3,1,1,0,1,3,2,2,0,3,1,0,6.0
+25444,Dolomiti Energia Trentino,Isaiah Bigelow,0,19.0,10,5,9,0,3,0,0,1,1,0,1,0,0,2,2,0,-2.0
+25444,Dolomiti Energia Trentino,Jordan Bayehe,0,20.0,14,4,5,2,3,0,0,1,1,0,2,0,0,3,1,0,1.0
+25444,Dolomiti Energia Trentino,Mansour Bayo,0,10.0,4,2,2,0,0,0,1,1,3,0,0,0,1,2,2,0,9.0
+25444,Bertram Derthona Tortona,Christian Vital,1,33.0,24,2,5,6,10,2,3,1,2,1,3,1,0,2,3,1,4.0
+25444,Bertram Derthona Tortona,Prentiss Hubb,1,32.0,10,2,4,2,10,0,0,0,3,6,5,1,0,1,1,0,3.0
+25444,Bertram Derthona Tortona,Justin Gorham,1,26.0,14,4,9,1,2,3,4,2,3,1,0,1,0,3,3,0,6.0
+25444,Bertram Derthona Tortona,Amar Alibegovic,0,15.0,6,3,3,0,1,0,0,1,2,1,1,0,0,3,1,0,-13.0
+25444,Bertram Derthona Tortona,Giordano Bortolani,0,18.0,11,3,3,0,1,5,5,0,2,2,0,0,0,1,2,0,9.0
+25444,Bertram Derthona Tortona,Dominik Olejniczak,1,23.0,6,2,8,0,0,2,3,6,6,1,1,0,0,3,3,0,1.0
+25444,Bertram Derthona Tortona,Dante Maddox,1,25.0,9,0,2,2,6,3,6,2,3,0,1,2,0,1,7,1,-10.0
+25444,Bertram Derthona Tortona,Aljami Durham,0,11.0,2,0,0,0,0,2,2,0,0,0,1,0,0,3,2,0,-11.0
+25444,Bertram Derthona Tortona,Paul Eboua,0,17.0,4,1,6,0,2,2,4,2,4,0,0,0,1,2,3,1,-4.0
+25446,Longobardi Scafati Basket,Alessandro Lever,0,12.0,3,1,2,0,2,1,2,1,2,1,0,0,1,2,2,0,-6.0
+25446,Longobardi Scafati Basket,Charlie Edward Moore,1,31.0,22,4,7,1,6,11,11,0,3,6,2,1,0,1,6,0,6.0
+25446,Longobardi Scafati Basket,Jerrell Bellamy,1,26.0,13,5,9,1,2,0,0,2,3,0,0,0,1,4,1,1,2.0
+25446,Longobardi Scafati Basket,Mezie Offurum,1,34.0,12,4,8,0,2,4,4,0,6,2,1,2,0,2,6,0,-1.0
+25446,Longobardi Scafati Basket,Rodney Mcgruder,0,17.0,7,2,2,1,2,0,0,2,1,1,2,0,0,2,0,0,0.0
+25446,Longobardi Scafati Basket,Tommaso Laquintana,0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-5.0
+25446,Longobardi Scafati Basket,Bruno Mascolo,1,25.0,16,6,9,1,2,1,1,0,0,0,0,1,0,3,4,1,14.0
+25446,Longobardi Scafati Basket,Brandon Johnson,1,32.0,12,2,4,2,3,2,2,2,3,2,1,0,0,0,2,0,5.0
+25446,Longobardi Scafati Basket,Mehdy Ngouama,0,22.0,12,3,5,1,5,3,3,0,2,1,1,2,0,5,2,0,-1.0
+25446,Umana Reyer Venezia,Octavio Maretto,0,4.0,0,0,1,0,2,0,0,0,1,0,0,1,0,0,0,0,0.0
+25446,Umana Reyer Venezia,Giovanni De Nicolao,0,16.0,9,3,3,1,1,0,0,1,1,0,1,0,0,3,1,0,-3.0
+25446,Umana Reyer Venezia,Leonardo Candi,1,26.0,10,2,4,2,6,0,0,0,3,2,1,0,0,3,1,0,-13.0
+25446,Umana Reyer Venezia,Ky Bowman,0,30.0,18,4,7,2,3,4,4,0,2,5,2,3,0,2,4,1,17.0
+25446,Umana Reyer Venezia,Enoch Boakye,0,18.0,4,2,4,0,0,0,0,3,4,1,0,0,2,2,0,0,14.0
+25446,Umana Reyer Venezia,Louis Olinde,0,6.0,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0,7.0
+25446,Umana Reyer Venezia,Jordan Parks,1,34.0,11,1,2,2,4,3,3,0,3,1,3,0,0,4,2,0,-2.0
+25446,Umana Reyer Venezia,Glynn Watson,1,22.0,14,4,5,1,4,3,5,0,1,2,0,1,0,2,5,0,-9.0
+25446,Umana Reyer Venezia,Kyle Wiltjer,1,11.0,4,2,4,0,2,0,0,0,1,1,0,0,0,1,1,0,-20.0
+25446,Umana Reyer Venezia,Sasha Grant,0,12.0,12,2,2,2,2,2,2,0,0,0,0,0,0,1,1,0,10.0
+25446,Umana Reyer Venezia,Amedeo Tessitori,1,21.0,12,6,10,0,0,0,1,1,4,2,2,1,0,4,4,1,-16.0
 25600,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,
 25600,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
 25601,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
@@ -1783,3 +1863,11 @@ game_id,team,player,starter,min,pts,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,ast,to
 25439,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,4,4,0,1,0,0,0,0,0,
 25434,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,3,4,0,0,0,0,0,0,0,
 25434,Virtus Costa Bologna,(Squadra),0,0.0,0,0,0,0,0,0,0,5,3,0,0,0,0,0,0,0,
+25441,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,4,2,0,0,0,0,0,0,0,
+25441,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,0,0,0,0,0,0,
+25442,Tezenis Verona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,
+25442,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
+25444,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,3,5,0,1,0,0,0,0,0,
+25444,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,0,0,0,0,0,0,
+25446,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,
+25446,Umana Reyer Venezia,(Squadra),0,0.0,0,0,0,0,0,0,0,1,3,0,1,0,0,0,0,0,
