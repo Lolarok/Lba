@@ -1787,6 +1787,85 @@ game_id,team,player,starter,min,pts,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,ast,to
 25447,Maxima Roma,Carl Wheatle,1,25.0,3,1,2,0,1,1,2,1,2,0,3,0,1,2,1,0,-23.0
 25447,Maxima Roma,Gora Camara,0,13.0,5,2,2,0,0,1,5,1,2,1,1,0,0,1,4,0,-4.0
 25447,Maxima Roma,John Brown,0,16.0,7,1,3,0,0,5,8,1,0,0,2,0,0,1,5,0,-12.0
+25448,Bertram Derthona Tortona,Christian Vital,1,37.0,26,5,8,5,9,1,1,0,6,0,4,3,1,3,2,0,-6.0
+25448,Bertram Derthona Tortona,Prentiss Hubb,1,37.0,20,2,7,4,7,4,5,1,3,10,5,1,0,1,3,1,8.0
+25448,Bertram Derthona Tortona,Justin Gorham,1,32.0,12,4,4,1,3,1,1,3,5,1,2,0,1,2,1,0,2.0
+25448,Bertram Derthona Tortona,Andrea Pecchia,0,24.0,4,2,3,0,0,0,1,4,1,2,0,0,0,4,1,0,-6.0
+25448,Bertram Derthona Tortona,Amar Alibegovic,0,13.0,2,1,3,0,1,0,2,1,1,1,2,1,0,2,2,0,0.0
+25448,Bertram Derthona Tortona,Giordano Bortolani,0,21.0,9,1,2,2,9,1,1,0,2,1,0,0,0,1,1,1,-6.0
+25448,Bertram Derthona Tortona,Dominik Olejniczak,1,21.0,8,1,2,0,0,6,8,0,4,1,2,0,2,4,4,0,14.0
+25448,Bertram Derthona Tortona,Dante Maddox,1,20.0,4,2,3,0,2,0,0,0,3,1,3,0,0,2,2,0,14.0
+25448,Bertram Derthona Tortona,Paul Eboua,0,20.0,8,3,5,0,3,2,4,2,2,0,1,0,1,1,5,0,-10.0
+25448,Longobardi Scafati Basket,Alessandro Lever,0,12.0,4,1,2,0,2,2,2,2,2,1,0,0,0,2,1,0,9.0
+25448,Longobardi Scafati Basket,Antonio Iannuzzi,0,6.0,0,0,0,0,0,0,0,0,1,0,1,0,0,2,1,0,1.0
+25448,Longobardi Scafati Basket,Charlie Edward Moore,1,38.0,24,4,10,2,7,10,11,2,0,7,3,3,0,3,9,2,8.0
+25448,Longobardi Scafati Basket,Jerrell Bellamy,1,26.0,8,4,10,0,0,0,0,5,2,1,2,0,1,4,0,1,-9.0
+25448,Longobardi Scafati Basket,Mezie Offurum,1,33.0,9,3,9,0,1,3,8,1,9,0,2,1,0,3,5,1,3.0
+25448,Longobardi Scafati Basket,Rodney Mcgruder,0,32.0,12,1,2,3,8,1,1,2,6,3,0,3,1,1,1,0,5.0
+25448,Longobardi Scafati Basket,Bruno Mascolo,1,36.0,13,5,10,1,6,0,0,0,5,4,1,2,0,4,2,0,-10.0
+25448,Longobardi Scafati Basket,Brandon Johnson,1,13.0,0,0,0,0,2,0,0,0,2,1,0,0,0,0,0,0,-19.0
+25448,Longobardi Scafati Basket,Mehdy Ngouama,0,29.0,21,6,8,3,7,0,0,2,2,2,1,1,0,2,1,1,2.0
+25451,Napoli Basketball,Marco Spissu,0,26.0,18,3,4,2,4,6,6,2,5,6,5,1,0,3,7,0,17.0
+25451,Napoli Basketball,Zac Seljaas,1,28.0,19,1,1,4,7,5,8,1,4,1,1,1,0,3,4,0,-3.0
+25451,Napoli Basketball,Jeff Dowtin,1,30.0,10,1,4,2,5,2,2,1,3,4,5,0,0,3,2,0,-22.0
+25451,Napoli Basketball,Leonardo Faggian,1,13.0,1,0,0,0,1,1,2,0,2,3,1,3,0,2,3,0,-2.0
+25451,Napoli Basketball,Jack White,0,21.0,12,2,4,2,4,2,4,1,2,0,1,2,2,4,2,1,-8.0
+25451,Napoli Basketball,Andrej Jakimovski,0,23.0,5,1,3,0,1,3,4,1,2,3,2,1,0,2,2,0,5.0
+25451,Napoli Basketball,Kaleb Tarczewski,1,16.0,4,1,2,0,0,2,2,1,1,0,2,1,1,3,1,0,7.0
+25451,Napoli Basketball,Guglielmo Caruso,0,2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0
+25451,Napoli Basketball,Leonardo Totè,0,13.0,4,1,7,0,0,2,4,1,1,1,0,1,0,1,2,2,-7.0
+25451,Napoli Basketball,Jahmi'Us Ramsey,1,28.0,11,4,6,1,8,0,0,1,1,1,1,1,0,3,3,0,-13.0
+25451,Openjobmetis Varese,Davide Alviti,1,25.0,5,1,2,1,5,0,0,0,4,2,1,1,0,4,2,1,10.0
+25451,Openjobmetis Varese,David Duke,1,28.0,20,6,10,1,3,5,6,0,5,1,3,3,0,2,7,2,8.0
+25451,Openjobmetis Varese,William Mcdowell-White,0,17.0,7,2,4,1,3,0,0,0,2,5,3,3,0,1,2,0,-5.0
+25451,Openjobmetis Varese,Stefan Nikolic,1,25.0,4,0,0,0,1,4,6,0,1,0,2,1,0,2,3,0,-3.0
+25451,Openjobmetis Varese,Hunter Hale,1,31.0,28,2,3,6,10,6,6,2,2,2,6,2,0,3,4,0,0.0
+25451,Openjobmetis Varese,Matteo Librizzi,0,12.0,3,0,0,1,2,0,0,0,2,1,0,0,0,2,2,0,0.0
+25451,Openjobmetis Varese,Nate Renfro,0,15.0,8,4,4,0,0,0,0,0,1,1,0,1,0,2,0,0,-3.0
+25451,Openjobmetis Varese,Ismael Kamagate,1,23.0,11,4,8,0,0,3,3,3,3,2,1,3,3,2,3,0,9.0
+25451,Openjobmetis Varese,Isaiah Roby,0,11.0,3,0,0,1,2,0,0,0,1,0,2,0,0,4,0,0,4.0
+25451,Openjobmetis Varese,Iris Ikangi,0,13.0,0,0,1,0,1,0,0,0,2,0,0,0,0,4,0,0,5.0
+25454,Acqua S.Bernardo Cantù,Savion Flagg,1,23.0,9,3,6,1,2,0,0,0,3,2,2,1,0,1,0,0,3.0
+25454,Acqua S.Bernardo Cantù,Kendal Coleman,1,22.0,6,3,4,0,0,0,0,2,3,0,1,1,0,4,4,0,10.0
+25454,Acqua S.Bernardo Cantù,Leonardo Okeke,0,10.0,0,0,2,0,0,0,0,1,3,0,1,0,0,1,0,1,-11.0
+25454,Acqua S.Bernardo Cantù,Riccardo Moraschini,0,20.0,5,1,2,0,1,3,4,0,4,1,0,1,0,0,3,0,-13.0
+25454,Acqua S.Bernardo Cantù,Mike Smith,1,25.0,7,1,6,1,3,2,2,1,2,4,2,1,0,1,3,1,-9.0
+25454,Acqua S.Bernardo Cantù,Andrejs Grazulis,0,16.0,15,3,3,2,5,3,4,2,2,0,0,0,3,4,2,0,-11.0
+25454,Acqua S.Bernardo Cantù,Davide Moretti,0,16.0,4,0,1,0,3,4,4,0,2,6,1,0,0,0,3,0,6.0
+25454,Acqua S.Bernardo Cantù,Liam Udom,1,12.0,6,0,0,0,0,6,7,0,0,4,0,1,0,5,2,0,18.0
+25454,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,1,27.0,26,6,9,4,7,2,2,0,1,1,3,2,0,4,5,1,10.0
+25454,Acqua S.Bernardo Cantù,Erick Green,0,29.0,13,2,4,2,6,3,4,0,3,2,1,0,0,1,3,0,2.0
+25454,Dolomiti Energia Trentino,Charles Brown,1,30.0,24,9,13,0,4,6,7,0,6,8,4,0,0,3,5,1,-3.0
+25454,Dolomiti Energia Trentino,Alessandro Bertini,0,17.0,3,0,0,1,2,0,0,1,1,0,0,0,0,4,0,0,-1.0
+25454,Dolomiti Energia Trentino,Cheickh Niang,1,21.0,9,3,4,0,3,3,4,1,1,2,1,2,0,2,2,0,-3.0
+25454,Dolomiti Energia Trentino,Quincy Olivari,1,27.0,11,4,8,1,11,0,3,1,3,3,1,0,0,2,2,0,6.0
+25454,Dolomiti Energia Trentino,Toto Forray,0,11.0,5,1,1,1,3,0,0,0,0,1,0,0,0,3,0,0,-5.0
+25454,Dolomiti Energia Trentino,Selom Mawugbe,1,15.0,4,1,1,0,0,2,2,1,3,1,2,0,1,4,3,0,-6.0
+25454,Dolomiti Energia Trentino,Jaylin Henderson,0,19.0,7,0,1,1,2,4,4,1,1,3,1,2,1,1,2,1,-1.0
+25454,Dolomiti Energia Trentino,Isaiah Bigelow,0,27.0,10,4,5,0,1,2,2,1,3,3,0,1,0,1,2,1,5.0
+25454,Dolomiti Energia Trentino,Jordan Bayehe,0,24.0,15,3,6,2,2,3,5,4,5,0,2,1,0,3,5,0,2.0
+25454,Dolomiti Energia Trentino,Josè Alfred Medina Bouza,1,9.0,2,1,2,0,0,0,0,0,2,0,0,0,1,2,0,0,1.0
+25455,APU Old Wild West Udine,Joseph Mobio,1,24.0,8,4,6,0,2,0,0,3,6,2,2,1,0,1,1,0,4.0
+25455,APU Old Wild West Udine,Skylar Spencer,0,19.0,2,1,2,0,0,0,0,1,3,1,1,1,2,3,0,0,-9.0
+25455,APU Old Wild West Udine,Lorenzo Bucarelli,0,12.0,0,0,2,0,1,0,0,0,2,2,2,0,0,2,0,0,-13.0
+25455,APU Old Wild West Udine,Raequan Battle,1,24.0,15,2,5,3,5,2,2,0,2,1,2,0,0,3,1,0,25.0
+25455,APU Old Wild West Udine,Nick Mcglynn,1,16.0,6,3,4,0,0,0,2,1,1,0,0,0,0,5,2,0,20.0
+25455,APU Old Wild West Udine,Mattia Grassi,0,1.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,-5.0
+25455,APU Old Wild West Udine,Andrea Calzavara,1,30.0,20,1,4,5,8,3,4,1,1,3,0,2,0,2,7,1,23.0
+25455,APU Old Wild West Udine,Matteo Cavallero,0,9.0,3,0,1,1,1,0,2,0,0,1,0,0,0,2,1,0,3.0
+25455,APU Old Wild West Udine,Aljami Durham,0,26.0,16,5,7,2,5,0,0,0,2,6,1,0,0,1,4,0,11.0
+25455,APU Old Wild West Udine,Denzel Valentine,1,24.0,9,0,3,2,8,3,3,0,3,2,1,2,0,0,2,1,6.0
+25455,APU Old Wild West Udine,Yordan Minchev,0,15.0,5,1,3,1,2,0,0,3,1,0,0,3,0,5,0,0,5.0
+25455,BC Roma,Niccolò Mannion,1,26.0,12,1,3,3,6,1,2,0,2,3,3,0,0,3,4,0,-23.0
+25455,BC Roma,Paul Watson,0,23.0,5,1,2,1,4,0,0,0,2,0,2,1,1,2,0,1,6.0
+25455,BC Roma,Corey Davis,0,24.0,2,1,3,0,1,0,0,0,1,2,4,0,0,0,1,0,-13.0
+25455,BC Roma,Giovanni Emejuru,1,11.0,0,0,0,0,0,0,0,2,2,0,0,0,1,0,0,0,-1.0
+25455,BC Roma,Erik Stevenson,0,25.0,9,3,8,1,5,0,0,0,5,4,3,1,0,3,0,0,2.0
+25455,BC Roma,Arturs Strautins,1,14.0,5,0,1,1,4,2,2,0,2,0,0,0,0,2,2,0,-16.0
+25455,BC Roma,Giannis Odzebe,0,3.0,1,0,1,0,0,1,2,0,1,1,0,0,0,0,1,0,-2.0
+25455,BC Roma,Marko Simonovic,0,16.0,5,1,2,0,0,3,4,2,2,0,1,0,0,1,2,1,-15.0
+25455,BC Roma,Myles Cale,1,30.0,18,3,4,3,5,3,5,2,2,0,2,4,0,4,5,0,-1.0
+25455,BC Roma,Kelly Olynyk,1,28.0,13,2,2,1,3,6,8,2,7,1,3,0,1,3,9,0,-7.0
 25600,Armani Olimpia Milano,(Squadra),0,0.0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,
 25600,Pallacanestro Trieste,(Squadra),0,0.0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,
 25601,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
@@ -1963,3 +2042,11 @@ game_id,team,player,starter,min,pts,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,ast,to
 25445,Nutribullet Treviso Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,
 25447,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,3,2,0,2,0,0,0,0,0,
 25447,Maxima Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,2,2,0,1,0,0,1,0,0,
+25448,Bertram Derthona Tortona,(Squadra),0,0.0,0,0,0,0,0,0,0,4,8,0,0,0,0,0,0,0,
+25448,Longobardi Scafati Basket,(Squadra),0,0.0,0,0,0,0,0,0,0,5,1,0,0,0,0,0,0,0,
+25451,Napoli Basketball,(Squadra),0,0.0,0,0,0,0,0,0,0,1,4,0,2,0,0,0,0,0,
+25451,Openjobmetis Varese,(Squadra),0,0.0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,0,
+25454,Acqua S.Bernardo Cantù,(Squadra),0,0.0,0,0,0,0,0,0,0,3,4,0,0,0,0,0,0,0,
+25454,Dolomiti Energia Trentino,(Squadra),0,0.0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,
+25455,APU Old Wild West Udine,(Squadra),0,0.0,0,0,0,0,0,0,0,2,4,0,0,0,0,0,0,0,
+25455,BC Roma,(Squadra),0,0.0,0,0,0,0,0,0,0,1,4,0,1,0,0,0,0,0,
