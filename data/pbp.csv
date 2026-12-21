@@ -32000,6 +32000,801 @@ game_id,period,clock,team,player,event,result,points,shot_type,x,y,assist,block,
 25448,5,4.0,Longobardi Scafati Basket,Charlie Edward Moore,ft,missed,0,,,,,,,,,,93,91
 25448,5,4.0,Bertram Derthona Tortona,,rebound,,0,,,,,,,def,,,93,91
 25448,5,4.0,Bertram Derthona Tortona,,timeout,,0,,,,,,,,,,93,91
+25449,1,589.0,Tezenis Verona,Federico Poser,shot,missed,0,2pt,89.0,50.0,,Brekkott Chapman,,,,,0,0
+25449,1,589.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,off,,,0,0
+25449,1,584.0,Tezenis Verona,C.J. Massinburg,shot,made,2,2pt,96.0,51.0,,,,,,,0,2
+25449,1,584.0,,,timeout,,0,,,,,,,,,,0,2
+25449,1,571.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,2pt,10.0,38.0,,,,,,,0,2
+25449,1,571.0,Tezenis Verona,Federico Poser,rebound,,0,,,,,,,def,,,0,2
+25449,1,552.0,Tezenis Verona,Lorenzo Ambrosin,shot,made,2,2pt,90.0,42.0,,,,,,,0,4
+25449,1,541.0,Nutribullet Treviso Basket,Dewayne Russell,shot,made,2,2pt,6.0,51.0,,,,,,,2,4
+25449,1,527.0,Tezenis Verona,Andrew Andrews,shot,missed,0,3pt,87.0,97.0,,,,,,,2,4
+25449,1,527.0,Nutribullet Treviso Basket,Valentine Chery,rebound,,0,,,,,,,def,,,2,4
+25449,1,515.0,Nutribullet Treviso Basket,Valentine Chery,shot,made,2,2pt,6.0,51.0,Jp Macura,,,,,,4,4
+25449,1,501.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,83.0,7.0,,,,,,,4,4
+25449,1,501.0,Nutribullet Treviso Basket,Valentine Chery,rebound,,0,,,,,,,def,,,4,4
+25449,1,487.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,3pt,32.0,54.0,,,,,,,4,4
+25449,1,487.0,Nutribullet Treviso Basket,Valentine Chery,rebound,,0,,,,,,,off,,,4,4
+25449,1,481.0,Nutribullet Treviso Basket,Valentine Chery,turnover,,0,,,,,,,,,,4,4
+25449,1,464.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,92.0,5.0,,,,,,,4,4
+25449,1,464.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,def,,,4,4
+25449,1,451.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,3pt,18.0,94.0,,,,,,,4,4
+25449,1,451.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,def,,,4,4
+25449,1,443.0,Tezenis Verona,C.J. Massinburg,turnover,,0,,,,,,,,,,4,4
+25449,1,424.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,missed,0,2pt,10.0,45.0,,,,,,,4,4
+25449,1,424.0,Nutribullet Treviso Basket,Chico Carter,rebound,,0,,,,,,,off,,,4,4
+25449,1,418.0,Nutribullet Treviso Basket,Chico Carter,shot,made,2,2pt,6.0,49.0,,,,,,,6,4
+25449,1,402.0,Tezenis Verona,Lorenzo Ambrosin,shot,made,2,2pt,83.0,40.0,,,,,,,6,6
+25449,1,391.0,Tezenis Verona,Federico Poser,foul,,0,,,,,,,,,,6,6
+25449,1,390.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,Andrea Loro,6,6
+25449,1,390.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,7,6
+25449,1,390.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,8,6
+25449,1,384.0,Tezenis Verona,C.J. Massinburg,turnover,,0,,,,,,Brekkott Chapman,,,,8,6
+25449,1,379.0,Nutribullet Treviso Basket,Jp Macura,shot,made,2,2pt,5.0,51.0,Brekkott Chapman,,,,,,10,6
+25449,1,367.0,Tezenis Verona,Federico Poser,shot,made,2,2pt,96.0,48.0,Lorenzo Ambrosin,,,,,,10,8
+25449,1,358.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,3pt,32.0,37.0,,,,,,,10,8
+25449,1,358.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,def,,,10,8
+25449,1,351.0,Nutribullet Treviso Basket,Jp Macura,foul,,0,,,,,,,,,,10,8
+25449,1,351.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,C.J. Massinburg,10,8
+25449,1,338.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,3pt,96.0,97.0,,,,,,,10,8
+25449,1,338.0,Tezenis Verona,Federico Poser,rebound,,0,,,,,,,off,,,10,8
+25449,1,333.0,Tezenis Verona,Federico Poser,shot,made,2,2pt,93.0,48.0,,,,,,,10,10
+25449,1,316.0,Nutribullet Treviso Basket,Chico Carter,shot,made,2,2pt,6.0,54.0,,,,,,,12,10
+25449,1,309.0,Tezenis Verona,Federico Poser,shot,made,2,2pt,95.0,52.0,,,,,,,12,12
+25449,1,294.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,2pt,16.0,51.0,,,,,,,12,12
+25449,1,294.0,Nutribullet Treviso Basket,,rebound,,0,,,,,,,off,,,12,12
+25449,1,292.0,Tezenis Verona,Federico Poser,foul,,0,,,,,,,,,,12,12
+25449,1,292.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,Federico Poser,12,12
+25449,1,281.0,Tezenis Verona,Jermaine Samuels,foul,,0,,,,,,,,,,12,12
+25449,1,281.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Alessandro Cappelletti,Jp Macura,12,12
+25449,1,269.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,2pt,22.0,34.0,,,,,,,12,12
+25449,1,269.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,off,,,12,12
+25449,1,269.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,made,2,2pt,22.0,34.0,,,,,,,14,12
+25449,1,247.0,Tezenis Verona,Jermaine Samuels,shot,made,2,2pt,94.0,47.0,,,,,,,14,14
+25449,1,247.0,Nutribullet Treviso Basket,Valentine Chery,foul,,0,,,,,,,,,,14,14
+25449,1,247.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Federico Miaschi,Dewayne Russell,14,14
+25449,1,247.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Matteo Chillo,Dewayne Russell,14,14
+25449,1,247.0,Tezenis Verona,,sub,,0,,,,,,,,Milan Barbitch,Dewayne Russell,14,14
+25449,1,247.0,Tezenis Verona,Jermaine Samuels,ft,made,1,,,,,,,,,,14,15
+25449,1,236.0,Nutribullet Treviso Basket,Federico Miaschi,shot,made,2,2pt,6.0,47.0,,,,,,,16,15
+25449,1,219.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,87.0,5.0,,,,,,,16,15
+25449,1,219.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,def,,,16,15
+25449,1,211.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,16,15
+25449,1,211.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Lorenzo Ambrosin,16,15
+25449,1,207.0,Nutribullet Treviso Basket,Federico Miaschi,shot,made,2,2pt,6.0,51.0,Alessandro Cappelletti,,,,,,18,15
+25449,1,196.0,Tezenis Verona,Federico Zampini,shot,made,2,2pt,93.0,46.0,,,,,,,18,17
+25449,1,196.0,Nutribullet Treviso Basket,Federico Miaschi,foul,,0,,,,,,,,,,18,17
+25449,1,196.0,Tezenis Verona,Federico Zampini,ft,missed,0,,,,,,,,,,18,17
+25449,1,196.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,def,,,18,17
+25449,1,185.0,Nutribullet Treviso Basket,Chico Carter,shot,missed,0,2pt,6.0,29.0,,,,,,,18,17
+25449,1,185.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,18,17
+25449,1,172.0,Nutribullet Treviso Basket,Federico Miaschi,foul,,0,,,,,,,,,,18,17
+25449,1,172.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Jeremy Senglin,Chico Carter,18,17
+25449,1,172.0,Tezenis Verona,Jermaine Samuels,ft,made,1,,,,,,,,,,18,18
+25449,1,172.0,Tezenis Verona,Jermaine Samuels,ft,made,1,,,,,,,,,,18,19
+25449,1,151.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,made,2,2pt,7.0,27.0,Matteo Chillo,,,,,,20,19
+25449,1,130.0,Tezenis Verona,Andrea Loro,shot,made,3,3pt,76.0,88.0,C.J. Massinburg,,,,,,20,22
+25449,1,114.0,Nutribullet Treviso Basket,Jeremy Senglin,shot,missed,0,2pt,8.0,56.0,,,,,,,20,22
+25449,1,114.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,off,,,20,22
+25449,1,109.0,Nutribullet Treviso Basket,Matteo Chillo,shot,missed,0,2pt,7.0,45.0,,,,,,,20,22
+25449,1,109.0,Nutribullet Treviso Basket,Jeremy Senglin,rebound,,0,,,,,,,off,,,20,22
+25449,1,104.0,Nutribullet Treviso Basket,Alessandro Cappelletti,turnover,,0,,,,,,Jermaine Samuels,,,,20,22
+25449,1,99.0,Tezenis Verona,Jermaine Samuels,shot,made,2,2pt,95.0,49.0,Milan Barbitch,,,,,,20,24
+25449,1,98.0,Nutribullet Treviso Basket,,timeout,,0,,,,,,,,,,20,24
+25449,1,98.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Jp Macura,Federico Miaschi,20,24
+25449,1,88.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,missed,0,2pt,6.0,58.0,,,,,,,20,24
+25449,1,88.0,Nutribullet Treviso Basket,Alessandro Cappelletti,rebound,,0,,,,,,,off,,,20,24
+25449,1,83.0,Nutribullet Treviso Basket,Matteo Chillo,shot,made,2,2pt,6.0,51.0,Alessandro Cappelletti,,,,,,22,24
+25449,1,70.0,Tezenis Verona,C.J. Massinburg,shot,made,2,2pt,93.0,47.0,,,,,,,22,26
+25449,1,58.0,Nutribullet Treviso Basket,Jp Macura,shot,made,3,3pt,32.0,49.0,Alessandro Cappelletti,,,,,,25,26
+25449,1,33.0,Tezenis Verona,Federico Zampini,shot,missed,0,2pt,79.0,48.0,,,,,,,25,26
+25449,1,33.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,def,,,25,26
+25449,1,16.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,2pt,22.0,77.0,,,,,,,25,26
+25449,1,16.0,Tezenis Verona,Federico Zampini,rebound,,0,,,,,,,def,,,25,26
+25449,1,10.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,97.0,4.0,,,,,,,25,26
+25449,1,10.0,Tezenis Verona,,rebound,,0,,,,,,,off,,,25,26
+25449,1,8.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Gregorio Allinei,Jp Macura,25,26
+25449,1,3.0,Nutribullet Treviso Basket,Matteo Chillo,foul,,0,,,,,,,,,,25,26
+25449,1,3.0,Tezenis Verona,Jermaine Samuels,ft,made,1,,,,,,,,,,25,27
+25449,1,3.0,Tezenis Verona,Jermaine Samuels,ft,missed,0,,,,,,,,,,25,27
+25449,1,3.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,def,,,25,27
+25449,2,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Dewayne Russell,Brekkott Chapman,25,27
+25449,2,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Jp Macura,Brekkott Chapman,25,27
+25449,2,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Valentine Chery,Brekkott Chapman,25,27
+25449,2,584.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,3pt,30.0,33.0,,,,,,,25,27
+25449,2,584.0,Tezenis Verona,Federico Zampini,rebound,,0,,,,,,,def,,,25,27
+25449,2,575.0,Tezenis Verona,Andrea Loro,shot,made,2,2pt,94.0,50.0,Milan Barbitch,,,,,,25,29
+25449,2,556.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Milan Barbitch,25,29
+25449,2,552.0,Nutribullet Treviso Basket,Dewayne Russell,shot,made,2,2pt,15.0,53.0,,,,,,,27,29
+25449,2,533.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,2pt,94.0,59.0,,,,,,,27,29
+25449,2,533.0,Nutribullet Treviso Basket,Valentine Chery,rebound,,0,,,,,,,def,,,27,29
+25449,2,528.0,Nutribullet Treviso Basket,Jp Macura,turnover,,0,,,,,,,,,,27,29
+25449,2,528.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Federico Zampini,27,29
+25449,2,518.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,95.0,4.0,,,,,,,27,29
+25449,2,518.0,Tezenis Verona,Jermaine Samuels,rebound,,0,,,,,,,off,,,27,29
+25449,2,507.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,73.0,11.0,,,,,,,27,29
+25449,2,507.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,def,,,27,29
+25449,2,496.0,Tezenis Verona,C.J. Massinburg,foul,,0,,,,,,,,,,27,29
+25449,2,496.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,27,29
+25449,2,496.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Poser,Jermaine Samuels,27,29
+25449,2,485.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,made,2,2pt,22.0,59.0,,,,,,,29,29
+25449,2,469.0,Nutribullet Treviso Basket,Valentine Chery,foul,,0,,,,,,,,,,29,29
+25449,2,469.0,Tezenis Verona,Andrew Andrews,ft,made,1,,,,,,,,,,29,30
+25449,2,469.0,Tezenis Verona,Andrew Andrews,ft,made,1,,,,,,,,,,29,31
+25449,2,455.0,Nutribullet Treviso Basket,Valentine Chery,shot,missed,0,2pt,8.0,44.0,,,,,,,29,31
+25449,2,455.0,Tezenis Verona,Federico Poser,rebound,,0,,,,,,,def,,,29,31
+25449,2,432.0,Tezenis Verona,,turnover,,0,,,,,,,,,,29,31
+25449,2,419.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,made,3,3pt,32.0,61.0,,,,,,,32,31
+25449,2,404.0,Tezenis Verona,Andrew Andrews,shot,missed,0,2pt,78.0,66.0,,,,,,,32,31
+25449,2,404.0,Nutribullet Treviso Basket,Jp Macura,rebound,,0,,,,,,,def,,,32,31
+25449,2,396.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,32,31
+25449,2,396.0,Tezenis Verona,,timeout,,0,,,,,,,,,,32,31
+25449,2,385.0,Nutribullet Treviso Basket,Jp Macura,shot,made,2,2pt,9.0,35.0,,,,,,,34,31
+25449,2,370.0,Tezenis Verona,Jermaine Samuels,shot,made,2,2pt,94.0,46.0,,,,,,,34,33
+25449,2,358.0,Tezenis Verona,Federico Poser,foul,,0,,,,,,,,,,34,33
+25449,2,358.0,Nutribullet Treviso Basket,Matteo Chillo,ft,made,1,,,,,,,,,,35,33
+25449,2,358.0,Nutribullet Treviso Basket,Matteo Chillo,ft,missed,0,,,,,,,,,,35,33
+25449,2,358.0,Tezenis Verona,Jermaine Samuels,rebound,,0,,,,,,,def,,,35,33
+25449,2,343.0,Nutribullet Treviso Basket,Jp Macura,foul,,0,,,,,,,,,,35,33
+25449,2,343.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Federico Poser,35,33
+25449,2,396.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Brekkott Chapman,Lorenzo Ambrosin,32,31
+25449,2,396.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,,32,31
+25449,2,396.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,,32,31
+25449,2,332.0,Tezenis Verona,Andrew Andrews,shot,missed,0,3pt,84.0,94.0,,,,,,,35,33
+25449,2,332.0,Tezenis Verona,Lorenzo Ambrosin,rebound,,0,,,,,,,off,,,35,33
+25449,2,328.0,Tezenis Verona,Lorenzo Ambrosin,shot,made,3,3pt,69.0,30.0,Federico Zampini,,,,,,35,36
+25449,2,312.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,2pt,22.0,48.0,,,,,,,35,36
+25449,2,312.0,Tezenis Verona,Federico Zampini,rebound,,0,,,,,,,def,,,35,36
+25449,2,293.0,Tezenis Verona,Andrea Loro,shot,missed,0,2pt,93.0,61.0,,,,,,,35,36
+25449,2,293.0,Tezenis Verona,Lorenzo Ambrosin,rebound,,0,,,,,,,off,,,35,36
+25449,2,289.0,Tezenis Verona,Federico Zampini,shot,made,3,3pt,68.0,60.0,Lorenzo Ambrosin,,,,,,35,39
+25449,2,272.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,missed,0,2pt,24.0,67.0,,,,,,,35,39
+25449,2,272.0,Tezenis Verona,,rebound,,0,,,,,,,def,,,35,39
+25449,2,267.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Chico Carter,Alessandro Cappelletti,35,39
+25449,2,267.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Jeremy Senglin,Alessandro Cappelletti,35,39
+25449,2,254.0,Nutribullet Treviso Basket,Chico Carter,foul,,0,,,,,,,,,,35,39
+25449,2,253.0,Tezenis Verona,Federico Zampini,ft,made,1,,,,,,,,,,35,40
+25449,2,253.0,Tezenis Verona,Federico Zampini,ft,missed,0,,,,,,,,,,35,40
+25449,2,253.0,Tezenis Verona,Federico Zampini,ft,made,1,,,,,,,,,,35,41
+25449,2,253.0,Tezenis Verona,,sub,,0,,,,,,,,Milan Barbitch,Federico Zampini,35,41
+25449,2,240.0,Nutribullet Treviso Basket,Jeremy Senglin,shot,missed,0,3pt,32.0,67.0,,,,,,,35,41
+25449,2,240.0,Tezenis Verona,Lorenzo Ambrosin,rebound,,0,,,,,,,def,,,35,41
+25449,2,232.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,2pt,93.0,54.0,,,,,,,35,41
+25449,2,232.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,def,,,35,41
+25449,2,221.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Lorenzo Ambrosin,35,41
+25449,2,214.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,3pt,6.0,3.0,,,,,,,35,41
+25449,2,214.0,Tezenis Verona,Andrew Andrews,rebound,,0,,,,,,,def,,,35,41
+25449,2,203.0,Tezenis Verona,Andrew Andrews,shot,missed,0,2pt,93.0,59.0,,Brekkott Chapman,,,,,35,41
+25449,2,203.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,def,,,35,41
+25449,2,197.0,Nutribullet Treviso Basket,Chico Carter,shot,missed,0,2pt,6.0,55.0,,,,,,,35,41
+25449,2,197.0,Tezenis Verona,Milan Barbitch,rebound,,0,,,,,,,def,,,35,41
+25449,2,190.0,Tezenis Verona,Andrew Andrews,shot,missed,0,3pt,95.0,97.0,,,,,,,35,41
+25449,2,190.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,def,,,35,41
+25449,2,182.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,35,41
+25449,2,182.0,Nutribullet Treviso Basket,Chico Carter,ft,made,1,,,,,,,,,,36,41
+25449,2,182.0,Nutribullet Treviso Basket,Chico Carter,ft,made,1,,,,,,,,,,37,41
+25449,2,169.0,Nutribullet Treviso Basket,Brekkott Chapman,foul,,0,,,,,,,,,,37,41
+25449,2,166.0,Tezenis Verona,Andrea Loro,shot,made,2,2pt,93.0,45.0,Andrew Andrews,,,,,,37,43
+25449,2,149.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,37,43
+25449,2,149.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,Andrew Andrews,37,43
+25449,2,149.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,38,43
+25449,2,149.0,Nutribullet Treviso Basket,Dewayne Russell,ft,missed,0,,,,,,,,,,38,43
+25449,2,149.0,Tezenis Verona,Milan Barbitch,rebound,,0,,,,,,,def,,,38,43
+25449,2,131.0,Tezenis Verona,Jermaine Samuels,shot,made,2,2pt,93.0,47.0,Milan Barbitch,,,,,,38,45
+25449,2,131.0,Nutribullet Treviso Basket,,timeout,,0,,,,,,,,,,38,45
+25449,2,131.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Alessandro Cappelletti,Jeremy Senglin,38,45
+25449,2,131.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Federico Miaschi,,38,45
+25449,2,116.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,made,2,2pt,7.0,50.0,Dewayne Russell,,,,,,40,45
+25449,2,93.0,Tezenis Verona,Federico Zampini,shot,missed,0,2pt,93.0,41.0,,,,,,,40,45
+25449,2,93.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,def,,,40,45
+25449,2,87.0,Nutribullet Treviso Basket,Federico Miaschi,shot,made,2,2pt,4.0,53.0,Alessandro Cappelletti,,,,,,42,45
+25449,2,87.0,Tezenis Verona,,timeout,,0,,,,,,,,,,42,45
+25449,2,67.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,72.0,78.0,,,,,,,42,45
+25449,2,67.0,Nutribullet Treviso Basket,Federico Miaschi,rebound,,0,,,,,,,def,,,42,45
+25449,2,60.0,Nutribullet Treviso Basket,Federico Miaschi,shot,missed,0,2pt,8.0,49.0,,,,,,,42,45
+25449,2,60.0,Tezenis Verona,Federico Zampini,rebound,,0,,,,,,,def,,,42,45
+25449,2,55.0,Tezenis Verona,Federico Zampini,turnover,,0,,,,,,Brekkott Chapman,,,,42,45
+25449,2,51.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,made,2,2pt,4.0,51.0,,,,,,,44,45
+25449,2,47.0,Tezenis Verona,Jermaine Samuels,turnover,,0,,,,,,,,,,44,45
+25449,2,37.0,Tezenis Verona,Andrea Loro,foul,,0,,,,,,,,,,44,45
+25449,2,37.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Gregorio Allinei,Federico Miaschi,44,45
+25449,2,37.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,45,45
+25449,2,37.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,46,45
+25449,2,18.0,Tezenis Verona,Milan Barbitch,shot,missed,0,2pt,94.0,60.0,,,,,,,46,45
+25449,2,18.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,def,,,46,45
+25449,2,2.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,3pt,15.0,6.0,,,,,,,46,45
+25449,3,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Chico Carter,Alessandro Cappelletti,46,45
+25449,3,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Jp Macura,Alessandro Cappelletti,46,45
+25449,3,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Valentine Chery,Alessandro Cappelletti,46,45
+25449,3,600.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Poser,Alessandro Cappelletti,46,45
+25449,3,600.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Alessandro Cappelletti,46,45
+25449,3,600.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Alessandro Cappelletti,46,45
+25449,3,586.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,4.0,3.0,,,,,,,46,45
+25449,3,586.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,off,,,46,45
+25449,3,581.0,Nutribullet Treviso Basket,Brekkott Chapman,foul,,0,,,,,,,,,,46,45
+25449,3,581.0,Tezenis Verona,C.J. Massinburg,ft,missed,0,,,,,,,,,,46,45
+25449,3,581.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,46,46
+25449,3,563.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,made,2,2pt,92.0,50.0,,,,,,,48,46
+25449,3,546.0,Tezenis Verona,Andrea Loro,turnover,,0,,,,,,,,,,48,46
+25449,3,532.0,Nutribullet Treviso Basket,Valentine Chery,shot,made,2,2pt,95.0,54.0,Brekkott Chapman,,,,,,50,46
+25449,3,515.0,Tezenis Verona,C.J. Massinburg,shot,made,2,2pt,6.0,47.0,,,,,,,50,48
+25449,3,495.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,made,2,2pt,93.0,43.0,,,,,,,52,48
+25449,3,482.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,3.0,3.0,,,,,,,52,48
+25449,3,482.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,def,,,52,48
+25449,3,464.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,52,48
+25449,3,464.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,Andrea Loro,52,48
+25449,3,464.0,Nutribullet Treviso Basket,Valentine Chery,ft,missed,0,,,,,,,,,,52,48
+25449,3,464.0,Nutribullet Treviso Basket,Valentine Chery,ft,missed,0,,,,,,,,,,52,48
+25449,3,464.0,Tezenis Verona,Lorenzo Ambrosin,rebound,,0,,,,,,,def,,,52,48
+25449,3,453.0,Nutribullet Treviso Basket,Brekkott Chapman,foul,,0,,,,,,,,,,52,48
+25449,3,453.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Matteo Chillo,Brekkott Chapman,52,48
+25449,3,453.0,Tezenis Verona,Jermaine Samuels,ft,made,1,,,,,,,,,,52,49
+25449,3,453.0,Tezenis Verona,Jermaine Samuels,ft,missed,0,,,,,,,,,,52,49
+25449,3,453.0,Nutribullet Treviso Basket,Valentine Chery,rebound,,0,,,,,,,def,,,52,49
+25449,3,437.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,2pt,93.0,54.0,,,,,,,52,49
+25449,3,437.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,off,,,52,49
+25449,3,428.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,2pt,82.0,61.0,,,,,,,52,49
+25449,3,428.0,Nutribullet Treviso Basket,,rebound,,0,,,,,,,off,,,52,49
+25449,3,416.0,Nutribullet Treviso Basket,Valentine Chery,shot,made,2,2pt,95.0,51.0,Dewayne Russell,,,,,,54,49
+25449,3,397.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,6.0,97.0,,,,,,,54,49
+25449,3,397.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,def,,,54,49
+25449,3,383.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,2pt,80.0,36.0,,,,,,,54,49
+25449,3,383.0,Tezenis Verona,Federico Poser,rebound,,0,,,,,,,def,,,54,49
+25449,3,375.0,Nutribullet Treviso Basket,Matteo Chillo,foul,,0,,,,,,,,,,54,49
+25449,3,375.0,Tezenis Verona,C.J. Massinburg,ft,missed,0,,,,,,,,,,54,49
+25449,3,375.0,Tezenis Verona,C.J. Massinburg,ft,made,1,,,,,,,,,,54,50
+25449,3,375.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,C.J. Massinburg,54,50
+25449,3,358.0,Nutribullet Treviso Basket,Matteo Chillo,turnover,,0,,,,,,,,,,54,50
+25449,3,351.0,Nutribullet Treviso Basket,Matteo Chillo,foul,,0,,,,,,,,,,54,50
+25449,3,342.0,Tezenis Verona,Andrew Andrews,turnover,,0,,,,,,Valentine Chery,,,,54,50
+25449,3,335.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,2pt,80.0,36.0,,,,,,,54,50
+25449,3,335.0,Tezenis Verona,Lorenzo Ambrosin,rebound,,0,,,,,,,def,,,54,50
+25449,3,315.0,Tezenis Verona,Andrew Andrews,shot,missed,0,3pt,28.0,77.0,,,,,,,54,50
+25449,3,315.0,Nutribullet Treviso Basket,Dewayne Russell,rebound,,0,,,,,,,def,,,54,50
+25449,3,304.0,Nutribullet Treviso Basket,Dewayne Russell,shot,made,2,2pt,86.0,25.0,,,,,,,56,50
+25449,3,304.0,Tezenis Verona,,timeout,,0,,,,,,,,,,56,50
+25449,3,304.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Alessandro Cappelletti,Lorenzo Ambrosin,56,50
+25449,3,304.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Federico Miaschi,,56,50
+25449,3,304.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,,56,50
+25449,3,304.0,Tezenis Verona,,sub,,0,,,,,,,,Milan Barbitch,,56,50
+25449,3,292.0,Tezenis Verona,Jermaine Samuels,turnover,,0,,,,,,Valentine Chery,,,,56,50
+25449,3,279.0,Nutribullet Treviso Basket,Valentine Chery,shot,made,2,2pt,96.0,51.0,Alessandro Cappelletti,,,,,,58,50
+25449,3,270.0,Tezenis Verona,Federico Zampini,shot,missed,0,3pt,31.0,38.0,,,,,,,58,50
+25449,3,270.0,Nutribullet Treviso Basket,Alessandro Cappelletti,rebound,,0,,,,,,,def,,,58,50
+25449,3,263.0,Tezenis Verona,Milan Barbitch,foul,,0,,,,,,,,,,58,50
+25449,3,252.0,Nutribullet Treviso Basket,Dewayne Russell,shot,made,3,3pt,68.0,62.0,,,,,,,61,50
+25449,3,226.0,Tezenis Verona,Milan Barbitch,shot,missed,0,2pt,9.0,55.0,,,,,,,61,50
+25449,3,226.0,Nutribullet Treviso Basket,Federico Miaschi,rebound,,0,,,,,,,def,,,61,50
+25449,3,221.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,made,2,2pt,95.0,51.0,,,,,,,63,50
+25449,3,221.0,Tezenis Verona,Andrea Loro,foul,,0,,,,,,,,,,63,50
+25449,3,221.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Federico Poser,63,50
+25449,3,221.0,Nutribullet Treviso Basket,Alessandro Cappelletti,ft,made,1,,,,,,,,,,64,50
+25449,3,211.0,Tezenis Verona,Milan Barbitch,shot,made,3,3pt,23.0,12.0,Lorenzo Ambrosin,,,,,,64,53
+25449,3,197.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,made,3,3pt,68.0,68.0,,,,,,,67,53
+25449,3,189.0,Nutribullet Treviso Basket,Valentine Chery,foul,,0,,,,,,,,,,67,53
+25449,3,189.0,Tezenis Verona,Jermaine Samuels,ft,made,1,,,,,,,,,,67,54
+25449,3,189.0,Tezenis Verona,Jermaine Samuels,ft,missed,0,,,,,,,,,,67,54
+25449,3,189.0,Nutribullet Treviso Basket,Dewayne Russell,rebound,,0,,,,,,,def,,,67,54
+25449,3,173.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,made,3,3pt,70.0,29.0,,,,,,,70,54
+25449,3,170.0,Tezenis Verona,,timeout,,0,,,,,,,,,,70,54
+25449,3,162.0,Tezenis Verona,Lorenzo Ambrosin,shot,missed,0,3pt,27.0,21.0,,,,,,,70,54
+25449,3,162.0,Nutribullet Treviso Basket,Alessandro Cappelletti,rebound,,0,,,,,,,def,,,70,54
+25449,3,152.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,made,2,2pt,83.0,49.0,,,,,,,72,54
+25449,3,134.0,Nutribullet Treviso Basket,Valentine Chery,foul,,0,,,,,,,,,,72,54
+25449,3,134.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Brekkott Chapman,Valentine Chery,72,54
+25449,3,134.0,Tezenis Verona,Jermaine Samuels,ft,missed,0,,,,,,,,,,72,54
+25449,3,134.0,Tezenis Verona,Jermaine Samuels,ft,made,1,,,,,,,,,,72,55
+25449,3,124.0,Nutribullet Treviso Basket,Federico Miaschi,shot,missed,0,3pt,94.0,4.0,,,,,,,72,55
+25449,3,124.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,off,,,72,55
+25449,3,116.0,Tezenis Verona,Federico Zampini,foul,,0,,,,,,,,,,72,55
+25449,3,116.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Jp Macura,Dewayne Russell,72,55
+25449,3,102.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,missed,0,2pt,88.0,29.0,,,,,,,72,55
+25449,3,102.0,Tezenis Verona,Federico Zampini,rebound,,0,,,,,,,def,,,72,55
+25449,3,94.0,Tezenis Verona,Jermaine Samuels,shot,made,2,2pt,6.0,49.0,Federico Zampini,,,,,,72,57
+25449,3,75.0,Nutribullet Treviso Basket,Brekkott Chapman,turnover,,0,,,,,,Lorenzo Ambrosin,,,,72,57
+25449,3,72.0,Nutribullet Treviso Basket,Alessandro Cappelletti,foul,,0,,,,,,,,,,72,57
+25449,3,72.0,Nutribullet Treviso Basket,,timeout,,0,,,,,,,,,,72,57
+25449,3,72.0,Tezenis Verona,Federico Zampini,ft,missed,0,,,,,,,,,,72,57
+25449,3,72.0,Tezenis Verona,Federico Zampini,ft,missed,0,,,,,,,,,,72,57
+25449,3,72.0,Tezenis Verona,Federico Zampini,foul,,0,,,,,,,,,,72,57
+25449,3,72.0,Nutribullet Treviso Basket,Alessandro Cappelletti,ft,made,1,,,,,,,,,,73,57
+25449,3,72.0,Nutribullet Treviso Basket,Alessandro Cappelletti,ft,made,1,,,,,,,,,,74,57
+25449,3,66.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,3pt,92.0,98.0,,,,,,,74,57
+25449,3,66.0,Nutribullet Treviso Basket,,rebound,,0,,,,,,,off,,,74,57
+25449,3,61.0,Nutribullet Treviso Basket,Federico Miaschi,shot,made,2,2pt,82.0,37.0,,,,,,,76,57
+25449,3,39.0,Nutribullet Treviso Basket,Jp Macura,foul,,0,,,,,,,,,,76,57
+25449,3,39.0,Tezenis Verona,Milan Barbitch,ft,made,1,,,,,,,,,,76,58
+25449,3,39.0,Tezenis Verona,Milan Barbitch,ft,made,1,,,,,,,,,,76,59
+25449,3,26.0,Tezenis Verona,Jermaine Samuels,foul,,0,,,,,,,,,,76,59
+25449,3,26.0,Nutribullet Treviso Basket,Jp Macura,ft,missed,0,,,,,,,,,,76,59
+25449,3,26.0,Nutribullet Treviso Basket,Jp Macura,ft,made,1,,,,,,,,,,77,59
+25449,3,26.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Chico Carter,Jp Macura,77,59
+25449,3,9.0,Tezenis Verona,Andrew Andrews,shot,made,2,2pt,6.0,47.0,,,,,,,77,61
+25449,3,1.0,Nutribullet Treviso Basket,Brekkott Chapman,turnover,,0,,,,,,Jermaine Samuels,,,,77,61
+25449,3,26.0,Tezenis Verona,,sub,,0,,,,,,,,Andrew Andrews,Federico Zampini,77,59
+25449,4,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Dewayne Russell,Matteo Chillo,77,61
+25449,4,600.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Valentine Chery,,77,61
+25449,4,580.0,Nutribullet Treviso Basket,Valentine Chery,shot,made,2,2pt,94.0,53.0,Alessandro Cappelletti,,,,,,79,61
+25449,4,564.0,Tezenis Verona,Milan Barbitch,shot,missed,0,3pt,30.0,37.0,,,,,,,79,61
+25449,4,564.0,Tezenis Verona,Lorenzo Ambrosin,rebound,,0,,,,,,,off,,,79,61
+25449,4,558.0,Tezenis Verona,Andrew Andrews,shot,missed,0,3pt,24.0,15.0,,,,,,,79,61
+25449,4,558.0,Nutribullet Treviso Basket,,rebound,,0,,,,,,,def,,,79,61
+25449,4,547.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,missed,0,3pt,72.0,81.0,,,,,,,79,61
+25449,4,547.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,79,61
+25449,4,540.0,Tezenis Verona,Milan Barbitch,shot,made,2,2pt,5.0,48.0,,,,,,,79,63
+25449,4,540.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Poser,Andrea Loro,79,63
+25449,4,540.0,Nutribullet Treviso Basket,Chico Carter,foul,,0,,,,,,,,,,79,63
+25449,4,540.0,Tezenis Verona,Milan Barbitch,ft,made,1,,,,,,,,,,79,64
+25449,4,526.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,missed,0,3pt,73.0,79.0,,,,,,,79,64
+25449,4,526.0,Tezenis Verona,Andrew Andrews,rebound,,0,,,,,,,def,,,79,64
+25449,4,516.0,Tezenis Verona,Milan Barbitch,shot,made,2,2pt,5.0,49.0,,,,,,,79,66
+25449,4,516.0,Nutribullet Treviso Basket,,timeout,,0,,,,,,,,,,79,66
+25449,4,516.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Jp Macura,Chico Carter,79,66
+25449,4,505.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,79,66
+25449,4,502.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,made,2,2pt,78.0,52.0,Alessandro Cappelletti,,,,,,81,66
+25449,4,496.0,Nutribullet Treviso Basket,Valentine Chery,foul,,0,,,,,,,,,,81,66
+25449,4,496.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Matteo Chillo,Valentine Chery,81,66
+25449,4,496.0,Tezenis Verona,,sub,,0,,,,,,,,C.J. Massinburg,Lorenzo Ambrosin,81,66
+25449,4,488.0,Tezenis Verona,Federico Poser,shot,made,2,2pt,5.0,33.0,Milan Barbitch,,,,,,81,68
+25449,4,476.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,missed,0,2pt,81.0,53.0,,,,,,,81,68
+25449,4,476.0,Tezenis Verona,Jermaine Samuels,rebound,,0,,,,,,,def,,,81,68
+25449,4,467.0,Tezenis Verona,Milan Barbitch,shot,made,3,3pt,11.0,5.0,Andrew Andrews,,,,,,81,71
+25449,4,451.0,Tezenis Verona,,sub,,0,,,,,,,,Federico Zampini,Jermaine Samuels,81,71
+25449,4,441.0,Nutribullet Treviso Basket,Matteo Chillo,shot,made,2,2pt,93.0,47.0,Dewayne Russell,,,,,,83,71
+25449,4,419.0,Tezenis Verona,Andrew Andrews,turnover,,0,,,,,,Matteo Chillo,,,,83,71
+25449,4,415.0,Nutribullet Treviso Basket,Dewayne Russell,shot,made,2,2pt,95.0,51.0,Alessandro Cappelletti,,,,,,85,71
+25449,4,415.0,Tezenis Verona,,timeout,,0,,,,,,,,,,85,71
+25449,4,392.0,Tezenis Verona,Andrew Andrews,shot,made,2,2pt,5.0,48.0,,,,,,,85,73
+25449,4,377.0,Nutribullet Treviso Basket,Brekkott Chapman,foul,,0,,,,,,,,,,85,73
+25449,4,377.0,Nutribullet Treviso Basket,Brekkott Chapman,turnover,,0,,,,,,,,,,85,73
+25449,4,357.0,Tezenis Verona,Andrew Andrews,shot,missed,0,3pt,32.0,59.0,,,,,,,85,73
+25449,4,357.0,Nutribullet Treviso Basket,Brekkott Chapman,rebound,,0,,,,,,,def,,,85,73
+25449,4,340.0,Nutribullet Treviso Basket,Matteo Chillo,shot,made,2,2pt,93.0,59.0,Dewayne Russell,,,,,,87,73
+25449,4,327.0,Tezenis Verona,Federico Zampini,shot,made,3,3pt,28.0,75.0,,,,,,,87,76
+25449,4,306.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,87,76
+25449,4,306.0,Tezenis Verona,Andrew Andrews,foul,,0,,,,,,,,,,87,76
+25449,4,306.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,88,76
+25449,4,306.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,Andrew Andrews,88,76
+25449,4,306.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,89,76
+25449,4,306.0,Nutribullet Treviso Basket,Dewayne Russell,ft,made,1,,,,,,,,,,90,76
+25449,4,306.0,Tezenis Verona,,sub,,0,,,,,,,,Jermaine Samuels,Milan Barbitch,90,76
+25449,4,295.0,Tezenis Verona,Jermaine Samuels,shot,made,3,3pt,31.0,59.0,Federico Zampini,,,,,,90,79
+25449,4,271.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,missed,0,2pt,91.0,51.0,,,,,,,90,79
+25449,4,271.0,Tezenis Verona,Jermaine Samuels,rebound,,0,,,,,,,def,,,90,79
+25449,4,266.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,15.0,95.0,,,,,,,90,79
+25449,4,266.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,off,,,90,79
+25449,4,261.0,Tezenis Verona,Jermaine Samuels,shot,made,3,3pt,30.0,37.0,Andrea Loro,,,,,,90,82
+25449,4,260.0,Nutribullet Treviso Basket,,timeout,,0,,,,,,,,,,90,82
+25449,4,260.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Chico Carter,Dewayne Russell,90,82
+25449,4,244.0,Tezenis Verona,Federico Zampini,foul,,0,,,,,,,,,,90,82
+25449,4,237.0,Nutribullet Treviso Basket,Brekkott Chapman,shot,missed,0,2pt,86.0,43.0,,,,,,,90,82
+25449,4,237.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,90,82
+25449,4,225.0,Tezenis Verona,Federico Poser,foul,,0,,,,,,,,,,90,82
+25449,4,225.0,Tezenis Verona,Federico Poser,turnover,,0,,,,,,,,,,90,82
+25449,4,219.0,Nutribullet Treviso Basket,Matteo Chillo,shot,made,2,2pt,94.0,56.0,Alessandro Cappelletti,,,,,,92,82
+25449,4,203.0,Tezenis Verona,C.J. Massinburg,shot,made,3,3pt,27.0,27.0,,,,,,,92,85
+25449,4,182.0,Nutribullet Treviso Basket,Matteo Chillo,shot,made,2,2pt,95.0,51.0,Alessandro Cappelletti,,,,,,94,85
+25449,4,171.0,Tezenis Verona,Federico Zampini,turnover,,0,,,,,,,,,,94,85
+25449,4,171.0,Tezenis Verona,,sub,,0,,,,,,,,Lorenzo Ambrosin,Andrea Loro,94,85
+25449,4,162.0,Nutribullet Treviso Basket,Alessandro Cappelletti,shot,missed,0,2pt,92.0,59.0,,,,,,,94,85
+25449,4,162.0,Nutribullet Treviso Basket,Matteo Chillo,rebound,,0,,,,,,,off,,,94,85
+25449,4,159.0,Tezenis Verona,Lorenzo Ambrosin,foul,,0,,,,,,,,,,94,85
+25449,4,159.0,Tezenis Verona,,sub,,0,,,,,,,,Andrea Loro,Lorenzo Ambrosin,94,85
+25449,4,159.0,Nutribullet Treviso Basket,Brekkott Chapman,ft,made,1,,,,,,,,,,95,85
+25449,4,159.0,Nutribullet Treviso Basket,Brekkott Chapman,ft,missed,0,,,,,,,,,,95,85
+25449,4,159.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,95,85
+25449,4,159.0,Tezenis Verona,C.J. Massinburg,shot,made,2,2pt,5.0,52.0,Federico Poser,,,,,,95,87
+25449,4,159.0,Nutribullet Treviso Basket,Matteo Chillo,shot,made,2,2pt,94.0,56.0,Alessandro Cappelletti,,,,,,97,87
+25449,4,159.0,Tezenis Verona,Federico Poser,shot,made,2,2pt,7.0,67.0,,,,,,,97,89
+25449,4,107.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Federico Miaschi,Brekkott Chapman,97,89
+25449,4,94.0,Nutribullet Treviso Basket,Jp Macura,shot,missed,0,2pt,93.0,48.0,,,,,,,97,89
+25449,4,94.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,97,89
+25449,4,85.0,Nutribullet Treviso Basket,Jp Macura,foul,,0,,,,,,,,,,97,89
+25449,4,85.0,Nutribullet Treviso Basket,Jp Macura,foul,,0,,,,,,,,,,97,89
+25449,4,85.0,Tezenis Verona,Federico Zampini,ft,missed,0,,,,,,,,,,97,89
+25449,4,85.0,Nutribullet Treviso Basket,,sub,,0,,,,,,,,Dewayne Russell,Jp Macura,97,89
+25449,4,85.0,Tezenis Verona,Jermaine Samuels,ft,missed,0,,,,,,,,,,97,89
+25449,4,85.0,Tezenis Verona,Jermaine Samuels,ft,missed,0,,,,,,,,,,97,89
+25449,4,85.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,off,,,97,89
+25449,4,85.0,Tezenis Verona,Andrea Loro,shot,made,2,2pt,4.0,51.0,,,,,,,97,91
+25449,4,65.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,2pt,89.0,52.0,,,,,,,97,91
+25449,4,65.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,def,,,97,91
+25449,4,59.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,3.0,4.0,,,,,,,97,91
+25449,4,59.0,Nutribullet Treviso Basket,Alessandro Cappelletti,rebound,,0,,,,,,,def,,,97,91
+25449,4,53.0,Tezenis Verona,Andrea Loro,foul,,0,,,,,,,,,,97,91
+25449,4,53.0,Nutribullet Treviso Basket,Alessandro Cappelletti,ft,made,1,,,,,,,,,,98,91
+25449,4,53.0,Nutribullet Treviso Basket,Alessandro Cappelletti,ft,made,1,,,,,,,,,,99,91
+25449,4,46.0,Tezenis Verona,Jermaine Samuels,shot,missed,0,3pt,29.0,26.0,,,,,,,99,91
+25449,4,46.0,Tezenis Verona,C.J. Massinburg,rebound,,0,,,,,,,off,,,99,91
+25449,4,40.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,27.0,79.0,,,,,,,99,91
+25449,4,40.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,off,,,99,91
+25449,4,40.0,Tezenis Verona,Andrea Loro,shot,made,2,2pt,27.0,79.0,,,,,,,99,93
+25449,4,14.0,Nutribullet Treviso Basket,Dewayne Russell,shot,missed,0,3pt,76.0,87.0,,,,,,,99,93
+25449,4,14.0,Tezenis Verona,Andrea Loro,rebound,,0,,,,,,,def,,,99,93
+25449,4,9.0,Nutribullet Treviso Basket,Alessandro Cappelletti,foul,,0,,,,,,,,,,99,93
+25449,4,9.0,Tezenis Verona,Andrea Loro,ft,made,1,,,,,,,,,,99,94
+25449,4,9.0,Tezenis Verona,Andrea Loro,ft,missed,0,,,,,,,,,,99,94
+25449,4,9.0,Tezenis Verona,,rebound,,0,,,,,,,off,,,99,94
+25449,4,8.0,Tezenis Verona,C.J. Massinburg,shot,missed,0,3pt,8.0,98.0,,,,,,,99,94
+25449,4,8.0,Nutribullet Treviso Basket,Alessandro Cappelletti,rebound,,0,,,,,,,def,,,99,94
+25449,4,4.0,Tezenis Verona,Federico Zampini,foul,,0,,,,,,,,,,99,94
+25449,4,0.0,Nutribullet Treviso Basket,Alessandro Cappelletti,ft,made,1,,,,,,,,,,100,94
+25449,4,0.0,Nutribullet Treviso Basket,Alessandro Cappelletti,ft,made,1,,,,,,,,,,101,94
+25449,4,2.0,Tezenis Verona,Andrea Loro,shot,missed,0,3pt,24.0,86.0,,,,,,,99,94
+25449,4,2.0,Nutribullet Treviso Basket,Alessandro Cappelletti,rebound,,0,,,,,,,def,,,99,94
+25450,1,588.0,Armani Olimpia Milano,Ousmane Diop,foul,,0,,,,,,,,,,0,0
+25450,1,588.0,Umana Reyer Venezia,Sir'Jabari Rice,ft,missed,0,,,,,,,,,,0,0
+25450,1,588.0,Umana Reyer Venezia,Sir'Jabari Rice,ft,made,1,,,,,,,,,,1,0
+25450,1,580.0,Umana Reyer Venezia,Sir'Jabari Rice,foul,,0,,,,,,,,,,1,0
+25450,1,571.0,Armani Olimpia Milano,Jason Burnell,shot,missed,0,3pt,17.0,6.0,,,,,,,1,0
+25450,1,571.0,Umana Reyer Venezia,,rebound,,0,,,,,,,def,,,1,0
+25450,1,559.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,2pt,80.0,49.0,,,,,,,1,0
+25450,1,559.0,Armani Olimpia Milano,Alec Peters,rebound,,0,,,,,,,def,,,1,0
+25450,1,553.0,Umana Reyer Venezia,Kyle Wiltjer,foul,,0,,,,,,,,,,1,0
+25450,1,539.0,Armani Olimpia Milano,Devon Hall,shot,made,2,2pt,20.0,64.0,,,,,,,1,2
+25450,1,525.0,Umana Reyer Venezia,Kyle Wiltjer,shot,missed,0,3pt,93.0,2.0,,,,,,,1,2
+25450,1,525.0,Armani Olimpia Milano,R.J. Cole,rebound,,0,,,,,,,def,,,1,2
+25450,1,517.0,Armani Olimpia Milano,R.J. Cole,shot,missed,0,2pt,7.0,37.0,,,,,,,1,2
+25450,1,517.0,Armani Olimpia Milano,Ousmane Diop,rebound,,0,,,,,,,off,,,1,2
+25450,1,517.0,Armani Olimpia Milano,Ousmane Diop,shot,missed,0,2pt,7.0,37.0,,,,,,,1,2
+25450,1,517.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,def,,,1,2
+25450,1,504.0,Umana Reyer Venezia,Kyle Wiltjer,shot,missed,0,2pt,89.0,46.0,,,,,,,1,2
+25450,1,504.0,Umana Reyer Venezia,Kyle Wiltjer,rebound,,0,,,,,,,off,,,1,2
+25450,1,501.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,2,2pt,95.0,55.0,,,,,,,3,2
+25450,1,482.0,Armani Olimpia Milano,Devon Hall,shot,made,2,2pt,6.0,54.0,,,,,,,3,4
+25450,1,466.0,Umana Reyer Venezia,Jordan Parks,turnover,,0,,,,,,R.J. Cole,,,,3,4
+25450,1,458.0,Armani Olimpia Milano,R.J. Cole,shot,missed,0,2pt,9.0,56.0,,,,,,,3,4
+25450,1,458.0,Umana Reyer Venezia,,rebound,,0,,,,,,,def,,,3,4
+25450,1,445.0,Umana Reyer Venezia,Glynn Watson,shot,made,3,3pt,76.0,91.0,Sir'Jabari Rice,,,,,,6,4
+25450,1,425.0,Armani Olimpia Milano,R.J. Cole,shot,made,2,2pt,19.0,65.0,,,,,,,6,6
+25450,1,425.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,6,6
+25450,1,425.0,Armani Olimpia Milano,R.J. Cole,ft,made,1,,,,,,,,,,6,7
+25450,1,415.0,Umana Reyer Venezia,Jordan Parks,shot,missed,0,2pt,90.0,50.0,,,,,,,6,7
+25450,1,415.0,Armani Olimpia Milano,R.J. Cole,rebound,,0,,,,,,,def,,,6,7
+25450,1,409.0,Umana Reyer Venezia,Glynn Watson,foul,,0,,,,,,,,,,6,7
+25450,1,409.0,Armani Olimpia Milano,Alec Peters,ft,made,1,,,,,,,,,,6,8
+25450,1,409.0,Armani Olimpia Milano,Alec Peters,ft,made,1,,,,,,,,,,6,9
+25450,1,390.0,Umana Reyer Venezia,Glynn Watson,shot,made,3,3pt,68.0,51.0,,,,,,,9,9
+25450,1,370.0,Armani Olimpia Milano,Ousmane Diop,turnover,,0,,,,,,,,,,9,9
+25450,1,357.0,Armani Olimpia Milano,R.J. Cole,foul,,0,,,,,,,,,,9,9
+25450,1,348.0,Umana Reyer Venezia,Jordan Parks,shot,made,3,3pt,90.0,98.0,Glynn Watson,,,,,,12,9
+25450,1,328.0,Armani Olimpia Milano,Ousmane Diop,shot,missed,0,2pt,13.0,58.0,,,,,,,12,9
+25450,1,328.0,Umana Reyer Venezia,Sir'Jabari Rice,rebound,,0,,,,,,,def,,,12,9
+25450,1,323.0,Umana Reyer Venezia,Sir'Jabari Rice,turnover,,0,,,,,,,,,,12,9
+25450,1,310.0,Armani Olimpia Milano,Ousmane Diop,shot,made,2,2pt,7.0,56.0,Alec Peters,,,,,,12,11
+25450,1,292.0,Umana Reyer Venezia,Sir'Jabari Rice,shot,missed,0,2pt,92.0,51.0,,,,,,,12,11
+25450,1,292.0,Armani Olimpia Milano,Ousmane Diop,rebound,,0,,,,,,,def,,,12,11
+25450,1,279.0,Armani Olimpia Milano,Jason Burnell,shot,made,2,2pt,6.0,57.0,,,,,,,12,13
+25450,1,267.0,Armani Olimpia Milano,Jason Burnell,foul,,0,,,,,,,,,,12,13
+25450,1,267.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Leandro Bolmaro,Ousmane Diop,12,13
+25450,1,267.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Ze'Rik Onyema,Ousmane Diop,12,13
+25450,1,267.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Leonardo Candi,Sir'Jabari Rice,12,13
+25450,1,256.0,Armani Olimpia Milano,Leandro Bolmaro,foul,,0,,,,,,,,,,12,13
+25450,1,256.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sasha Grant,Kyle Wiltjer,12,13
+25450,1,256.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,13,13
+25450,1,256.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,14,13
+25450,1,256.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,15,13
+25450,1,231.0,Armani Olimpia Milano,Alec Peters,shot,missed,0,3pt,5.0,97.0,,,,,,,15,13
+25450,1,231.0,Umana Reyer Venezia,Jordan Parks,rebound,,0,,,,,,,def,,,15,13
+25450,1,211.0,Armani Olimpia Milano,Ze'Rik Onyema,foul,,0,,,,,,,,,,15,13
+25450,1,211.0,Umana Reyer Venezia,Leonardo Candi,ft,made,1,,,,,,,,,,16,13
+25450,1,211.0,Umana Reyer Venezia,Leonardo Candi,ft,made,1,,,,,,,,,,17,13
+25450,1,211.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Giovanni De Nicolao,Jason Burnell,17,13
+25450,1,211.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Stefano Tonut,,17,13
+25450,1,199.0,Armani Olimpia Milano,Leandro Bolmaro,shot,made,2,2pt,5.0,46.0,,,,,,,17,15
+25450,1,182.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,95.0,50.0,,,,,,,19,15
+25450,1,162.0,Armani Olimpia Milano,R.J. Cole,shot,missed,0,2pt,14.0,28.0,,,,,,,19,15
+25450,1,162.0,Umana Reyer Venezia,Jordan Parks,rebound,,0,,,,,,,def,,,19,15
+25450,1,145.0,Umana Reyer Venezia,Sasha Grant,shot,missed,0,2pt,87.0,58.0,,,,,,,19,15
+25450,1,145.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,off,,,19,15
+25450,1,141.0,Armani Olimpia Milano,R.J. Cole,foul,,0,,,,,,,,,,19,15
+25450,1,141.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Octavio Maretto,R.J. Cole,19,15
+25450,1,141.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Darius Thompson,,19,15
+25450,1,141.0,Umana Reyer Venezia,Amedeo Tessitori,ft,made,1,,,,,,,,,,20,15
+25450,1,141.0,Umana Reyer Venezia,Amedeo Tessitori,ft,made,1,,,,,,,,,,21,15
+25450,1,127.0,Armani Olimpia Milano,Ze'Rik Onyema,shot,missed,0,2pt,6.0,43.0,,,,,,,21,15
+25450,1,127.0,Umana Reyer Venezia,Giovanni De Nicolao,rebound,,0,,,,,,,def,,,21,15
+25450,1,118.0,Umana Reyer Venezia,Octavio Maretto,shot,missed,0,3pt,94.0,97.0,,,,,,,21,15
+25450,1,118.0,Armani Olimpia Milano,Stefano Tonut,rebound,,0,,,,,,,def,,,21,15
+25450,1,105.0,Armani Olimpia Milano,Leandro Bolmaro,shot,missed,0,3pt,23.0,86.0,,,,,,,21,15
+25450,1,105.0,Armani Olimpia Milano,Alec Peters,rebound,,0,,,,,,,off,,,21,15
+25450,1,93.0,Armani Olimpia Milano,Leandro Bolmaro,shot,missed,0,2pt,18.0,37.0,,,,,,,21,15
+25450,1,93.0,Armani Olimpia Milano,,rebound,,0,,,,,,,off,,,21,15
+25450,1,93.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Enoch Boakye,Amedeo Tessitori,21,15
+25450,1,87.0,Armani Olimpia Milano,Alec Peters,shot,made,3,3pt,17.0,7.0,Darius Thompson,,,,,,21,18
+25450,1,66.0,Umana Reyer Venezia,Enoch Boakye,shot,made,2,2pt,94.0,47.0,Leonardo Candi,,,,,,23,18
+25450,1,56.0,Umana Reyer Venezia,Octavio Maretto,foul,,0,,,,,,,,,,23,18
+25450,1,56.0,Armani Olimpia Milano,Leandro Bolmaro,ft,made,1,,,,,,,,,,23,19
+25450,1,56.0,Armani Olimpia Milano,Leandro Bolmaro,ft,made,1,,,,,,,,,,23,20
+25450,1,46.0,Umana Reyer Venezia,Giovanni De Nicolao,shot,missed,0,2pt,92.0,42.0,,Ze'Rik Onyema,,,,,23,20
+25450,1,46.0,Armani Olimpia Milano,Darius Thompson,rebound,,0,,,,,,,def,,,23,20
+25450,1,37.0,Armani Olimpia Milano,Leandro Bolmaro,shot,made,3,3pt,8.0,98.0,Stefano Tonut,,,,,,23,23
+25450,1,9.0,Umana Reyer Venezia,Octavio Maretto,shot,made,2,2pt,80.0,36.0,,,,,,,25,23
+25450,2,600.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Giampaolo Ricci,Alec Peters,25,23
+25450,2,587.0,Armani Olimpia Milano,Darius Thompson,shot,missed,0,2pt,5.0,44.0,,,,,,,25,23
+25450,2,587.0,Umana Reyer Venezia,Octavio Maretto,rebound,,0,,,,,,,def,,,25,23
+25450,2,576.0,Armani Olimpia Milano,Leandro Bolmaro,foul,,0,,,,,,,,,,25,23
+25450,2,570.0,Umana Reyer Venezia,Giovanni De Nicolao,turnover,,0,,,,,,,,,,25,23
+25450,2,560.0,Armani Olimpia Milano,Ze'Rik Onyema,shot,missed,0,2pt,6.0,50.0,,,,,,,25,23
+25450,2,560.0,Armani Olimpia Milano,Stefano Tonut,rebound,,0,,,,,,,off,,,25,23
+25450,2,555.0,Umana Reyer Venezia,Enoch Boakye,foul,,0,,,,,,,,,,25,23
+25450,2,540.0,Armani Olimpia Milano,,turnover,,0,,,,,,,,,,25,23
+25450,2,530.0,Umana Reyer Venezia,Giovanni De Nicolao,turnover,,0,,,,,,Leandro Bolmaro,,,,25,23
+25450,2,525.0,Armani Olimpia Milano,Leandro Bolmaro,turnover,,0,,,,,,,,,,25,23
+25450,2,525.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Ky Bowman,Giovanni De Nicolao,25,23
+25450,2,525.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Diego Flaccadori,Leandro Bolmaro,25,23
+25450,2,513.0,Umana Reyer Venezia,Enoch Boakye,shot,made,2,2pt,95.0,50.0,Leonardo Candi,,,,,,27,23
+25450,2,509.0,Armani Olimpia Milano,,timeout,,0,,,,,,,,,,27,23
+25450,2,509.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Ousmane Diop,Ze'Rik Onyema,27,23
+25450,2,496.0,Armani Olimpia Milano,Giampaolo Ricci,shot,missed,0,3pt,31.0,59.0,,,,,,,27,23
+25450,2,496.0,Umana Reyer Venezia,Ky Bowman,rebound,,0,,,,,,,def,,,27,23
+25450,2,486.0,Armani Olimpia Milano,Ousmane Diop,foul,,0,,,,,,,,,,27,23
+25450,2,471.0,Armani Olimpia Milano,Diego Flaccadori,foul,,0,,,,,,,,,,27,23
+25450,2,471.0,Umana Reyer Venezia,Enoch Boakye,shot,made,2,2pt,94.0,50.0,Leonardo Candi,,,,,,29,23
+25450,2,461.0,Armani Olimpia Milano,Darius Thompson,shot,missed,0,3pt,15.0,5.0,,,,,,,29,23
+25450,2,461.0,Umana Reyer Venezia,Leonardo Candi,rebound,,0,,,,,,,def,,,29,23
+25450,2,448.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,3pt,75.0,85.0,,,,,,,29,23
+25450,2,448.0,Umana Reyer Venezia,Octavio Maretto,rebound,,0,,,,,,,off,,,29,23
+25450,2,439.0,Umana Reyer Venezia,Octavio Maretto,shot,made,3,3pt,91.0,97.0,Sasha Grant,,,,,,32,23
+25450,2,413.0,Armani Olimpia Milano,Ousmane Diop,shot,missed,0,2pt,12.0,75.0,,,,,,,32,23
+25450,2,413.0,Umana Reyer Venezia,Octavio Maretto,rebound,,0,,,,,,,def,,,32,23
+25450,2,395.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,2pt,86.0,29.0,,,,,,,32,23
+25450,2,395.0,Armani Olimpia Milano,Ousmane Diop,rebound,,0,,,,,,,def,,,32,23
+25450,2,380.0,Armani Olimpia Milano,Stefano Tonut,shot,made,2,2pt,21.0,52.0,,,,,,,32,25
+25450,2,378.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,32,25
+25450,2,378.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sir'Jabari Rice,Octavio Maretto,32,25
+25450,2,378.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Amedeo Tessitori,Octavio Maretto,32,25
+25450,2,378.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Devon Hall,Octavio Maretto,32,25
+25450,2,378.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Ousmane Diop,Darius Thompson,32,25
+25450,2,376.0,Umana Reyer Venezia,Sir'Jabari Rice,shot,made,2,2pt,93.0,57.0,,,,,,,34,25
+25450,2,357.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,34,25
+25450,2,357.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Glynn Watson,Leonardo Candi,34,25
+25450,2,351.0,Armani Olimpia Milano,Giampaolo Ricci,shot,made,3,3pt,21.0,92.0,Diego Flaccadori,,,,,,34,28
+25450,2,329.0,Umana Reyer Venezia,Sasha Grant,shot,made,2,2pt,95.0,54.0,,,,,,,36,28
+25450,2,329.0,Armani Olimpia Milano,Giampaolo Ricci,foul,,0,,,,,,,,,,36,28
+25450,2,329.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Leandro Bolmaro,Stefano Tonut,36,28
+25450,2,329.0,Umana Reyer Venezia,Sasha Grant,ft,made,1,,,,,,,,,,37,28
+25450,2,329.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Kyle Wiltjer,Sasha Grant,37,28
+25450,2,312.0,Armani Olimpia Milano,Devon Hall,shot,missed,0,2pt,24.0,50.0,,,,,,,37,28
+25450,2,312.0,Umana Reyer Venezia,Glynn Watson,rebound,,0,,,,,,,def,,,37,28
+25450,2,296.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,2pt,92.0,55.0,,,,,,,37,28
+25450,2,296.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,off,,,37,28
+25450,2,290.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,84.0,52.0,,,,,,,39,28
+25450,2,264.0,Armani Olimpia Milano,Leandro Bolmaro,shot,made,2,2pt,6.0,46.0,,,,,,,39,30
+25450,2,264.0,Umana Reyer Venezia,Ky Bowman,foul,,0,,,,,,,,,,39,30
+25450,2,264.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Jason Burnell,Giampaolo Ricci,39,30
+25450,2,264.0,Armani Olimpia Milano,Leandro Bolmaro,ft,made,1,,,,,,,,,,39,31
+25450,2,244.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,2,2pt,94.0,56.0,Amedeo Tessitori,,,,,,41,31
+25450,2,232.0,Armani Olimpia Milano,Diego Flaccadori,shot,missed,0,2pt,19.0,67.0,,,,,,,41,31
+25450,2,232.0,Armani Olimpia Milano,Diego Flaccadori,rebound,,0,,,,,,,off,,,41,31
+25450,2,219.0,Armani Olimpia Milano,Jason Burnell,shot,made,3,3pt,23.0,9.0,,,,,,,41,34
+25450,2,199.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,3,3pt,88.0,97.0,Glynn Watson,,,,,,44,34
+25450,2,183.0,Armani Olimpia Milano,Devon Hall,turnover,,0,,,,,,Ky Bowman,,,,44,34
+25450,2,167.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,88.0,64.0,Sir'Jabari Rice,,,,,,46,34
+25450,2,164.0,Armani Olimpia Milano,,timeout,,0,,,,,,,,,,46,34
+25450,2,164.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Jordan Parks,Ky Bowman,46,34
+25450,2,164.0,Armani Olimpia Milano,,sub,,0,,,,,,,,R.J. Cole,Ky Bowman,46,34
+25450,2,146.0,Armani Olimpia Milano,R.J. Cole,shot,made,2,2pt,14.0,57.0,,,,,,,46,36
+25450,2,126.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,94.0,48.0,Glynn Watson,,,,,,48,36
+25450,2,113.0,Armani Olimpia Milano,Ousmane Diop,shot,made,2,2pt,6.0,53.0,Jason Burnell,,,,,,48,38
+25450,2,86.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,48,38
+25450,2,86.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Giampaolo Ricci,Ousmane Diop,48,38
+25450,2,73.0,Umana Reyer Venezia,Amedeo Tessitori,turnover,,0,,,,,,Giampaolo Ricci,,,,48,38
+25450,2,60.0,Umana Reyer Venezia,Sir'Jabari Rice,foul,,0,,,,,,,,,,48,38
+25450,2,60.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sasha Grant,Amedeo Tessitori,48,38
+25450,2,56.0,Armani Olimpia Milano,Devon Hall,turnover,,0,,,,,,Sasha Grant,,,,48,38
+25450,2,48.0,Umana Reyer Venezia,Sir'Jabari Rice,shot,missed,0,2pt,93.0,47.0,,,,,,,48,38
+25450,2,48.0,Umana Reyer Venezia,Kyle Wiltjer,rebound,,0,,,,,,,off,,,48,38
+25450,2,48.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,2,2pt,93.0,47.0,,,,,,,50,38
+25450,2,31.0,Armani Olimpia Milano,R.J. Cole,shot,made,2,2pt,5.0,48.0,,,,,,,50,40
+25450,2,17.0,Armani Olimpia Milano,R.J. Cole,foul,,0,,,,,,,,,,50,40
+25450,2,17.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Leonardo Candi,Sir'Jabari Rice,50,40
+25450,2,17.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,51,40
+25450,2,17.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,52,40
+25450,2,17.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Alec Peters,Jason Burnell,52,40
+25450,2,4.0,Armani Olimpia Milano,Alec Peters,shot,missed,0,3pt,25.0,12.0,,,,,,,52,40
+25450,2,4.0,Umana Reyer Venezia,Jordan Parks,rebound,,0,,,,,,,def,,,52,40
+25450,3,600.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sir'Jabari Rice,Leonardo Candi,52,40
+25450,3,600.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Amedeo Tessitori,Leonardo Candi,52,40
+25450,3,600.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Jason Burnell,Leonardo Candi,52,40
+25450,3,600.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Ze'Rik Onyema,Leonardo Candi,52,40
+25450,3,600.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Darius Thompson,Leonardo Candi,52,40
+25450,3,586.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,2pt,25.0,62.0,,,,,,,52,40
+25450,3,586.0,Armani Olimpia Milano,Ze'Rik Onyema,rebound,,0,,,,,,,def,,,52,40
+25450,3,573.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,52,40
+25450,3,573.0,Armani Olimpia Milano,Leandro Bolmaro,ft,made,1,,,,,,,,,,52,41
+25450,3,573.0,Armani Olimpia Milano,Leandro Bolmaro,ft,made,1,,,,,,,,,,52,42
+25450,3,547.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,9.0,50.0,Glynn Watson,,,,,,54,42
+25450,3,537.0,Armani Olimpia Milano,Ze'Rik Onyema,turnover,,0,,,,,,,,,,54,42
+25450,3,522.0,Umana Reyer Venezia,Sir'Jabari Rice,shot,missed,0,3pt,31.0,71.0,,,,,,,54,42
+25450,3,522.0,Armani Olimpia Milano,Leandro Bolmaro,rebound,,0,,,,,,,def,,,54,42
+25450,3,516.0,Armani Olimpia Milano,Darius Thompson,shot,made,3,3pt,87.0,96.0,Leandro Bolmaro,,,,,,54,45
+25450,3,500.0,Armani Olimpia Milano,Jason Burnell,foul,,0,,,,,,,,,,54,45
+25450,3,500.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Leonardo Candi,Glynn Watson,54,45
+25450,3,500.0,Umana Reyer Venezia,Jordan Parks,ft,made,1,,,,,,,,,,55,45
+25450,3,500.0,Umana Reyer Venezia,Jordan Parks,ft,made,1,,,,,,,,,,56,45
+25450,3,486.0,Armani Olimpia Milano,Jason Burnell,shot,made,3,3pt,93.0,97.0,Leandro Bolmaro,,,,,,56,48
+25450,3,467.0,Armani Olimpia Milano,Ze'Rik Onyema,foul,,0,,,,,,,,,,56,48
+25450,3,453.0,Umana Reyer Venezia,Jordan Parks,shot,missed,0,3pt,15.0,95.0,,,,,,,56,48
+25450,3,453.0,Armani Olimpia Milano,Ze'Rik Onyema,rebound,,0,,,,,,,def,,,56,48
+25450,3,442.0,Armani Olimpia Milano,Leandro Bolmaro,shot,made,3,3pt,93.0,98.0,Darius Thompson,,,,,,56,51
+25450,3,439.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,56,51
+25450,3,426.0,Armani Olimpia Milano,Leandro Bolmaro,foul,,0,,,,,,,,,,56,51
+25450,3,414.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,3,3pt,21.0,91.0,Amedeo Tessitori,,,,,,59,51
+25450,3,395.0,Armani Olimpia Milano,Leandro Bolmaro,shot,made,2,2pt,95.0,54.0,,,,,,,59,53
+25450,3,390.0,Armani Olimpia Milano,Darius Thompson,foul,,0,,,,,,,,,,59,53
+25450,3,381.0,Umana Reyer Venezia,Sir'Jabari Rice,shot,missed,0,2pt,7.0,27.0,,,,,,,59,53
+25450,3,381.0,Armani Olimpia Milano,Alec Peters,rebound,,0,,,,,,,def,,,59,53
+25450,3,368.0,Umana Reyer Venezia,Jordan Parks,foul,,0,,,,,,,,,,59,53
+25450,3,362.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,59,53
+25450,3,354.0,Armani Olimpia Milano,Darius Thompson,shot,made,3,3pt,68.0,51.0,Leandro Bolmaro,,,,,,59,56
+25450,3,336.0,Armani Olimpia Milano,Jason Burnell,foul,,0,,,,,,,,,,59,56
+25450,3,336.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Ky Bowman,Sir'Jabari Rice,59,56
+25450,3,336.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Glynn Watson,,59,56
+25450,3,336.0,Umana Reyer Venezia,Jordan Parks,ft,made,1,,,,,,,,,,60,56
+25450,3,336.0,Umana Reyer Venezia,Jordan Parks,ft,made,1,,,,,,,,,,61,56
+25450,3,316.0,Armani Olimpia Milano,Jason Burnell,shot,missed,0,3pt,73.0,13.0,,,,,,,61,56
+25450,3,316.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,def,,,61,56
+25450,3,304.0,Armani Olimpia Milano,Alec Peters,foul,,0,,,,,,,,,,61,56
+25450,3,304.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,62,56
+25450,3,304.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,63,56
+25450,3,292.0,Umana Reyer Venezia,Kyle Wiltjer,foul,,0,,,,,,,,,,63,56
+25450,3,292.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,63,56
+25450,3,292.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Enoch Boakye,Amedeo Tessitori,63,56
+25450,3,292.0,Armani Olimpia Milano,Jason Burnell,ft,made,1,,,,,,,,,,63,57
+25450,3,292.0,Armani Olimpia Milano,Jason Burnell,ft,missed,0,,,,,,,,,,63,57
+25450,3,292.0,Armani Olimpia Milano,,rebound,,0,,,,,,,off,,,63,57
+25450,3,292.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Ousmane Diop,Ze'Rik Onyema,63,57
+25450,3,282.0,Armani Olimpia Milano,Leandro Bolmaro,shot,made,2,2pt,94.0,64.0,,,,,,,63,59
+25450,3,257.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,3pt,29.0,81.0,,,,,,,63,59
+25450,3,257.0,Armani Olimpia Milano,Ousmane Diop,rebound,,0,,,,,,,def,,,63,59
+25450,3,245.0,Armani Olimpia Milano,Darius Thompson,shot,made,2,2pt,86.0,73.0,,,,,,,63,61
+25450,3,221.0,Umana Reyer Venezia,Kyle Wiltjer,shot,made,2,2pt,5.0,46.0,,,,,,,65,61
+25450,3,204.0,Armani Olimpia Milano,Alec Peters,shot,made,2,2pt,85.0,47.0,Darius Thompson,,,,,,65,63
+25450,3,186.0,Armani Olimpia Milano,Leandro Bolmaro,foul,,0,,,,,,,,,,65,63
+25450,3,186.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Devon Hall,Leandro Bolmaro,65,63
+25450,3,186.0,Umana Reyer Venezia,Kyle Wiltjer,ft,made,1,,,,,,,,,,66,63
+25450,3,186.0,Umana Reyer Venezia,Kyle Wiltjer,ft,made,1,,,,,,,,,,67,63
+25450,3,186.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Octavio Maretto,Jordan Parks,67,63
+25450,3,171.0,Armani Olimpia Milano,Alec Peters,shot,made,2,2pt,95.0,52.0,,,,,,,67,65
+25450,3,151.0,Umana Reyer Venezia,Kyle Wiltjer,foul,,0,,,,,,,,,,67,65
+25450,3,151.0,Umana Reyer Venezia,Kyle Wiltjer,turnover,,0,,,,,,,,,,67,65
+25450,3,151.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sasha Grant,Kyle Wiltjer,67,65
+25450,3,132.0,Armani Olimpia Milano,Alec Peters,shot,missed,0,3pt,74.0,82.0,,,,,,,67,65
+25450,3,132.0,Umana Reyer Venezia,Glynn Watson,rebound,,0,,,,,,,def,,,67,65
+25450,3,124.0,Umana Reyer Venezia,Octavio Maretto,shot,made,3,3pt,6.0,3.0,Ky Bowman,,,,,,70,65
+25450,3,120.0,Armani Olimpia Milano,,timeout,,0,,,,,,,,,,70,65
+25450,3,99.0,Armani Olimpia Milano,Alec Peters,shot,missed,0,2pt,79.0,67.0,,,,,,,70,65
+25450,3,99.0,Umana Reyer Venezia,Octavio Maretto,rebound,,0,,,,,,,def,,,70,65
+25450,3,88.0,Armani Olimpia Milano,Darius Thompson,foul,,0,,,,,,,,,,70,65
+25450,3,88.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Giampaolo Ricci,Alec Peters,70,65
+25450,3,88.0,Armani Olimpia Milano,,sub,,0,,,,,,,,R.J. Cole,Darius Thompson,70,65
+25450,3,88.0,Umana Reyer Venezia,Sasha Grant,ft,missed,0,,,,,,,,,,70,65
+25450,3,88.0,Umana Reyer Venezia,Sasha Grant,ft,made,1,,,,,,,,,,71,65
+25450,3,74.0,Umana Reyer Venezia,Enoch Boakye,foul,,0,,,,,,,,,,71,65
+25450,3,74.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Stefano Tonut,Jason Burnell,71,65
+25450,3,74.0,Armani Olimpia Milano,Ousmane Diop,ft,made,1,,,,,,,,,,71,66
+25450,3,74.0,Armani Olimpia Milano,Ousmane Diop,ft,made,1,,,,,,,,,,71,67
+25450,3,61.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,3pt,32.0,53.0,,,,,,,71,67
+25450,3,61.0,Umana Reyer Venezia,Enoch Boakye,rebound,,0,,,,,,,off,,,71,67
+25450,3,48.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,2pt,6.0,24.0,,,,,,,71,67
+25450,3,48.0,Umana Reyer Venezia,Ky Bowman,rebound,,0,,,,,,,off,,,71,67
+25450,3,37.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,3pt,18.0,94.0,,,,,,,71,67
+25450,3,37.0,Umana Reyer Venezia,Ky Bowman,rebound,,0,,,,,,,off,,,71,67
+25450,3,30.0,Umana Reyer Venezia,Ky Bowman,foul,,0,,,,,,,,,,71,67
+25450,3,30.0,Umana Reyer Venezia,Ky Bowman,turnover,,0,,,,,,,,,,71,67
+25450,3,21.0,Armani Olimpia Milano,R.J. Cole,turnover,,0,,,,,,Ky Bowman,,,,71,67
+25450,3,4.0,Umana Reyer Venezia,Glynn Watson,shot,made,2,2pt,15.0,72.0,,,,,,,73,67
+25450,4,582.0,Armani Olimpia Milano,R.J. Cole,shot,made,2,2pt,94.0,60.0,,,,,,,73,69
+25450,4,558.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,3pt,30.0,25.0,,,,,,,73,69
+25450,4,558.0,Armani Olimpia Milano,Stefano Tonut,rebound,,0,,,,,,,def,,,73,69
+25450,4,541.0,Armani Olimpia Milano,Devon Hall,shot,made,3,3pt,75.0,86.0,,,,,,,73,72
+25450,4,520.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,3pt,28.0,74.0,,,,,,,73,72
+25450,4,520.0,Armani Olimpia Milano,Ousmane Diop,rebound,,0,,,,,,,def,,,73,72
+25450,4,517.0,Umana Reyer Venezia,Enoch Boakye,foul,,0,,,,,,,,,,73,72
+25450,4,517.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Leonardo Candi,Ky Bowman,73,72
+25450,4,517.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sir'Jabari Rice,Ky Bowman,73,72
+25450,4,503.0,Armani Olimpia Milano,Ousmane Diop,turnover,,0,,,,,,Leonardo Candi,,,,73,72
+25450,4,503.0,Armani Olimpia Milano,Ousmane Diop,foul,,0,,,,,,,,,,73,72
+25450,4,483.0,Umana Reyer Venezia,Sir'Jabari Rice,foul,,0,,,,,,,,,,73,72
+25450,4,483.0,Umana Reyer Venezia,Sir'Jabari Rice,turnover,,0,,,,,,,,,,73,72
+25450,4,464.0,Armani Olimpia Milano,Giampaolo Ricci,shot,made,2,2pt,93.0,54.0,Ousmane Diop,,,,,,73,74
+25450,4,462.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,73,74
+25450,4,462.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Jordan Parks,Enoch Boakye,73,74
+25450,4,462.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Amedeo Tessitori,Enoch Boakye,73,74
+25450,4,443.0,Umana Reyer Venezia,Jordan Parks,shot,made,3,3pt,19.0,7.0,Amedeo Tessitori,,,,,,76,74
+25450,4,433.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,76,74
+25450,4,427.0,Armani Olimpia Milano,R.J. Cole,shot,missed,0,2pt,93.0,43.0,,,,,,,76,74
+25450,4,427.0,Umana Reyer Venezia,Leonardo Candi,rebound,,0,,,,,,,def,,,76,74
+25450,4,423.0,Armani Olimpia Milano,Giampaolo Ricci,foul,,0,,,,,,,,,,76,74
+25450,4,414.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,2pt,10.0,32.0,,,,,,,76,74
+25450,4,414.0,Armani Olimpia Milano,Ousmane Diop,rebound,,0,,,,,,,def,,,76,74
+25450,4,402.0,Armani Olimpia Milano,Devon Hall,turnover,,0,,,,,,,,,,76,74
+25450,4,389.0,Umana Reyer Venezia,Octavio Maretto,shot,missed,0,3pt,30.0,69.0,,,,,,,76,74
+25450,4,389.0,Armani Olimpia Milano,Giampaolo Ricci,rebound,,0,,,,,,,def,,,76,74
+25450,4,383.0,Umana Reyer Venezia,Octavio Maretto,foul,,0,,,,,,,,,,76,74
+25450,4,364.0,Armani Olimpia Milano,Stefano Tonut,shot,missed,0,3pt,72.0,20.0,,,,,,,76,74
+25450,4,364.0,Umana Reyer Venezia,,rebound,,0,,,,,,,def,,,76,74
+25450,4,364.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Darius Thompson,R.J. Cole,76,74
+25450,4,350.0,Umana Reyer Venezia,Octavio Maretto,shot,missed,0,3pt,5.0,3.0,,,,,,,76,74
+25450,4,350.0,Umana Reyer Venezia,Amedeo Tessitori,rebound,,0,,,,,,,off,,,76,74
+25450,4,347.0,Armani Olimpia Milano,Ousmane Diop,foul,,0,,,,,,,,,,76,74
+25450,4,347.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Glynn Watson,Sir'Jabari Rice,76,74
+25450,4,347.0,Armani Olimpia Milano,Ousmane Diop,foul,,0,,,,,,,,,,76,74
+25450,4,347.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Jason Burnell,Ousmane Diop,76,74
+25450,4,332.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,3pt,32.0,57.0,,,,,,,76,74
+25450,4,332.0,Armani Olimpia Milano,Devon Hall,rebound,,0,,,,,,,def,,,76,74
+25450,4,323.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Leandro Bolmaro,Devon Hall,76,74
+25450,4,310.0,Armani Olimpia Milano,Giampaolo Ricci,turnover,,0,,,,,,,,,,76,74
+25450,4,310.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Alec Peters,Giampaolo Ricci,76,74
+25450,4,293.0,Umana Reyer Venezia,Amedeo Tessitori,turnover,,0,,,,,,,,,,76,74
+25450,4,280.0,Armani Olimpia Milano,Alec Peters,shot,missed,0,3pt,72.0,20.0,,,,,,,76,74
+25450,4,280.0,Umana Reyer Venezia,,rebound,,0,,,,,,,def,,,76,74
+25450,4,280.0,Armani Olimpia Milano,Stefano Tonut,foul,,0,,,,,,,,,,76,74
+25450,4,280.0,Umana Reyer Venezia,Glynn Watson,ft,missed,0,,,,,,,,,,76,74
+25450,4,280.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,77,74
+25450,4,261.0,Armani Olimpia Milano,Leandro Bolmaro,shot,missed,0,2pt,94.0,41.0,,,,,,,77,74
+25450,4,261.0,Umana Reyer Venezia,Octavio Maretto,rebound,,0,,,,,,,def,,,77,74
+25450,4,256.0,Umana Reyer Venezia,Octavio Maretto,shot,made,2,2pt,6.0,46.0,,,,,,,79,74
+25450,4,253.0,Armani Olimpia Milano,,timeout,,0,,,,,,,,,,79,74
+25450,4,235.0,Armani Olimpia Milano,Leandro Bolmaro,shot,missed,0,3pt,72.0,18.0,,,,,,,79,74
+25450,4,235.0,Armani Olimpia Milano,Stefano Tonut,rebound,,0,,,,,,,off,,,79,74
+25450,4,225.0,Armani Olimpia Milano,Alec Peters,shot,missed,0,2pt,88.0,48.0,,,,,,,79,74
+25450,4,225.0,Umana Reyer Venezia,Glynn Watson,rebound,,0,,,,,,,def,,,79,74
+25450,4,206.0,Umana Reyer Venezia,Amedeo Tessitori,shot,made,2,2pt,5.0,47.0,,,,,,,81,74
+25450,4,181.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Ze'Rik Onyema,Jason Burnell,81,74
+25450,4,181.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Devon Hall,Jason Burnell,81,74
+25450,4,178.0,Armani Olimpia Milano,Devon Hall,shot,missed,0,3pt,92.0,3.0,,,,,,,81,74
+25450,4,178.0,Umana Reyer Venezia,Leonardo Candi,rebound,,0,,,,,,,def,,,81,74
+25450,4,167.0,Umana Reyer Venezia,Amedeo Tessitori,foul,,0,,,,,,,,,,81,74
+25450,4,167.0,Umana Reyer Venezia,Amedeo Tessitori,turnover,,0,,,,,,,,,,81,74
+25450,4,167.0,Armani Olimpia Milano,,sub,,0,,,,,,,,R.J. Cole,Darius Thompson,81,74
+25450,4,159.0,Armani Olimpia Milano,Devon Hall,shot,missed,0,2pt,94.0,61.0,,,,,,,81,74
+25450,4,159.0,Armani Olimpia Milano,Leandro Bolmaro,rebound,,0,,,,,,,off,,,81,74
+25450,4,150.0,Armani Olimpia Milano,Ze'Rik Onyema,foul,,0,,,,,,,,,,81,74
+25450,4,150.0,Armani Olimpia Milano,Ze'Rik Onyema,turnover,,0,,,,,,,,,,81,74
+25450,4,137.0,Umana Reyer Venezia,Jordan Parks,shot,made,3,3pt,27.0,79.0,Leonardo Candi,,,,,,84,74
+25450,4,130.0,Umana Reyer Venezia,Octavio Maretto,foul,,0,,,,,,,,,,84,74
+25450,4,130.0,Armani Olimpia Milano,Leandro Bolmaro,ft,made,1,,,,,,,,,,84,75
+25450,4,130.0,Armani Olimpia Milano,Leandro Bolmaro,ft,made,1,,,,,,,,,,84,76
+25450,4,130.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Jason Burnell,Ze'Rik Onyema,84,76
+25450,4,130.0,Armani Olimpia Milano,,sub,,0,,,,,,,,Darius Thompson,,84,76
+25450,4,108.0,Umana Reyer Venezia,Glynn Watson,shot,missed,0,2pt,4.0,79.0,,,,,,,84,76
+25450,4,108.0,Armani Olimpia Milano,Darius Thompson,rebound,,0,,,,,,,def,,,84,76
+25450,4,101.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,84,76
+25450,4,101.0,Armani Olimpia Milano,Alec Peters,ft,made,1,,,,,,,,,,84,77
+25450,4,101.0,Armani Olimpia Milano,Alec Peters,ft,made,1,,,,,,,,,,84,78
+25450,4,79.0,Umana Reyer Venezia,Leonardo Candi,shot,missed,0,3pt,29.0,78.0,,,,,,,84,78
+25450,4,79.0,Armani Olimpia Milano,Leandro Bolmaro,rebound,,0,,,,,,,def,,,84,78
+25450,4,70.0,Armani Olimpia Milano,Darius Thompson,shot,missed,0,3pt,80.0,91.0,,,,,,,84,78
+25450,4,70.0,Umana Reyer Venezia,Leonardo Candi,rebound,,0,,,,,,,def,,,84,78
+25450,4,64.0,Umana Reyer Venezia,Leonardo Candi,ft,missed,0,,,,,,,,,,84,78
+25450,4,64.0,Armani Olimpia Milano,Leandro Bolmaro,foul,,0,,,,,,,,,,84,78
+25450,4,64.0,Umana Reyer Venezia,Leonardo Candi,ft,made,1,,,,,,,,,,85,78
+25450,4,64.0,Armani Olimpia Milano,,sub,,0,,,,,,,,R.J. Cole,Leandro Bolmaro,85,78
+25450,4,64.0,Umana Reyer Venezia,Leonardo Candi,ft,made,1,,,,,,,,,,86,78
+25450,4,60.0,Umana Reyer Venezia,Leonardo Candi,foul,,0,,,,,,,,,,86,78
+25450,4,60.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Ky Bowman,Leonardo Candi,86,78
+25450,4,60.0,Armani Olimpia Milano,Jason Burnell,ft,missed,0,,,,,,,,,,86,78
+25450,4,60.0,Armani Olimpia Milano,Jason Burnell,ft,made,1,,,,,,,,,,86,79
+25450,4,51.0,Armani Olimpia Milano,Alec Peters,foul,,0,,,,,,,,,,86,79
+25450,4,51.0,Umana Reyer Venezia,Glynn Watson,ft,missed,0,,,,,,,,,,86,79
+25450,4,51.0,Umana Reyer Venezia,Glynn Watson,ft,made,1,,,,,,,,,,87,79
+25450,4,46.0,Armani Olimpia Milano,Alec Peters,shot,made,3,3pt,71.0,78.0,R.J. Cole,,,,,,87,82
+25450,4,30.0,Umana Reyer Venezia,Ky Bowman,shot,missed,0,2pt,12.0,58.0,,,,,,,87,82
+25450,4,30.0,Armani Olimpia Milano,Devon Hall,rebound,,0,,,,,,,def,,,87,82
+25450,4,19.0,Armani Olimpia Milano,Jason Burnell,shot,made,3,3pt,68.0,40.0,Devon Hall,,,,,,87,85
+25450,4,18.0,Umana Reyer Venezia,,timeout,,0,,,,,,,,,,87,85
+25450,4,10.0,Armani Olimpia Milano,Jason Burnell,foul,,0,,,,,,,,,,87,85
+25450,4,10.0,Umana Reyer Venezia,Amedeo Tessitori,ft,missed,0,,,,,,,,,,87,85
+25450,4,10.0,Umana Reyer Venezia,Amedeo Tessitori,ft,made,1,,,,,,,,,,88,85
+25450,4,10.0,Armani Olimpia Milano,,timeout,,0,,,,,,,,,,88,85
+25450,4,10.0,Umana Reyer Venezia,,sub,,0,,,,,,,,Sasha Grant,Amedeo Tessitori,88,85
+25450,4,9.0,Armani Olimpia Milano,Alec Peters,shot,missed,0,3pt,68.0,38.0,,,,,,,88,85
+25450,4,9.0,Umana Reyer Venezia,Octavio Maretto,rebound,,0,,,,,,,def,,,88,85
+25450,4,5.0,Armani Olimpia Milano,Jason Burnell,foul,,0,,,,,,,,,,88,85
+25450,4,5.0,Umana Reyer Venezia,Octavio Maretto,ft,made,1,,,,,,,,,,89,85
+25450,4,5.0,Umana Reyer Venezia,Octavio Maretto,ft,made,1,,,,,,,,,,90,85
 25451,1,586.0,Openjobmetis Varese,Davide Alviti,shot,missed,0,3pt,33.0,30.0,,,,,,,0,0
 25451,1,586.0,Openjobmetis Varese,Hunter Hale,rebound,,0,,,,,,,off,,,0,0
 25451,1,569.0,Openjobmetis Varese,David Duke,shot,made,2,2pt,13.0,42.0,,,,,,,0,2
@@ -32415,6 +33210,829 @@ game_id,period,clock,team,player,event,result,points,shot_type,x,y,assist,block,
 25451,4,11.0,Openjobmetis Varese,,sub,,0,,,,,,,,Iris Ikangi,Davide Alviti,84,89
 25451,4,5.0,Napoli Basketball,Jack White,shot,missed,0,3pt,32.0,53.0,,,,,,,84,89
 25451,4,285.0,Napoli Basketball,Andrej Jakimovski,rebound,,0,,,,,,,def,,,77,74
+25452,1,589.0,Maxima Roma,Aaron Holiday,shot,made,2,2pt,5.0,49.0,,,,,,,2,0
+25452,1,584.0,Maxima Roma,Carl Wheatle,foul,,0,,,,,,,,,,2,0
+25452,1,571.0,Pallacanestro Trieste,Langston Galloway,turnover,,0,,,,,,Carl Wheatle,,,,2,0
+25452,1,566.0,Maxima Roma,Carl Wheatle,shot,missed,0,2pt,8.0,53.0,,Sean Mcdermott,,,,,2,0
+25452,1,566.0,Maxima Roma,Carl Wheatle,rebound,,0,,,,,,,off,,,2,0
+25452,1,566.0,Maxima Roma,Carl Wheatle,shot,missed,0,2pt,8.0,53.0,,,,,,,2,0
+25452,1,566.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,off,,,2,0
+25452,1,566.0,Maxima Roma,Aaron Holiday,shot,missed,0,3pt,29.0,23.0,,,,,,,2,0
+25452,1,566.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,2,0
+25452,1,566.0,Pallacanestro Trieste,Luka Brajkovic,shot,missed,0,2pt,95.0,49.0,,,,,,,2,0
+25452,1,566.0,Maxima Roma,Carl Wheatle,rebound,,0,,,,,,,def,,,2,0
+25452,1,566.0,Maxima Roma,Aaron Holiday,shot,made,2,2pt,5.0,47.0,,,,,,,4,0
+25452,1,566.0,Pallacanestro Trieste,Langston Galloway,shot,made,2,2pt,95.0,51.0,,,,,,,4,2
+25452,1,560.0,Pallacanestro Trieste,Langston Galloway,foul,,0,,,,,,,,,,4,2
+25452,1,488.0,Maxima Roma,Miro Bilan,shot,missed,0,2pt,6.0,44.0,,Luka Brajkovic,,,,,4,2
+25452,1,488.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,off,,,4,2
+25452,1,481.0,Maxima Roma,Hunter Tyson,shot,made,3,3pt,4.0,3.0,,,,,,,7,2
+25452,1,477.0,Pallacanestro Trieste,Colbey Ross,turnover,,0,,,,,,Xavier Moon,,,,7,2
+25452,1,477.0,Maxima Roma,Aaron Holiday,shot,made,2,2pt,6.0,52.0,Carl Wheatle,,,,,,9,2
+25452,1,477.0,Pallacanestro Trieste,Colbey Ross,shot,missed,0,3pt,68.0,47.0,,,,,,,9,2
+25452,1,477.0,Maxima Roma,Carl Wheatle,rebound,,0,,,,,,,def,,,9,2
+25452,1,468.0,Maxima Roma,Carl Wheatle,shot,missed,0,2pt,5.0,53.0,,,,,,,9,2
+25452,1,468.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,off,,,9,2
+25452,1,468.0,Maxima Roma,Hunter Tyson,shot,missed,0,2pt,5.0,53.0,,,,,,,9,2
+25452,1,468.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,9,2
+25452,1,461.0,Pallacanestro Trieste,Colbey Ross,turnover,,0,,,,,,Hunter Tyson,,,,9,2
+25452,1,461.0,Maxima Roma,Hunter Tyson,shot,made,3,3pt,21.0,91.0,,,,,,,12,2
+25452,1,461.0,Pallacanestro Trieste,,timeout,,0,,,,,,,,,,12,2
+25452,1,432.0,Maxima Roma,Xavier Moon,foul,,0,,,,,,,,,,12,2
+25452,1,427.0,Maxima Roma,Miro Bilan,foul,,0,,,,,,,,,,12,2
+25452,1,427.0,Pallacanestro Trieste,Colbey Ross,ft,missed,0,,,,,,,,,,12,2
+25452,1,427.0,Pallacanestro Trieste,Colbey Ross,ft,missed,0,,,,,,,,,,12,2
+25452,1,427.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,12,2
+25452,1,415.0,Maxima Roma,Hunter Tyson,shot,made,2,2pt,5.0,47.0,Xavier Moon,,,,,,14,2
+25452,1,409.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,2pt,92.0,53.0,,Miro Bilan,,,,,14,2
+25452,1,409.0,Pallacanestro Trieste,,rebound,,0,,,,,,,off,,,14,2
+25452,1,399.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,3pt,69.0,61.0,,,,,,,14,2
+25452,1,399.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,14,2
+25452,1,389.0,Maxima Roma,Aaron Holiday,shot,missed,0,2pt,7.0,52.0,,,,,,,14,2
+25452,1,389.0,Maxima Roma,Aaron Holiday,rebound,,0,,,,,,,off,,,14,2
+25452,1,384.0,Maxima Roma,Hunter Tyson,shot,made,3,3pt,16.0,96.0,Aaron Holiday,,,,,,17,2
+25452,1,370.0,Pallacanestro Trieste,Lajae Jones,shot,missed,0,3pt,78.0,88.0,,,,,,,17,2
+25452,1,370.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,17,2
+25452,1,362.0,Maxima Roma,Aaron Holiday,shot,missed,0,2pt,5.0,55.0,,,,,,,17,2
+25452,1,362.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,17,2
+25452,1,354.0,Pallacanestro Trieste,Sean Mcdermott,shot,made,3,3pt,71.0,21.0,,,,,,,17,5
+25452,1,330.0,Pallacanestro Trieste,Luka Brajkovic,foul,,0,,,,,,,,,,17,5
+25452,1,330.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Abramo Canka,Colbey Ross,17,5
+25452,1,330.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Michele Ruzzier,Colbey Ross,17,5
+25452,1,330.0,Maxima Roma,Xavier Moon,ft,missed,0,,,,,,,,,,17,5
+25452,1,330.0,Maxima Roma,Xavier Moon,ft,made,1,,,,,,,,,,18,5
+25452,1,317.0,Pallacanestro Trieste,Michele Ruzzier,turnover,,0,,,,,,Carl Wheatle,,,,18,5
+25452,1,311.0,Maxima Roma,Carl Wheatle,shot,made,2,2pt,7.0,53.0,,,,,,,20,5
+25452,1,291.0,Pallacanestro Trieste,Sean Mcdermott,shot,missed,0,3pt,96.0,98.0,,,,,,,20,5
+25452,1,291.0,Maxima Roma,Xavier Moon,rebound,,0,,,,,,,def,,,20,5
+25452,1,274.0,Maxima Roma,Miro Bilan,shot,made,2,2pt,9.0,53.0,,,,,,,22,5
+25452,1,259.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,94.0,48.0,Sean Mcdermott,,,,,,22,7
+25452,1,240.0,Maxima Roma,Xavier Moon,shot,missed,0,3pt,27.0,22.0,,,,,,,22,7
+25452,1,240.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,22,7
+25452,1,240.0,Maxima Roma,,sub,,0,,,,,,,,Daron Russel,Luka Brajkovic,22,7
+25452,1,240.0,Maxima Roma,,sub,,0,,,,,,,,Giovanni Veronesi,,22,7
+25452,1,240.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Francesco Candussi,,22,7
+25452,1,224.0,Pallacanestro Trieste,Michele Ruzzier,shot,missed,0,2pt,95.0,47.0,,,,,,,22,7
+25452,1,224.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,def,,,22,7
+25452,1,212.0,Maxima Roma,Giovanni Veronesi,shot,made,3,3pt,2.0,98.0,Aaron Holiday,,,,,,25,7
+25452,1,197.0,Pallacanestro Trieste,Michele Ruzzier,shot,made,3,3pt,74.0,83.0,Francesco Candussi,,,,,,25,10
+25452,1,189.0,Pallacanestro Trieste,Francesco Candussi,foul,,0,,,,,,,,,,25,10
+25452,1,189.0,Maxima Roma,,sub,,0,,,,,,,,John Brown,Hunter Tyson,25,10
+25452,1,183.0,Pallacanestro Trieste,Francesco Candussi,foul,,0,,,,,,,,,,25,10
+25452,1,183.0,Maxima Roma,Miro Bilan,ft,made,1,,,,,,,,,,26,10
+25452,1,183.0,Maxima Roma,Miro Bilan,ft,made,1,,,,,,,,,,27,10
+25452,1,158.0,Pallacanestro Trieste,Lajae Jones,shot,missed,0,3pt,69.0,57.0,,,,,,,27,10
+25452,1,158.0,Maxima Roma,Aaron Holiday,rebound,,0,,,,,,,def,,,27,10
+25452,1,152.0,Maxima Roma,Miro Bilan,shot,made,2,2pt,5.0,52.0,Giovanni Veronesi,,,,,,29,10
+25452,1,139.0,Maxima Roma,Aaron Holiday,foul,,0,,,,,,,,,,29,10
+25452,1,139.0,Maxima Roma,,sub,,0,,,,,,,,Mirza Alibegovic,Miro Bilan,29,10
+25452,1,139.0,Maxima Roma,,sub,,0,,,,,,,,Carl Wheatle,Miro Bilan,29,10
+25452,1,139.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Lodovico Deangeli,Miro Bilan,29,10
+25452,1,139.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Langston Galloway,Miro Bilan,29,10
+25452,1,129.0,Pallacanestro Trieste,Abramo Canka,shot,made,2,2pt,93.0,44.0,,,,,,,29,12
+25452,1,113.0,Maxima Roma,Giovanni Veronesi,shot,made,3,3pt,26.0,79.0,Carl Wheatle,,,,,,32,12
+25452,1,93.0,Pallacanestro Trieste,Lodovico Deangeli,shot,made,2,2pt,86.0,88.0,Abramo Canka,,,,,,32,14
+25452,1,63.0,Pallacanestro Trieste,Lajae Jones,shot,missed,0,2pt,95.0,55.0,,,,,,,32,14
+25452,1,63.0,Maxima Roma,,rebound,,0,,,,,,,def,,,32,14
+25452,1,50.0,Maxima Roma,Daron Russel,shot,made,2,2pt,5.0,55.0,,,,,,,34,14
+25452,1,33.0,Maxima Roma,Giovanni Veronesi,foul,,0,,,,,,,,,,34,14
+25452,1,33.0,Pallacanestro Trieste,Michele Ruzzier,ft,made,1,,,,,,,,,,34,15
+25452,1,33.0,Pallacanestro Trieste,Michele Ruzzier,ft,made,1,,,,,,,,,,34,16
+25452,1,8.0,Maxima Roma,Daron Russel,shot,missed,0,3pt,33.0,54.0,,,,,,,34,16
+25452,1,8.0,Pallacanestro Trieste,,rebound,,0,,,,,,,def,,,34,16
+25452,1,8.0,Maxima Roma,,sub,,0,,,,,,,,Hunter Tyson,Carl Wheatle,34,16
+25452,1,8.0,Maxima Roma,,sub,,0,,,,,,,,Federico Bonacini,,34,16
+25452,1,0.0,Pallacanestro Trieste,Michele Ruzzier,shot,missed,0,2pt,92.0,58.0,,,,,,,34,16
+25452,2,600.0,Maxima Roma,,sub,,0,,,,,,,,Giovanni Veronesi,Hunter Tyson,34,16
+25452,2,600.0,Maxima Roma,,sub,,0,,,,,,,,Carl Wheatle,Hunter Tyson,34,16
+25452,2,600.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Luka Brajkovic,Hunter Tyson,34,16
+25452,2,590.0,Pallacanestro Trieste,Michele Ruzzier,shot,made,2,2pt,94.0,47.0,,,,,,,34,18
+25452,2,568.0,Maxima Roma,Carl Wheatle,turnover,,0,,,,,,Michele Ruzzier,,,,34,18
+25452,2,568.0,Maxima Roma,Daron Russel,foul,,0,,,,,,,,,,34,18
+25452,2,550.0,Pallacanestro Trieste,Michele Ruzzier,shot,made,2,2pt,94.0,53.0,,,,,,,34,20
+25452,2,539.0,Maxima Roma,Daron Russel,shot,made,3,3pt,33.0,46.0,,,,,,,37,20
+25452,2,521.0,Maxima Roma,Mirza Alibegovic,foul,,0,,,,,,,,,,37,20
+25452,2,521.0,Maxima Roma,,sub,,0,,,,,,,,Xavier Moon,Abramo Canka,37,20
+25452,2,521.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Sean Mcdermott,,37,20
+25452,2,508.0,Pallacanestro Trieste,Luka Brajkovic,shot,missed,0,2pt,91.0,45.0,,,,,,,37,20
+25452,2,508.0,Maxima Roma,John Brown,rebound,,0,,,,,,,def,,,37,20
+25452,2,502.0,Maxima Roma,Giovanni Veronesi,shot,missed,0,3pt,24.0,17.0,,,,,,,37,20
+25452,2,502.0,Pallacanestro Trieste,,rebound,,0,,,,,,,def,,,37,20
+25452,2,502.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Colbey Ross,Michele Ruzzier,37,20
+25452,2,484.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,94.0,51.0,Colbey Ross,,,,,,37,22
+25452,2,484.0,Maxima Roma,Giovanni Veronesi,foul,,0,,,,,,,,,,37,22
+25452,2,484.0,Maxima Roma,,sub,,0,,,,,,,,Hunter Tyson,Giovanni Veronesi,37,22
+25452,2,484.0,Pallacanestro Trieste,Luka Brajkovic,ft,missed,0,,,,,,,,,,37,22
+25452,2,484.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,def,,,37,22
+25452,2,470.0,Maxima Roma,Hunter Tyson,shot,missed,0,3pt,29.0,23.0,,,,,,,37,22
+25452,2,470.0,Pallacanestro Trieste,Luka Brajkovic,rebound,,0,,,,,,,def,,,37,22
+25452,2,469.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Lajae Jones,Lodovico Deangeli,37,22
+25452,2,460.0,Pallacanestro Trieste,Colbey Ross,shot,made,2,2pt,94.0,52.0,,,,,,,37,24
+25452,2,460.0,Maxima Roma,,timeout,,0,,,,,,,,,,37,24
+25452,2,439.0,Pallacanestro Trieste,Lajae Jones,foul,,0,,,,,,,,,,37,24
+25452,2,439.0,Maxima Roma,John Brown,ft,made,1,,,,,,,,,,38,24
+25452,2,439.0,Maxima Roma,John Brown,ft,made,1,,,,,,,,,,39,24
+25452,2,427.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,95.0,49.0,Langston Galloway,,,,,,39,26
+25452,2,411.0,Pallacanestro Trieste,Lajae Jones,foul,,0,,,,,,,,,,39,26
+25452,2,411.0,Maxima Roma,,sub,,0,,,,,,,,Aaron Holiday,Daron Russel,39,26
+25452,2,411.0,Maxima Roma,John Brown,ft,made,1,,,,,,,,,,40,26
+25452,2,411.0,Maxima Roma,John Brown,ft,made,1,,,,,,,,,,41,26
+25452,2,411.0,Maxima Roma,,sub,,0,,,,,,,,Miro Bilan,John Brown,41,26
+25452,2,395.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,2pt,93.0,48.0,,,,,,,41,26
+25452,2,395.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,def,,,41,26
+25452,2,390.0,Maxima Roma,Xavier Moon,shot,made,2,2pt,5.0,49.0,,,,,,,43,26
+25452,2,381.0,Maxima Roma,Aaron Holiday,foul,,0,,,,,,,,,,43,26
+25452,2,368.0,Pallacanestro Trieste,Sean Mcdermott,shot,missed,0,2pt,85.0,60.0,,,,,,,43,26
+25452,2,368.0,Maxima Roma,Mirza Alibegovic,rebound,,0,,,,,,,def,,,43,26
+25452,2,357.0,Maxima Roma,Hunter Tyson,shot,missed,0,2pt,12.0,47.0,,,,,,,43,26
+25452,2,357.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,off,,,43,26
+25452,2,357.0,Maxima Roma,Miro Bilan,shot,missed,0,2pt,12.0,47.0,,,,,,,43,26
+25452,2,357.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,off,,,43,26
+25452,2,357.0,Maxima Roma,Miro Bilan,shot,made,2,2pt,12.0,47.0,,,,,,,45,26
+25452,2,356.0,Pallacanestro Trieste,,timeout,,0,,,,,,,,,,45,26
+25452,2,356.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Michele Ruzzier,Langston Galloway,45,26
+25452,2,349.0,Maxima Roma,Mirza Alibegovic,foul,,0,,,,,,,,,,45,26
+25452,2,349.0,Pallacanestro Trieste,Colbey Ross,ft,missed,0,,,,,,,,,,45,26
+25452,2,349.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,45,27
+25452,2,333.0,Maxima Roma,Miro Bilan,shot,made,2,2pt,5.0,52.0,Xavier Moon,,,,,,47,27
+25452,2,321.0,Pallacanestro Trieste,Colbey Ross,shot,missed,0,3pt,71.0,80.0,,,,,,,47,27
+25452,2,321.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,47,27
+25452,2,318.0,Pallacanestro Trieste,Michele Ruzzier,foul,,0,,,,,,,,,,47,27
+25452,2,318.0,Maxima Roma,,sub,,0,,,,,,,,Carl Wheatle,Mirza Alibegovic,47,27
+25452,2,318.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Francesco Candussi,Mirza Alibegovic,47,27
+25452,2,308.0,Maxima Roma,Hunter Tyson,shot,missed,0,3pt,4.0,3.0,,,,,,,47,27
+25452,2,308.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,47,27
+25452,2,306.0,Maxima Roma,Hunter Tyson,foul,,0,,,,,,,,,,47,27
+25452,2,306.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,47,28
+25452,2,306.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,47,29
+25452,2,286.0,Pallacanestro Trieste,Michele Ruzzier,foul,,0,,,,,,,,,,47,29
+25452,2,286.0,Maxima Roma,Xavier Moon,ft,missed,0,,,,,,,,,,47,29
+25452,2,286.0,Maxima Roma,Xavier Moon,ft,made,1,,,,,,,,,,48,29
+25452,2,278.0,Pallacanestro Trieste,Michele Ruzzier,shot,made,2,2pt,92.0,53.0,,,,,,,48,31
+25452,2,268.0,Pallacanestro Trieste,Colbey Ross,foul,,0,,,,,,,,,,48,31
+25452,2,268.0,Maxima Roma,Hunter Tyson,ft,made,1,,,,,,,,,,49,31
+25452,2,268.0,Maxima Roma,Hunter Tyson,ft,missed,0,,,,,,,,,,49,31
+25452,2,268.0,Pallacanestro Trieste,Sean Mcdermott,rebound,,0,,,,,,,def,,,49,31
+25452,2,248.0,Pallacanestro Trieste,Francesco Candussi,shot,missed,0,2pt,92.0,60.0,,,,,,,49,31
+25452,2,248.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,49,31
+25452,2,232.0,Maxima Roma,Miro Bilan,shot,missed,0,2pt,9.0,59.0,,,,,,,49,31
+25452,2,232.0,Pallacanestro Trieste,Francesco Candussi,rebound,,0,,,,,,,def,,,49,31
+25452,2,215.0,Pallacanestro Trieste,Michele Ruzzier,shot,missed,0,3pt,68.0,38.0,,,,,,,49,31
+25452,2,215.0,Maxima Roma,Xavier Moon,rebound,,0,,,,,,,def,,,49,31
+25452,2,206.0,Maxima Roma,Xavier Moon,turnover,,0,,,,,,Lajae Jones,,,,49,31
+25452,2,203.0,Pallacanestro Trieste,Lajae Jones,shot,made,2,2pt,92.0,54.0,,,,,,,49,33
+25452,2,203.0,Maxima Roma,,timeout,,0,,,,,,,,,,49,33
+25452,2,203.0,Maxima Roma,,sub,,0,,,,,,,,John Brown,Hunter Tyson,49,33
+25452,2,184.0,Maxima Roma,Miro Bilan,turnover,,0,,,,,,Sean Mcdermott,,,,49,33
+25452,2,169.0,Pallacanestro Trieste,Colbey Ross,turnover,,0,,,,,,Xavier Moon,,,,49,33
+25452,2,164.0,Pallacanestro Trieste,Michele Ruzzier,foul,,0,,,,,,,,,,49,33
+25452,2,164.0,Maxima Roma,,sub,,0,,,,,,,,Daron Russel,Aaron Holiday,49,33
+25452,2,164.0,Maxima Roma,Miro Bilan,ft,made,1,,,,,,,,,,50,33
+25452,2,164.0,Maxima Roma,Miro Bilan,ft,made,1,,,,,,,,,,51,33
+25452,2,164.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Lodovico Deangeli,Sean Mcdermott,51,33
+25452,2,152.0,Maxima Roma,Xavier Moon,foul,,0,,,,,,,,,,51,33
+25452,2,152.0,Pallacanestro Trieste,Colbey Ross,ft,missed,0,,,,,,,,,,51,33
+25452,2,152.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,51,34
+25452,2,134.0,Maxima Roma,Xavier Moon,shot,missed,0,3pt,27.0,26.0,,,,,,,51,34
+25452,2,134.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,51,34
+25452,2,121.0,Pallacanestro Trieste,Colbey Ross,foul,,0,,,,,,,,,,51,34
+25452,2,121.0,Pallacanestro Trieste,Colbey Ross,turnover,,0,,,,,,,,,,51,34
+25452,2,121.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Langston Galloway,Colbey Ross,51,34
+25452,2,99.0,Maxima Roma,John Brown,shot,missed,0,3pt,26.0,82.0,,,,,,,51,34
+25452,2,99.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,51,34
+25452,2,88.0,Maxima Roma,Xavier Moon,foul,,0,,,,,,,,,,51,34
+25452,2,88.0,Maxima Roma,,sub,,0,,,,,,,,Federico Bonacini,Xavier Moon,51,34
+25452,2,88.0,Pallacanestro Trieste,Francesco Candussi,ft,missed,0,,,,,,,,,,51,34
+25452,2,88.0,Pallacanestro Trieste,Francesco Candussi,ft,missed,0,,,,,,,,,,51,34
+25452,2,88.0,Pallacanestro Trieste,Langston Galloway,rebound,,0,,,,,,,off,,,51,34
+25452,2,88.0,Pallacanestro Trieste,Francesco Candussi,shot,missed,0,3pt,70.0,69.0,,,,,,,51,34
+25452,2,88.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,51,34
+25452,2,59.0,Maxima Roma,Carl Wheatle,shot,missed,0,2pt,5.0,50.0,,,,,,,51,34
+25452,2,59.0,Maxima Roma,Federico Bonacini,rebound,,0,,,,,,,off,,,51,34
+25452,2,51.0,Maxima Roma,Federico Bonacini,shot,made,2,2pt,5.0,54.0,John Brown,,,,,,53,34
+25452,2,31.0,Pallacanestro Trieste,Lodovico Deangeli,shot,missed,0,3pt,67.0,57.0,,,,,,,53,34
+25452,2,31.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,53,34
+25452,2,8.0,Maxima Roma,Daron Russel,shot,made,3,3pt,27.0,20.0,,,,,,,56,34
+25452,2,0.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,3pt,71.0,17.0,,,,,,,56,34
+25452,1,75.0,Maxima Roma,Giovanni Veronesi,shot,missed,0,3pt,28.0,74.0,,,,,,,32,14
+25452,1,75.0,Pallacanestro Trieste,Lodovico Deangeli,rebound,,0,,,,,,,def,,,32,14
+25452,3,600.0,Maxima Roma,,sub,,0,,,,,,,,Aaron Holiday,Francesco Candussi,56,34
+25452,3,600.0,Maxima Roma,,sub,,0,,,,,,,,Hunter Tyson,,56,34
+25452,3,600.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Colbey Ross,,56,34
+25452,3,600.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Luka Brajkovic,,56,34
+25452,3,600.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Sean Mcdermott,,56,34
+25452,3,581.0,Maxima Roma,Aaron Holiday,shot,missed,0,3pt,70.0,31.0,,,,,,,56,34
+25452,3,581.0,Pallacanestro Trieste,,rebound,,0,,,,,,,def,,,56,34
+25452,3,567.0,Pallacanestro Trieste,Lajae Jones,shot,missed,0,2pt,6.0,48.0,,,,,,,56,34
+25452,3,567.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,56,34
+25452,3,559.0,Maxima Roma,Hunter Tyson,shot,missed,0,2pt,92.0,50.0,,,,,,,56,34
+25452,3,559.0,Pallacanestro Trieste,Luka Brajkovic,rebound,,0,,,,,,,def,,,56,34
+25452,3,556.0,Maxima Roma,Miro Bilan,foul,,0,,,,,,,,,,56,34
+25452,3,542.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,7.0,51.0,Colbey Ross,,,,,,56,36
+25452,3,530.0,Pallacanestro Trieste,Langston Galloway,foul,,0,,,,,,,,,,56,36
+25452,3,530.0,Maxima Roma,Aaron Holiday,ft,made,1,,,,,,,,,,57,36
+25452,3,530.0,Maxima Roma,Aaron Holiday,ft,made,1,,,,,,,,,,58,36
+25452,3,521.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,2pt,22.0,57.0,,,,,,,58,36
+25452,3,521.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,def,,,58,36
+25452,3,506.0,Maxima Roma,Aaron Holiday,shot,missed,0,3pt,69.0,38.0,,,,,,,58,36
+25452,3,506.0,Pallacanestro Trieste,Luka Brajkovic,rebound,,0,,,,,,,def,,,58,36
+25452,3,497.0,Maxima Roma,Carl Wheatle,foul,,0,,,,,,,,,,58,36
+25452,3,486.0,Pallacanestro Trieste,Colbey Ross,shot,made,2,2pt,6.0,49.0,,,,,,,58,38
+25452,3,468.0,Maxima Roma,Daron Russel,shot,missed,0,3pt,87.0,4.0,,,,,,,58,38
+25452,3,468.0,Pallacanestro Trieste,Sean Mcdermott,rebound,,0,,,,,,,def,,,58,38
+25452,3,462.0,Pallacanestro Trieste,Langston Galloway,turnover,,0,,,,,,Aaron Holiday,,,,58,38
+25452,3,455.0,Pallacanestro Trieste,Colbey Ross,foul,,0,,,,,,,,,,58,38
+25452,3,439.0,Maxima Roma,Daron Russel,shot,missed,0,3pt,67.0,33.0,,,,,,,58,38
+25452,3,439.0,Pallacanestro Trieste,Langston Galloway,rebound,,0,,,,,,,def,,,58,38
+25452,3,435.0,Maxima Roma,Hunter Tyson,foul,,0,,,,,,,,,,58,38
+25452,3,426.0,Pallacanestro Trieste,Luka Brajkovic,shot,missed,0,2pt,17.0,49.0,,,,,,,58,38
+25452,3,426.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,def,,,58,38
+25452,3,406.0,Maxima Roma,Hunter Tyson,turnover,,0,,,,,,Langston Galloway,,,,58,38
+25452,3,406.0,Maxima Roma,Miro Bilan,foul,,0,,,,,,,,,,58,38
+25452,3,391.0,Pallacanestro Trieste,Lajae Jones,shot,made,3,3pt,32.0,54.0,,,,,,,58,41
+25452,3,374.0,Maxima Roma,Miro Bilan,shot,missed,0,2pt,95.0,47.0,,,,,,,58,41
+25452,3,374.0,Pallacanestro Trieste,Luka Brajkovic,rebound,,0,,,,,,,def,,,58,41
+25452,3,373.0,Maxima Roma,,sub,,0,,,,,,,,John Brown,Miro Bilan,58,41
+25452,3,373.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Michele Ruzzier,Miro Bilan,58,41
+25452,3,352.0,Pallacanestro Trieste,Lajae Jones,shot,made,3,3pt,3.0,97.0,Michele Ruzzier,,,,,,58,44
+25452,3,351.0,Maxima Roma,,timeout,,0,,,,,,,,,,58,44
+25452,3,337.0,Maxima Roma,Daron Russel,shot,made,3,3pt,69.0,47.0,,,,,,,61,44
+25452,3,319.0,Pallacanestro Trieste,Lajae Jones,shot,missed,0,3pt,32.0,45.0,,,,,,,61,44
+25452,3,319.0,Maxima Roma,Aaron Holiday,rebound,,0,,,,,,,def,,,61,44
+25452,3,308.0,Maxima Roma,Carl Wheatle,shot,missed,0,3pt,95.0,5.0,,,,,,,61,44
+25452,3,308.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,61,44
+25452,3,300.0,Pallacanestro Trieste,Colbey Ross,shot,made,2,2pt,7.0,48.0,,,,,,,61,46
+25452,3,287.0,Maxima Roma,John Brown,shot,made,2,2pt,95.0,51.0,Daron Russel,,,,,,63,46
+25452,3,287.0,Pallacanestro Trieste,Colbey Ross,foul,,0,,,,,,,,,,63,46
+25452,3,287.0,Maxima Roma,,sub,,0,,,,,,,,Giovanni Veronesi,Colbey Ross,63,46
+25452,3,287.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Lodovico Deangeli,,63,46
+25452,3,287.0,Maxima Roma,John Brown,ft,made,1,,,,,,,,,,64,46
+25452,3,269.0,Pallacanestro Trieste,Lajae Jones,shot,missed,0,2pt,3.0,83.0,,,,,,,64,46
+25452,3,269.0,Pallacanestro Trieste,Lodovico Deangeli,rebound,,0,,,,,,,off,,,64,46
+25452,3,256.0,Pallacanestro Trieste,Sean Mcdermott,shot,made,3,3pt,31.0,52.0,Michele Ruzzier,,,,,,64,49
+25452,3,248.0,Maxima Roma,Hunter Tyson,shot,made,2,2pt,85.0,57.0,,,,,,,66,49
+25452,3,235.0,Maxima Roma,Daron Russel,foul,,0,,,,,,,,,,66,49
+25452,3,235.0,Maxima Roma,,sub,,0,,,,,,,,Xavier Moon,Aaron Holiday,66,49
+25452,3,235.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Francesco Candussi,Aaron Holiday,66,49
+25452,3,235.0,Pallacanestro Trieste,Sean Mcdermott,ft,made,1,,,,,,,,,,66,50
+25452,3,235.0,Pallacanestro Trieste,Sean Mcdermott,ft,made,1,,,,,,,,,,66,51
+25452,3,217.0,Maxima Roma,John Brown,shot,missed,0,2pt,87.0,77.0,,,,,,,66,51
+25452,3,217.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,off,,,66,51
+25452,3,212.0,Maxima Roma,Xavier Moon,shot,made,3,3pt,98.0,4.0,Giovanni Veronesi,,,,,,69,51
+25452,3,194.0,Pallacanestro Trieste,Francesco Candussi,shot,made,3,3pt,32.0,64.0,Michele Ruzzier,,,,,,69,54
+25452,3,187.0,Pallacanestro Trieste,Sean Mcdermott,foul,,0,,,,,,,,,,69,54
+25452,3,187.0,Maxima Roma,,sub,,0,,,,,,,,Mirza Alibegovic,Daron Russel,69,54
+25452,3,187.0,Maxima Roma,John Brown,ft,made,1,,,,,,,,,,70,54
+25452,3,187.0,Maxima Roma,John Brown,ft,made,1,,,,,,,,,,71,54
+25452,3,166.0,Pallacanestro Trieste,Sean Mcdermott,shot,made,2,2pt,5.0,54.0,,,,,,,71,56
+25452,3,153.0,Maxima Roma,Hunter Tyson,shot,made,2,2pt,94.0,53.0,,,,,,,73,56
+25452,3,128.0,Pallacanestro Trieste,Lodovico Deangeli,shot,made,2,2pt,6.0,54.0,,,,,,,73,58
+25452,3,117.0,Maxima Roma,Hunter Tyson,shot,missed,0,3pt,75.0,20.0,,,,,,,73,58
+25452,3,117.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,73,58
+25452,3,112.0,Maxima Roma,Hunter Tyson,foul,,0,,,,,,,,,,73,58
+25452,3,112.0,Maxima Roma,,sub,,0,,,,,,,,Carl Wheatle,Hunter Tyson,73,58
+25452,3,112.0,Pallacanestro Trieste,Lajae Jones,ft,made,1,,,,,,,,,,73,59
+25452,3,112.0,Pallacanestro Trieste,Lajae Jones,ft,made,1,,,,,,,,,,73,60
+25452,3,99.0,Maxima Roma,Xavier Moon,foul,,0,,,,,,,,,,73,60
+25452,3,99.0,Pallacanestro Trieste,Sean Mcdermott,ft,made,1,,,,,,,,,,73,61
+25452,3,99.0,Pallacanestro Trieste,Sean Mcdermott,ft,made,1,,,,,,,,,,73,62
+25452,3,99.0,Pallacanestro Trieste,Sean Mcdermott,ft,missed,0,,,,,,,,,,73,62
+25452,3,99.0,Maxima Roma,Mirza Alibegovic,rebound,,0,,,,,,,def,,,73,62
+25452,3,88.0,Maxima Roma,Xavier Moon,shot,made,2,2pt,77.0,37.0,,,,,,,75,62
+25452,3,79.0,Pallacanestro Trieste,Lajae Jones,shot,made,2,2pt,5.0,49.0,,,,,,,75,64
+25452,3,68.0,Maxima Roma,John Brown,foul,,0,,,,,,,,,,75,64
+25452,3,68.0,Maxima Roma,John Brown,turnover,,0,,,,,,,,,,75,64
+25452,3,68.0,Maxima Roma,,sub,,0,,,,,,,,Daron Russel,Xavier Moon,75,64
+25452,3,50.0,Pallacanestro Trieste,Lodovico Deangeli,shot,missed,0,2pt,8.0,56.0,,Daron Russel,,,,,75,64
+25452,3,50.0,Pallacanestro Trieste,Sean Mcdermott,rebound,,0,,,,,,,off,,,75,64
+25452,3,50.0,Pallacanestro Trieste,Sean Mcdermott,shot,made,2,2pt,8.0,56.0,,,,,,,75,66
+25452,3,48.0,Maxima Roma,,timeout,,0,,,,,,,,,,75,66
+25452,3,27.0,Maxima Roma,Giovanni Veronesi,shot,made,2,2pt,93.0,47.0,,,,,,,77,66
+25452,3,6.0,Pallacanestro Trieste,Francesco Candussi,shot,made,3,3pt,30.0,58.0,Michele Ruzzier,,,,,,77,69
+25452,4,600.0,Maxima Roma,,sub,,0,,,,,,,,Miro Bilan,Lajae Jones,77,69
+25452,4,600.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Langston Galloway,,77,69
+25452,4,587.0,Pallacanestro Trieste,Lodovico Deangeli,shot,missed,0,3pt,1.0,2.0,,,,,,,77,69
+25452,4,587.0,Maxima Roma,John Brown,rebound,,0,,,,,,,def,,,77,69
+25452,4,569.0,Maxima Roma,Miro Bilan,shot,missed,0,2pt,93.0,45.0,,,,,,,77,69
+25452,4,569.0,Pallacanestro Trieste,Francesco Candussi,rebound,,0,,,,,,,def,,,77,69
+25452,4,563.0,Pallacanestro Trieste,Lodovico Deangeli,shot,made,2,2pt,6.0,51.0,Michele Ruzzier,,,,,,77,71
+25452,4,549.0,Maxima Roma,Daron Russel,shot,made,2,2pt,94.0,49.0,,,,,,,79,71
+25452,4,535.0,Pallacanestro Trieste,Michele Ruzzier,shot,missed,0,2pt,7.0,45.0,,,,,,,79,71
+25452,4,535.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,def,,,79,71
+25452,4,521.0,Maxima Roma,John Brown,shot,made,2,2pt,94.0,48.0,Miro Bilan,,,,,,81,71
+25452,4,507.0,Pallacanestro Trieste,Lodovico Deangeli,shot,made,3,3pt,28.0,75.0,Langston Galloway,,,,,,81,74
+25452,4,482.0,Maxima Roma,John Brown,shot,missed,0,2pt,92.0,60.0,,,,,,,81,74
+25452,4,482.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,off,,,81,74
+25452,4,473.0,Maxima Roma,Miro Bilan,shot,made,2,2pt,93.0,49.0,Mirza Alibegovic,,,,,,83,74
+25452,4,463.0,Maxima Roma,Mirza Alibegovic,foul,,0,,,,,,,,,,83,74
+25452,4,463.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Colbey Ross,Sean Mcdermott,83,74
+25452,4,463.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Luka Brajkovic,,83,74
+25452,4,463.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Lajae Jones,,83,74
+25452,4,452.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,3pt,18.0,6.0,,,,,,,83,74
+25452,4,452.0,Pallacanestro Trieste,Colbey Ross,rebound,,0,,,,,,,off,,,83,74
+25452,4,447.0,Pallacanestro Trieste,Colbey Ross,shot,made,3,3pt,24.0,19.0,,,,,,,83,77
+25452,4,423.0,Maxima Roma,Daron Russel,shot,missed,0,3pt,74.0,81.0,,,,,,,83,77
+25452,4,423.0,Maxima Roma,Miro Bilan,rebound,,0,,,,,,,off,,,83,77
+25452,4,417.0,Maxima Roma,Mirza Alibegovic,shot,made,3,3pt,68.0,57.0,Miro Bilan,,,,,,86,77
+25452,4,407.0,Maxima Roma,Mirza Alibegovic,foul,,0,,,,,,,,,,86,77
+25452,4,404.0,Pallacanestro Trieste,Lodovico Deangeli,foul,,0,,,,,,,,,,86,77
+25452,4,404.0,Pallacanestro Trieste,Lodovico Deangeli,turnover,,0,,,,,,,,,,86,77
+25452,4,407.0,Maxima Roma,,sub,,0,,,,,,,,Aaron Holiday,John Brown,86,77
+25452,4,407.0,Maxima Roma,,sub,,0,,,,,,,,Hunter Tyson,,86,77
+25452,4,404.0,Pallacanestro Trieste,Lodovico Deangeli,foul,,0,,,,,,,,,,86,77
+25452,4,382.0,Pallacanestro Trieste,Luka Brajkovic,foul,,0,,,,,,,,,,86,77
+25452,4,382.0,Maxima Roma,Mirza Alibegovic,ft,made,1,,,,,,,,,,87,77
+25452,4,382.0,Maxima Roma,Mirza Alibegovic,ft,made,1,,,,,,,,,,88,77
+25452,4,375.0,Pallacanestro Trieste,Langston Galloway,foul,,0,,,,,,,,,,88,77
+25452,4,375.0,Maxima Roma,Aaron Holiday,ft,made,1,,,,,,,,,,89,77
+25452,4,375.0,Maxima Roma,Aaron Holiday,ft,made,1,,,,,,,,,,90,77
+25452,4,362.0,Pallacanestro Trieste,Langston Galloway,shot,missed,0,3pt,31.0,34.0,,,,,,,90,77
+25452,4,362.0,Maxima Roma,Hunter Tyson,rebound,,0,,,,,,,def,,,90,77
+25452,4,357.0,Maxima Roma,Hunter Tyson,shot,made,2,2pt,95.0,52.0,,,,,,,92,77
+25452,4,357.0,Pallacanestro Trieste,,timeout,,0,,,,,,,,,,92,77
+25452,4,357.0,Maxima Roma,,sub,,0,,,,,,,,Xavier Moon,Daron Russel,92,77
+25452,4,357.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Michele Ruzzier,Daron Russel,92,77
+25452,4,357.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Sean Mcdermott,Daron Russel,92,77
+25452,4,341.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,8.0,47.0,Colbey Ross,,,,,,92,79
+25452,4,327.0,Maxima Roma,Mirza Alibegovic,shot,made,3,3pt,67.0,48.0,Aaron Holiday,,,,,,95,79
+25452,4,313.0,Maxima Roma,Miro Bilan,foul,,0,,,,,,,,,,95,80
+25452,4,313.0,Pallacanestro Trieste,Luka Brajkovic,ft,made,1,,,,,,,,,,95,80
+25452,4,313.0,Pallacanestro Trieste,Luka Brajkovic,ft,missed,0,,,,,,,,,,95,80
+25452,4,313.0,Maxima Roma,Mirza Alibegovic,rebound,,0,,,,,,,def,,,95,80
+25452,4,296.0,Maxima Roma,Mirza Alibegovic,turnover,,0,,,,,,Lajae Jones,,,,95,80
+25452,4,296.0,Maxima Roma,Hunter Tyson,foul,,0,,,,,,,,,,95,80
+25452,4,287.0,Pallacanestro Trieste,Luka Brajkovic,shot,missed,0,2pt,5.0,55.0,,,,,,,95,80
+25452,4,287.0,Pallacanestro Trieste,Luka Brajkovic,rebound,,0,,,,,,,off,,,95,80
+25452,4,287.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,5.0,55.0,,,,,,,95,82
+25452,4,268.0,Pallacanestro Trieste,Luka Brajkovic,foul,,0,,,,,,,,,,95,82
+25452,4,268.0,Maxima Roma,Miro Bilan,ft,missed,0,,,,,,,,,,95,82
+25452,4,268.0,Maxima Roma,Miro Bilan,ft,made,1,,,,,,,,,,96,82
+25452,4,255.0,Maxima Roma,Aaron Holiday,foul,,0,,,,,,,,,,96,82
+25452,4,255.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,96,83
+25452,4,255.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,96,84
+25452,4,243.0,Maxima Roma,Xavier Moon,turnover,,0,,,,,,Colbey Ross,,,,96,84
+25452,4,236.0,Pallacanestro Trieste,Lajae Jones,shot,made,2,2pt,6.0,53.0,Colbey Ross,,,,,,96,86
+25452,4,212.0,Maxima Roma,Aaron Holiday,shot,missed,0,2pt,93.0,46.0,,,,,,,96,86
+25452,4,212.0,Pallacanestro Trieste,Luka Brajkovic,rebound,,0,,,,,,,def,,,96,86
+25452,4,204.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,5.0,57.0,Sean Mcdermott,,,,,,96,88
+25452,4,176.0,Maxima Roma,Hunter Tyson,shot,missed,0,2pt,80.0,65.0,,,,,,,96,88
+25452,4,176.0,Pallacanestro Trieste,Lajae Jones,rebound,,0,,,,,,,def,,,96,88
+25452,4,164.0,Pallacanestro Trieste,Lajae Jones,shot,made,3,3pt,20.0,7.0,Colbey Ross,,,,,,96,91
+25452,4,164.0,Maxima Roma,,timeout,,0,,,,,,,,,,96,91
+25452,4,164.0,Maxima Roma,,sub,,0,,,,,,,,John Brown,Hunter Tyson,96,91
+25452,4,149.0,Maxima Roma,Xavier Moon,turnover,,0,,,,,,,,,,96,91
+25452,4,131.0,Pallacanestro Trieste,Colbey Ross,shot,missed,0,2pt,8.0,51.0,,,,,,,96,91
+25452,4,131.0,Pallacanestro Trieste,Luka Brajkovic,rebound,,0,,,,,,,off,,,96,91
+25452,4,131.0,Pallacanestro Trieste,Luka Brajkovic,shot,made,2,2pt,8.0,51.0,,,,,,,96,93
+25452,4,110.0,Maxima Roma,Xavier Moon,shot,made,2,2pt,76.0,55.0,,,,,,,98,93
+25452,4,94.0,Maxima Roma,Aaron Holiday,foul,,0,,,,,,,,,,98,93
+25452,4,94.0,Maxima Roma,,sub,,0,,,,,,,,Daron Russel,Luka Brajkovic,98,93
+25452,4,94.0,Maxima Roma,,sub,,0,,,,,,,,Hunter Tyson,,98,93
+25452,4,94.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Lodovico Deangeli,,98,93
+25452,4,94.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,98,94
+25452,4,94.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,98,95
+25452,4,78.0,Maxima Roma,Xavier Moon,shot,made,2,2pt,89.0,43.0,,,,,,,100,95
+25452,4,62.0,Pallacanestro Trieste,Colbey Ross,shot,made,2,2pt,8.0,48.0,,,,,,,100,97
+25452,4,39.0,Maxima Roma,Xavier Moon,shot,missed,0,2pt,93.0,55.0,,,,,,,100,97
+25452,4,39.0,Maxima Roma,John Brown,rebound,,0,,,,,,,off,,,100,97
+25452,4,31.0,Maxima Roma,Daron Russel,shot,made,2,2pt,94.0,52.0,,,,,,,102,97
+25452,4,31.0,Pallacanestro Trieste,,timeout,,0,,,,,,,,,,102,97
+25452,4,31.0,Maxima Roma,,sub,,0,,,,,,,,Giovanni Veronesi,Daron Russel,102,97
+25452,4,31.0,Maxima Roma,,sub,,0,,,,,,,,Carl Wheatle,Daron Russel,102,97
+25452,4,23.0,Pallacanestro Trieste,Lajae Jones,shot,made,3,3pt,8.0,3.0,Colbey Ross,,,,,,102,100
+25452,4,22.0,Maxima Roma,,sub,,0,,,,,,,,Daron Russel,John Brown,102,100
+25452,4,22.0,Maxima Roma,,sub,,0,,,,,,,,Xavier Moon,,102,100
+25452,4,22.0,Pallacanestro Trieste,Lajae Jones,foul,,0,,,,,,,,,,102,100
+25452,4,22.0,Maxima Roma,,sub,,0,,,,,,,,Carl Wheatle,Daron Russel,102,100
+25452,4,22.0,Maxima Roma,,sub,,0,,,,,,,,John Brown,Daron Russel,102,100
+25452,4,22.0,Maxima Roma,Mirza Alibegovic,ft,made,1,,,,,,,,,,103,100
+25452,4,22.0,Maxima Roma,Mirza Alibegovic,ft,made,1,,,,,,,,,,104,100
+25452,4,11.0,Pallacanestro Trieste,Colbey Ross,shot,made,2,2pt,8.0,53.0,,,,,,,104,102
+25452,4,11.0,Maxima Roma,Mirza Alibegovic,foul,,0,,,,,,,,,,104,102
+25452,4,11.0,Maxima Roma,,sub,,0,,,,,,,,Daron Russel,Carl Wheatle,104,102
+25452,4,11.0,Maxima Roma,,sub,,0,,,,,,,,Xavier Moon,,104,102
+25452,4,11.0,Pallacanestro Trieste,Colbey Ross,ft,made,1,,,,,,,,,,104,103
+25452,4,7.0,Pallacanestro Trieste,Lajae Jones,foul,,0,,,,,,,,,,104,103
+25452,4,7.0,Maxima Roma,,sub,,0,,,,,,,,Carl Wheatle,Daron Russel,104,103
+25452,4,7.0,Maxima Roma,,sub,,0,,,,,,,,Aaron Holiday,Xavier Moon,104,103
+25452,4,7.0,Maxima Roma,Hunter Tyson,ft,made,1,,,,,,,,,,105,103
+25452,4,7.0,Maxima Roma,Hunter Tyson,ft,made,1,,,,,,,,,,106,103
+25452,4,7.0,Pallacanestro Trieste,,timeout,,0,,,,,,,,,,106,103
+25452,4,1.0,Pallacanestro Trieste,Colbey Ross,shot,missed,0,3pt,35.0,47.0,,,,,,,106,103
+25452,4,1.0,Maxima Roma,,rebound,,0,,,,,,,def,,,106,103
+25452,4,1.0,Pallacanestro Trieste,Lajae Jones,foul,,0,,,,,,,,,,106,103
+25452,4,1.0,Pallacanestro Trieste,,sub,,0,,,,,,,,Davide Paiano,Lajae Jones,106,103
+25452,4,1.0,Maxima Roma,Giovanni Veronesi,ft,made,1,,,,,,,,,,107,103
+25452,4,1.0,Maxima Roma,Giovanni Veronesi,ft,missed,0,,,,,,,,,,107,103
+25452,4,1.0,Pallacanestro Trieste,Lodovico Deangeli,rebound,,0,,,,,,,def,,,107,103
+25452,3,1.0,Maxima Roma,Giovanni Veronesi,shot,missed,0,3pt,46.0,46.0,,,,,,,77,69
+25453,1,589.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,missed,0,2pt,21.0,53.0,,,,,,,0,0
+25453,1,589.0,UNA Hotels Reggio Emilia,Jaylen Barford,rebound,,0,,,,,,,def,,,0,0
+25453,1,567.0,UNA Hotels Reggio Emilia,Jt Thor,shot,missed,0,2pt,83.0,12.0,,,,,,,0,0
+25453,1,567.0,UNA Hotels Reggio Emilia,Speedy Smith,rebound,,0,,,,,,,off,,,0,0
+25453,1,561.0,UNA Hotels Reggio Emilia,Speedy Smith,shot,made,3,3pt,68.0,37.0,,,,,,,3,0
+25453,1,538.0,Virtus Costa Bologna,Francesco Ferrari,shot,made,2,2pt,5.0,50.0,Wendell Moore,,,,,,3,2
+25453,1,524.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,made,3,3pt,75.0,21.0,Speedy Smith,,,,,,6,2
+25453,1,507.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,made,2,2pt,5.0,51.0,Francesco Ferrari,,,,,,6,4
+25453,1,485.0,UNA Hotels Reggio Emilia,Jt Thor,shot,missed,0,2pt,88.0,35.0,,,,,,,6,4
+25453,1,485.0,Virtus Costa Bologna,Francesco Ferrari,rebound,,0,,,,,,,def,,,6,4
+25453,1,473.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,made,2,2pt,5.0,53.0,Rasheed Bello,,,,,,6,6
+25453,1,450.0,UNA Hotels Reggio Emilia,Derek Ogbeide,turnover,,0,,,,,,,,,,6,6
+25453,1,422.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,foul,,0,,,,,,,,,,6,6
+25453,1,413.0,Virtus Costa Bologna,Rasheed Bello,shot,missed,0,2pt,15.0,45.0,,,,,,,6,6
+25453,1,413.0,Virtus Costa Bologna,Francesco Ferrari,rebound,,0,,,,,,,off,,,6,6
+25453,1,409.0,Virtus Costa Bologna,Francesco Ferrari,shot,missed,0,2pt,15.0,37.0,,,,,,,6,6
+25453,1,409.0,UNA Hotels Reggio Emilia,,rebound,,0,,,,,,,def,,,6,6
+25453,1,393.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,foul,,0,,,,,,,,,,6,6
+25453,1,393.0,UNA Hotels Reggio Emilia,Derek Ogbeide,ft,made,1,,,,,,,,,,7,6
+25453,1,393.0,UNA Hotels Reggio Emilia,Derek Ogbeide,ft,missed,0,,,,,,,,,,7,6
+25453,1,393.0,Virtus Costa Bologna,Francesco Ferrari,rebound,,0,,,,,,,def,,,7,6
+25453,1,378.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,made,2,2pt,8.0,51.0,Wendell Moore,,,,,,7,8
+25453,1,367.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Daniel Hackett,Abass Awudu Abass,7,8
+25453,1,364.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,made,3,3pt,93.0,2.0,Speedy Smith,,,,,,10,8
+25453,1,347.0,Virtus Costa Bologna,Daniel Hackett,shot,missed,0,2pt,21.0,29.0,,,,,,,10,8
+25453,1,347.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,off,,,10,8
+25453,1,339.0,Virtus Costa Bologna,Wendell Moore,shot,made,3,3pt,7.0,97.0,Rasheed Bello,,,,,,10,11
+25453,1,328.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,made,2,2pt,94.0,41.0,,,,,,,12,11
+25453,1,318.0,UNA Hotels Reggio Emilia,Jaylen Barford,foul,,0,,,,,,,,,,12,11
+25453,1,318.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jaime Echenique,Wendell Moore,12,11
+25453,1,318.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Tommaso Baldasso,,12,11
+25453,1,310.0,Virtus Costa Bologna,Daniel Hackett,shot,missed,0,3pt,30.0,67.0,,,,,,,12,11
+25453,1,310.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,off,,,12,11
+25453,1,303.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,missed,0,2pt,7.0,43.0,,,,,,,12,11
+25453,1,303.0,UNA Hotels Reggio Emilia,,rebound,,0,,,,,,,def,,,12,11
+25453,1,290.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,made,3,3pt,68.0,51.0,,,,,,,15,11
+25453,1,280.0,Virtus Costa Bologna,Rasheed Bello,shot,made,2,2pt,7.0,55.0,,,,,,,15,13
+25453,1,270.0,UNA Hotels Reggio Emilia,Speedy Smith,shot,made,3,3pt,75.0,17.0,,,,,,,18,13
+25453,1,255.0,Virtus Costa Bologna,Daniel Hackett,shot,missed,0,3pt,27.0,23.0,,,,,,,18,13
+25453,1,255.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,def,,,18,13
+25453,1,240.0,Virtus Costa Bologna,Daniel Hackett,foul,,0,,,,,,,,,,18,13
+25453,1,240.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Troy Caupain,Jaylen Barford,18,13
+25453,1,240.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Lorenzo Uglietti,Jaylen Barford,18,13
+25453,1,240.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Trent Frazier,Jaylen Barford,18,13
+25453,1,240.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Aliou Diarra,Jaylen Barford,18,13
+25453,1,240.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Bo Klintman,Jaylen Barford,18,13
+25453,1,236.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,turnover,,0,,,,,,Trent Frazier,,,,18,13
+25453,1,232.0,Virtus Costa Bologna,Tommaso Baldasso,shot,made,2,2pt,9.0,53.0,Trent Frazier,,,,,,18,15
+25453,1,216.0,Virtus Costa Bologna,Trent Frazier,foul,,0,,,,,,,,,,18,15
+25453,1,210.0,UNA Hotels Reggio Emilia,Jt Thor,turnover,,0,,,,,,Tommaso Baldasso,,,,18,15
+25453,1,201.0,Virtus Costa Bologna,Bo Klintman,shot,missed,0,3pt,8.0,3.0,,,,,,,18,15
+25453,1,201.0,Virtus Costa Bologna,Trent Frazier,rebound,,0,,,,,,,off,,,18,15
+25453,1,197.0,Virtus Costa Bologna,Bo Klintman,shot,made,3,3pt,15.0,5.0,Trent Frazier,,,,,,18,18
+25453,1,190.0,Virtus Costa Bologna,Trent Frazier,ft,missed,0,,,,,,,,,,18,18
+25453,1,190.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Riccardo Visconti,Jt Thor,18,18
+25453,1,175.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,made,3,3pt,71.0,27.0,,,,,,,21,18
+25453,1,157.0,UNA Hotels Reggio Emilia,Jaime Echenique,foul,,0,,,,,,,,,,21,18
+25453,1,150.0,Virtus Costa Bologna,Aliou Diarra,shot,made,2,2pt,5.0,51.0,Trent Frazier,,,,,,21,20
+25453,1,124.0,Virtus Costa Bologna,Tommaso Baldasso,foul,,0,,,,,,,,,,21,20
+25453,1,124.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,made,3,3pt,82.0,93.0,Lorenzo Uglietti,,,,,,24,20
+25453,1,116.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,foul,,0,,,,,,,,,,24,20
+25453,1,100.0,Virtus Costa Bologna,Bo Klintman,shot,made,2,2pt,9.0,45.0,,,,,,,24,22
+25453,1,86.0,UNA Hotels Reggio Emilia,Jaime Echenique,shot,made,2,2pt,93.0,56.0,Lorenzo Uglietti,,,,,,26,22
+25453,1,73.0,Virtus Costa Bologna,Trent Frazier,shot,missed,0,3pt,32.0,54.0,,,,,,,26,22
+25453,1,73.0,Virtus Costa Bologna,,rebound,,0,,,,,,,off,,,26,22
+25453,1,71.0,UNA Hotels Reggio Emilia,Jaime Echenique,foul,,0,,,,,,,,,,26,22
+25453,1,71.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Derek Ogbeide,Jaime Echenique,26,22
+25453,1,71.0,Virtus Costa Bologna,Aliou Diarra,ft,missed,0,,,,,,,,,,26,22
+25453,1,71.0,Virtus Costa Bologna,Aliou Diarra,ft,made,1,,,,,,,,,,26,23
+25453,1,63.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,missed,0,2pt,77.0,70.0,,,,,,,26,23
+25453,1,63.0,Virtus Costa Bologna,Trent Frazier,rebound,,0,,,,,,,def,,,26,23
+25453,1,56.0,Virtus Costa Bologna,Tommaso Baldasso,shot,missed,0,3pt,27.0,86.0,,,,,,,26,23
+25453,1,56.0,Virtus Costa Bologna,Bo Klintman,rebound,,0,,,,,,,off,,,26,23
+25453,1,46.0,Virtus Costa Bologna,Aliou Diarra,foul,,0,,,,,,,,,,26,23
+25453,1,46.0,Virtus Costa Bologna,Aliou Diarra,turnover,,0,,,,,,,,,,26,23
+25453,1,40.0,Virtus Costa Bologna,Tommaso Baldasso,foul,,0,,,,,,,,,,26,23
+25453,1,40.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,ft,missed,0,,,,,,,,,,26,23
+25453,1,40.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,ft,missed,0,,,,,,,,,,26,23
+25453,1,40.0,Virtus Costa Bologna,Daniel Hackett,rebound,,0,,,,,,,def,,,26,23
+25453,1,12.0,Virtus Costa Bologna,Trent Frazier,turnover,,0,,,,,,Tomas Woldetensae,,,,26,23
+25453,1,4.0,UNA Hotels Reggio Emilia,Derek Ogbeide,shot,missed,0,2pt,92.0,49.0,,,,,,,26,23
+25453,1,4.0,UNA Hotels Reggio Emilia,Riccardo Visconti,rebound,,0,,,,,,,off,,,26,23
+25453,1,4.0,UNA Hotels Reggio Emilia,Riccardo Visconti,shot,made,2,2pt,91.0,55.0,,,,,,,28,23
+25453,1,4.0,Virtus Costa Bologna,Trent Frazier,shot,missed,0,3pt,44.0,51.0,,,,,,,28,23
+25453,2,600.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jt Thor,Aliou Diarra,28,23
+25453,2,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Wendell Moore,,28,23
+25453,2,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Mouhamet Rassoul Diouf,,28,23
+25453,2,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Abass Awudu Abass,,28,23
+25453,2,586.0,Virtus Costa Bologna,Abass Awudu Abass,foul,,0,,,,,,,,,,28,23
+25453,2,577.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,shot,made,2,2pt,89.0,21.0,,,,,,,30,23
+25453,2,561.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,22.0,93.0,Wendell Moore,,,,,,30,26
+25453,2,537.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,missed,0,3pt,66.0,51.0,,,,,,,30,26
+25453,2,537.0,UNA Hotels Reggio Emilia,Derek Ogbeide,rebound,,0,,,,,,,off,,,30,26
+25453,2,532.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,shot,made,2,2pt,94.0,47.0,Derek Ogbeide,,,,,,32,26
+25453,2,526.0,Virtus Costa Bologna,Bo Klintman,turnover,,0,,,,,,,,,,32,26
+25453,2,526.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Kessler Edwards,Bo Klintman,32,26
+25453,2,511.0,UNA Hotels Reggio Emilia,Troy Caupain,turnover,,0,,,,,,,,,,32,26
+25453,2,499.0,Virtus Costa Bologna,Kessler Edwards,shot,missed,0,2pt,16.0,51.0,,,,,,,32,26
+25453,2,499.0,UNA Hotels Reggio Emilia,Riccardo Visconti,rebound,,0,,,,,,,def,,,32,26
+25453,2,493.0,UNA Hotels Reggio Emilia,Jt Thor,shot,made,2,2pt,91.0,57.0,Troy Caupain,,,,,,34,26
+25453,2,483.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,21.0,91.0,Mouhamet Rassoul Diouf,,,,,,34,29
+25453,2,466.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,missed,0,2pt,88.0,49.0,,Mouhamet Rassoul Diouf,,,,,34,29
+25453,2,466.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,def,,,34,29
+25453,2,456.0,Virtus Costa Bologna,Trent Frazier,turnover,,0,,,,,,Troy Caupain,,,,34,29
+25453,2,451.0,Virtus Costa Bologna,Wendell Moore,foul,,0,,,,,,,,,,34,29
+25453,2,451.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jaylen Barford,Trent Frazier,34,29
+25453,2,451.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Rasheed Bello,,34,29
+25453,2,451.0,UNA Hotels Reggio Emilia,Derek Ogbeide,ft,missed,0,,,,,,,,,,34,29
+25453,2,451.0,UNA Hotels Reggio Emilia,Derek Ogbeide,ft,missed,0,,,,,,,,,,34,29
+25453,2,451.0,Virtus Costa Bologna,Wendell Moore,rebound,,0,,,,,,,def,,,34,29
+25453,2,448.0,Virtus Costa Bologna,Rasheed Bello,shot,made,3,3pt,23.0,88.0,Wendell Moore,,,,,,34,32
+25453,2,426.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,83.0,83.0,,,,,,,34,32
+25453,2,426.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,off,,,34,32
+25453,2,416.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,missed,0,2pt,83.0,25.0,,,,,,,34,32
+25453,2,416.0,Virtus Costa Bologna,Wendell Moore,rebound,,0,,,,,,,def,,,34,32
+25453,2,413.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jaime Echenique,Lorenzo Uglietti,34,32
+25453,2,413.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Speedy Smith,Lorenzo Uglietti,34,32
+25453,2,406.0,Virtus Costa Bologna,Rasheed Bello,shot,made,3,3pt,29.0,72.0,,,,,,,34,35
+25453,2,393.0,UNA Hotels Reggio Emilia,,timeout,,0,,,,,,,,,,34,35
+25453,2,381.0,UNA Hotels Reggio Emilia,Jaime Echenique,shot,missed,0,2pt,93.0,60.0,,,,,,,34,35
+25453,2,381.0,Virtus Costa Bologna,Kessler Edwards,rebound,,0,,,,,,,def,,,34,35
+25453,2,371.0,Virtus Costa Bologna,Abass Awudu Abass,shot,missed,0,3pt,24.0,18.0,,,,,,,34,35
+25453,2,371.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,off,,,34,35
+25453,2,354.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,missed,0,2pt,9.0,75.0,,,,,,,34,35
+25453,2,354.0,UNA Hotels Reggio Emilia,Troy Caupain,rebound,,0,,,,,,,def,,,34,35
+25453,2,348.0,UNA Hotels Reggio Emilia,Jt Thor,shot,made,2,2pt,94.0,51.0,Troy Caupain,,,,,,36,35
+25453,2,339.0,Virtus Costa Bologna,Wendell Moore,shot,made,2,2pt,7.0,45.0,Rasheed Bello,,,,,,36,37
+25453,2,320.0,UNA Hotels Reggio Emilia,Jaime Echenique,shot,made,2,2pt,93.0,46.0,,,,,,,38,37
+25453,2,304.0,UNA Hotels Reggio Emilia,Speedy Smith,foul,,0,,,,,,,,,,38,37
+25453,2,304.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Daniel Hackett,Abass Awudu Abass,38,37
+25453,2,292.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,missed,0,2pt,14.0,59.0,,,,,,,38,37
+25453,2,292.0,Virtus Costa Bologna,,turnover,,0,,,,,,,,,,38,37
+25453,2,284.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Tomas Woldetensae,Troy Caupain,38,37
+25453,2,261.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,made,2,2pt,86.0,19.0,,,,,,,40,37
+25453,2,250.0,Virtus Costa Bologna,Kessler Edwards,shot,made,3,3pt,29.0,27.0,Rasheed Bello,,,,,,40,40
+25453,2,230.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,3pt,75.0,87.0,,,,,,,40,40
+25453,2,230.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,off,,,40,40
+25453,2,216.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,92.0,58.0,,,,,,,40,40
+25453,2,216.0,Virtus Costa Bologna,Rasheed Bello,rebound,,0,,,,,,,def,,,40,40
+25453,2,210.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,foul,,0,,,,,,,,,,40,41
+25453,2,210.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Tommaso Baldasso,Wendell Moore,40,41
+25453,2,210.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Francesco Ferrari,Wendell Moore,40,41
+25453,2,210.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Aliou Diarra,Wendell Moore,40,41
+25453,2,210.0,Virtus Costa Bologna,Rasheed Bello,ft,made,1,,,,,,,,,,40,41
+25453,2,210.0,Virtus Costa Bologna,Rasheed Bello,ft,missed,0,,,,,,,,,,40,41
+25453,2,210.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Trent Frazier,Rasheed Bello,40,41
+25453,2,198.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,28.0,25.0,,,,,,,40,44
+25453,2,183.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,made,2,2pt,94.0,46.0,Speedy Smith,,,,,,42,44
+25453,2,176.0,Virtus Costa Bologna,Francesco Ferrari,turnover,,0,,,,,,Jaylen Barford,,,,42,44
+25453,2,169.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,93.0,52.0,,,,,,,42,44
+25453,2,169.0,UNA Hotels Reggio Emilia,,rebound,,0,,,,,,,off,,,42,44
+25453,2,169.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,91.0,45.0,,,,,,,42,44
+25453,2,169.0,UNA Hotels Reggio Emilia,Jaime Echenique,rebound,,0,,,,,,,off,,,42,44
+25453,2,169.0,UNA Hotels Reggio Emilia,Jaime Echenique,shot,missed,0,2pt,91.0,45.0,,,,,,,42,44
+25453,2,169.0,Virtus Costa Bologna,Aliou Diarra,rebound,,0,,,,,,,def,,,42,44
+25453,2,158.0,Virtus Costa Bologna,Tommaso Baldasso,shot,missed,0,3pt,16.0,4.0,,Jt Thor,,,,,42,44
+25453,2,158.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,rebound,,0,,,,,,,def,,,42,44
+25453,2,150.0,UNA Hotels Reggio Emilia,Speedy Smith,shot,made,3,3pt,70.0,31.0,,,,,,,45,44
+25453,2,139.0,UNA Hotels Reggio Emilia,Jt Thor,foul,,0,,,,,,,,,,45,44
+25453,2,139.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Troy Caupain,Jaime Echenique,45,44
+25453,2,125.0,Virtus Costa Bologna,Trent Frazier,shot,missed,0,3pt,32.0,41.0,,,,,,,45,44
+25453,2,125.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,rebound,,0,,,,,,,def,,,45,44
+25453,2,125.0,Virtus Costa Bologna,Aliou Diarra,foul,,0,,,,,,,,,,45,44
+25453,2,125.0,UNA Hotels Reggio Emilia,,timeout,,0,,,,,,,,,,45,44
+25453,2,125.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Bo Klintman,Aliou Diarra,45,44
+25453,2,105.0,UNA Hotels Reggio Emilia,Speedy Smith,shot,missed,0,3pt,67.0,52.0,,,,,,,45,44
+25453,2,105.0,Virtus Costa Bologna,,rebound,,0,,,,,,,def,,,45,44
+25453,2,95.0,Virtus Costa Bologna,Bo Klintman,shot,made,3,3pt,29.0,75.0,Trent Frazier,,,,,,45,47
+25453,2,66.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,3pt,67.0,39.0,,,,,,,45,47
+25453,2,66.0,Virtus Costa Bologna,,rebound,,0,,,,,,,def,,,45,47
+25453,2,59.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Lorenzo Uglietti,Tomas Woldetensae,45,47
+25453,2,59.0,Virtus Costa Bologna,,timeout,,0,,,,,,,,,,45,47
+25453,2,59.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Riccardo Visconti,Lorenzo Uglietti,45,47
+25453,2,52.0,Virtus Costa Bologna,Tommaso Baldasso,turnover,,0,,,,,,Jaylen Barford,,,,45,47
+25453,2,46.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,92.0,49.0,,Bo Klintman,,,,,45,47
+25453,2,46.0,UNA Hotels Reggio Emilia,,rebound,,0,,,,,,,off,,,45,47
+25453,2,42.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jaime Echenique,Riccardo Visconti,45,47
+25453,2,35.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,3pt,76.0,11.0,,,,,,,45,47
+25453,2,35.0,Virtus Costa Bologna,Daniel Hackett,rebound,,0,,,,,,,def,,,45,47
+25453,2,15.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,19.0,5.0,Daniel Hackett,,,,,,45,50
+25453,2,3.0,Virtus Costa Bologna,Francesco Ferrari,foul,,0,,,,,,,,,,45,50
+25453,2,3.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Rasheed Bello,Tommaso Baldasso,45,50
+25453,3,600.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Tomas Woldetensae,Bo Klintman,45,50
+25453,3,600.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Derek Ogbeide,,45,50
+25453,3,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Wendell Moore,,45,50
+25453,3,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Mouhamet Rassoul Diouf,,45,50
+25453,3,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Abass Awudu Abass,,45,50
+25453,3,590.0,UNA Hotels Reggio Emilia,Jt Thor,foul,,0,,,,,,,,,,45,50
+25453,3,590.0,Virtus Costa Bologna,Abass Awudu Abass,ft,made,1,,,,,,,,,,45,51
+25453,3,590.0,Virtus Costa Bologna,Abass Awudu Abass,ft,made,1,,,,,,,,,,45,52
+25453,3,568.0,UNA Hotels Reggio Emilia,Derek Ogbeide,shot,missed,0,2pt,7.0,56.0,,,,,,,45,52
+25453,3,568.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,off,,,45,52
+25453,3,563.0,UNA Hotels Reggio Emilia,Jt Thor,shot,missed,0,2pt,14.0,70.0,,,,,,,45,52
+25453,3,563.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,def,,,45,52
+25453,3,549.0,Virtus Costa Bologna,Abass Awudu Abass,shot,made,2,2pt,97.0,72.0,,,,,,,45,54
+25453,3,537.0,UNA Hotels Reggio Emilia,Speedy Smith,shot,made,2,2pt,19.0,68.0,,,,,,,47,54
+25453,3,528.0,UNA Hotels Reggio Emilia,Speedy Smith,foul,,0,,,,,,,,,,47,54
+25453,3,528.0,Virtus Costa Bologna,Abass Awudu Abass,shot,made,3,3pt,87.0,5.0,Wendell Moore,,,,,,47,57
+25453,3,515.0,UNA Hotels Reggio Emilia,Derek Ogbeide,turnover,,0,,,,,,,,,,47,57
+25453,3,515.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jaime Echenique,Derek Ogbeide,47,57
+25453,3,496.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,missed,0,2pt,94.0,63.0,,,,,,,47,57
+25453,3,496.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,def,,,47,57
+25453,3,484.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,missed,0,3pt,29.0,23.0,,,,,,,47,57
+25453,3,484.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,def,,,47,57
+25453,3,477.0,Virtus Costa Bologna,Abass Awudu Abass,shot,missed,0,3pt,88.0,4.0,,,,,,,47,57
+25453,3,477.0,Virtus Costa Bologna,,rebound,,0,,,,,,,off,,,47,57
+25453,3,475.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,foul,,0,,,,,,,,,,47,57
+25453,3,470.0,Virtus Costa Bologna,Francesco Ferrari,shot,made,3,3pt,72.0,28.0,Rasheed Bello,,,,,,47,60
+25453,3,470.0,UNA Hotels Reggio Emilia,,timeout,,0,,,,,,,,,,47,60
+25453,3,465.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Troy Caupain,Tomas Woldetensae,47,60
+25453,3,465.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Lorenzo Uglietti,Tomas Woldetensae,47,60
+25453,3,444.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,missed,0,3pt,27.0,25.0,,,,,,,47,60
+25453,3,444.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,off,,,47,60
+25453,3,440.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,3pt,29.0,22.0,,,,,,,47,60
+25453,3,440.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,off,,,47,60
+25453,3,435.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,12.0,49.0,,Mouhamet Rassoul Diouf,,,,,47,60
+25453,3,435.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,def,,,47,60
+25453,3,430.0,Virtus Costa Bologna,Wendell Moore,shot,made,3,3pt,84.0,4.0,Mouhamet Rassoul Diouf,,,,,,47,63
+25453,3,403.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,8.0,53.0,,,,,,,47,63
+25453,3,403.0,UNA Hotels Reggio Emilia,Jaime Echenique,rebound,,0,,,,,,,off,,,47,63
+25453,3,399.0,Virtus Costa Bologna,Francesco Ferrari,foul,,0,,,,,,,,,,47,63
+25453,3,399.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Daniel Hackett,Abass Awudu Abass,47,63
+25453,3,399.0,UNA Hotels Reggio Emilia,Jaime Echenique,ft,made,1,,,,,,,,,,48,63
+25453,3,399.0,UNA Hotels Reggio Emilia,Jaime Echenique,ft,made,1,,,,,,,,,,49,63
+25453,3,379.0,Virtus Costa Bologna,Daniel Hackett,shot,missed,0,3pt,67.0,54.0,,,,,,,49,63
+25453,3,379.0,Virtus Costa Bologna,Rasheed Bello,rebound,,0,,,,,,,off,,,49,63
+25453,3,376.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,foul,,0,,,,,,,,,,49,63
+25453,3,368.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,missed,0,2pt,93.0,43.0,,Jt Thor,,,,,49,63
+25453,3,368.0,UNA Hotels Reggio Emilia,Troy Caupain,rebound,,0,,,,,,,def,,,49,63
+25453,3,353.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,made,2,2pt,8.0,57.0,,,,,,,51,63
+25453,3,353.0,Virtus Costa Bologna,Daniel Hackett,foul,,0,,,,,,,,,,51,63
+25453,3,353.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Riccardo Visconti,Jt Thor,51,63
+25453,3,353.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Trent Frazier,Jt Thor,51,63
+25453,3,353.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Tommaso Baldasso,Jt Thor,51,63
+25453,3,353.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Aliou Diarra,Jt Thor,51,63
+25453,3,353.0,UNA Hotels Reggio Emilia,Troy Caupain,ft,made,1,,,,,,,,,,52,63
+25453,3,341.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,74.0,16.0,Aliou Diarra,,,,,,52,66
+25453,3,321.0,UNA Hotels Reggio Emilia,Riccardo Visconti,shot,made,3,3pt,13.0,5.0,Jaylen Barford,,,,,,55,66
+25453,3,321.0,Virtus Costa Bologna,Francesco Ferrari,foul,,0,,,,,,,,,,55,66
+25453,3,321.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Bo Klintman,Francesco Ferrari,55,66
+25453,3,321.0,UNA Hotels Reggio Emilia,Riccardo Visconti,ft,made,1,,,,,,,,,,56,66
+25453,3,310.0,Virtus Costa Bologna,Trent Frazier,shot,missed,0,3pt,72.0,22.0,,,,,,,56,66
+25453,3,310.0,UNA Hotels Reggio Emilia,Jaylen Barford,rebound,,0,,,,,,,def,,,56,66
+25453,3,298.0,Virtus Costa Bologna,Daniel Hackett,foul,,0,,,,,,,,,,56,66
+25453,3,297.0,UNA Hotels Reggio Emilia,Jaime Echenique,shot,made,2,2pt,5.0,46.0,Lorenzo Uglietti,,,,,,58,66
+25453,3,281.0,Virtus Costa Bologna,Trent Frazier,shot,missed,0,3pt,68.0,41.0,,,,,,,58,66
+25453,3,281.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,rebound,,0,,,,,,,def,,,58,66
+25453,3,277.0,Virtus Costa Bologna,Aliou Diarra,foul,,0,,,,,,,,,,58,66
+25453,3,277.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Derek Ogbeide,Jaime Echenique,58,66
+25453,3,277.0,UNA Hotels Reggio Emilia,Riccardo Visconti,ft,made,1,,,,,,,,,,59,66
+25453,3,277.0,UNA Hotels Reggio Emilia,Riccardo Visconti,ft,made,1,,,,,,,,,,60,66
+25453,3,268.0,Virtus Costa Bologna,Aliou Diarra,shot,made,2,2pt,95.0,50.0,Trent Frazier,,,,,,60,68
+25453,3,238.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,made,3,3pt,28.0,77.0,Troy Caupain,,,,,,63,68
+25453,3,224.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,foul,,0,,,,,,,,,,63,68
+25453,3,224.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Speedy Smith,Jaylen Barford,63,68
+25453,3,224.0,Virtus Costa Bologna,Trent Frazier,ft,made,1,,,,,,,,,,63,69
+25453,3,224.0,Virtus Costa Bologna,Trent Frazier,ft,made,1,,,,,,,,,,63,70
+25453,3,204.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,shot,missed,0,3pt,26.0,86.0,,,,,,,63,70
+25453,3,204.0,Virtus Costa Bologna,Bo Klintman,rebound,,0,,,,,,,def,,,63,70
+25453,3,186.0,Virtus Costa Bologna,Tommaso Baldasso,shot,made,3,3pt,70.0,40.0,Daniel Hackett,,,,,,63,73
+25453,3,160.0,UNA Hotels Reggio Emilia,Speedy Smith,shot,missed,0,2pt,9.0,77.0,,,,,,,63,73
+25453,3,160.0,UNA Hotels Reggio Emilia,Troy Caupain,rebound,,0,,,,,,,off,,,63,73
+25453,3,156.0,UNA Hotels Reggio Emilia,Riccardo Visconti,shot,missed,0,3pt,21.0,12.0,,,,,,,63,73
+25453,3,156.0,Virtus Costa Bologna,,rebound,,0,,,,,,,def,,,63,73
+25453,3,153.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,foul,,0,,,,,,,,,,63,73
+25453,3,153.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jt Thor,Lorenzo Uglietti,63,73
+25453,3,153.0,Virtus Costa Bologna,Aliou Diarra,ft,made,1,,,,,,,,,,63,74
+25453,3,153.0,Virtus Costa Bologna,Aliou Diarra,ft,made,1,,,,,,,,,,63,75
+25453,3,145.0,UNA Hotels Reggio Emilia,Speedy Smith,turnover,,0,,,,,,,,,,63,75
+25453,3,123.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,70.0,20.0,,,,,,,63,78
+25453,3,118.0,Virtus Costa Bologna,Tommaso Baldasso,foul,,0,,,,,,,,,,63,78
+25453,3,118.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jaime Echenique,Derek Ogbeide,63,78
+25453,3,118.0,UNA Hotels Reggio Emilia,Speedy Smith,ft,made,1,,,,,,,,,,64,78
+25453,3,118.0,UNA Hotels Reggio Emilia,Speedy Smith,ft,missed,0,,,,,,,,,,64,78
+25453,3,118.0,Virtus Costa Bologna,Daniel Hackett,rebound,,0,,,,,,,def,,,64,78
+25453,3,107.0,UNA Hotels Reggio Emilia,Jt Thor,foul,,0,,,,,,,,,,64,78
+25453,3,103.0,Virtus Costa Bologna,Aliou Diarra,ft,made,1,,,,,,,,,,64,79
+25453,3,103.0,Virtus Costa Bologna,Aliou Diarra,ft,made,1,,,,,,,,,,64,80
+25453,3,103.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Kessler Edwards,Aliou Diarra,64,80
+25453,3,102.0,UNA Hotels Reggio Emilia,Jt Thor,shot,missed,0,3pt,31.0,34.0,,,,,,,64,80
+25453,3,102.0,Virtus Costa Bologna,Tommaso Baldasso,rebound,,0,,,,,,,def,,,64,80
+25453,3,92.0,Virtus Costa Bologna,Bo Klintman,shot,made,2,2pt,93.0,45.0,Trent Frazier,,,,,,64,82
+25453,3,77.0,UNA Hotels Reggio Emilia,,timeout,,0,,,,,,,,,,64,82
+25453,3,71.0,UNA Hotels Reggio Emilia,Riccardo Visconti,shot,missed,0,3pt,19.0,95.0,,,,,,,64,82
+25453,3,71.0,UNA Hotels Reggio Emilia,Speedy Smith,rebound,,0,,,,,,,off,,,64,82
+25453,3,65.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,missed,0,3pt,17.0,8.0,,,,,,,64,82
+25453,3,65.0,Virtus Costa Bologna,Bo Klintman,rebound,,0,,,,,,,def,,,64,82
+25453,3,54.0,Virtus Costa Bologna,Bo Klintman,shot,missed,0,3pt,77.0,86.0,,,,,,,64,82
+25453,3,54.0,Virtus Costa Bologna,,rebound,,0,,,,,,,off,,,64,82
+25453,3,37.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,68.0,35.0,,,,,,,64,85
+25453,3,11.0,Virtus Costa Bologna,Trent Frazier,foul,,0,,,,,,,,,,64,85
+25453,3,11.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Lorenzo Uglietti,Jaime Echenique,64,85
+25453,3,11.0,UNA Hotels Reggio Emilia,Riccardo Visconti,ft,missed,0,,,,,,,,,,64,85
+25453,3,11.0,UNA Hotels Reggio Emilia,Riccardo Visconti,ft,made,1,,,,,,,,,,65,85
+25453,3,6.0,Virtus Costa Bologna,Tommaso Baldasso,shot,missed,0,3pt,77.0,90.0,,,,,,,65,85
+25453,3,6.0,Virtus Costa Bologna,Bo Klintman,rebound,,0,,,,,,,off,,,65,85
+25453,4,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Rasheed Bello,Bo Klintman,65,85
+25453,4,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Wendell Moore,,65,85
+25453,4,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Mouhamet Rassoul Diouf,,65,85
+25453,4,600.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Abass Awudu Abass,,65,85
+25453,4,591.0,UNA Hotels Reggio Emilia,Troy Caupain,shot,missed,0,3pt,19.0,10.0,,,,,,,65,85
+25453,4,591.0,Virtus Costa Bologna,Kessler Edwards,rebound,,0,,,,,,,def,,,65,85
+25453,4,586.0,UNA Hotels Reggio Emilia,Speedy Smith,foul,,0,,,,,,,,,,65,85
+25453,4,570.0,Virtus Costa Bologna,Rasheed Bello,turnover,,0,,,,,,,,,,65,85
+25453,4,559.0,Virtus Costa Bologna,Rasheed Bello,foul,,0,,,,,,,,,,65,85
+25453,4,555.0,UNA Hotels Reggio Emilia,Riccardo Visconti,shot,missed,0,2pt,21.0,40.0,,Kessler Edwards,,,,,65,85
+25453,4,555.0,UNA Hotels Reggio Emilia,Riccardo Visconti,rebound,,0,,,,,,,off,,,65,85
+25453,4,549.0,Virtus Costa Bologna,Kessler Edwards,foul,,0,,,,,,,,,,65,85
+25453,4,513.0,UNA Hotels Reggio Emilia,Riccardo Visconti,ft,missed,0,,,,,,,,,,65,85
+25453,4,513.0,UNA Hotels Reggio Emilia,Riccardo Visconti,ft,missed,0,,,,,,,,,,65,85
+25453,4,513.0,Virtus Costa Bologna,Kessler Edwards,rebound,,0,,,,,,,def,,,65,85
+25453,4,513.0,Virtus Costa Bologna,Wendell Moore,shot,missed,0,2pt,92.0,46.0,,,,,,,65,85
+25453,4,513.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,rebound,,0,,,,,,,def,,,65,85
+25453,4,510.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,shot,missed,0,2pt,5.0,80.0,,,,,,,65,85
+25453,4,510.0,Virtus Costa Bologna,,rebound,,0,,,,,,,def,,,65,85
+25453,4,491.0,Virtus Costa Bologna,Wendell Moore,shot,made,3,3pt,88.0,97.0,Kessler Edwards,,,,,,65,88
+25453,4,471.0,UNA Hotels Reggio Emilia,Riccardo Visconti,shot,missed,0,2pt,13.0,71.0,,,,,,,65,88
+25453,4,471.0,Virtus Costa Bologna,Kessler Edwards,rebound,,0,,,,,,,def,,,65,88
+25453,4,461.0,Virtus Costa Bologna,Abass Awudu Abass,shot,missed,0,3pt,93.0,98.0,,,,,,,65,88
+25453,4,461.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,def,,,65,88
+25453,4,454.0,Virtus Costa Bologna,Abass Awudu Abass,foul,,0,,,,,,,,,,65,88
+25453,4,454.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Tomas Woldetensae,Jt Thor,65,88
+25453,4,454.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Derek Ogbeide,Jt Thor,65,88
+25453,4,439.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,foul,,0,,,,,,,,,,65,88
+25453,4,439.0,UNA Hotels Reggio Emilia,Troy Caupain,ft,made,1,,,,,,,,,,66,88
+25453,4,439.0,UNA Hotels Reggio Emilia,Troy Caupain,ft,made,1,,,,,,,,,,67,88
+25453,4,439.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jaylen Barford,Troy Caupain,67,88
+25453,4,427.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,made,2,2pt,92.0,50.0,Rasheed Bello,,,,,,67,90
+25453,4,404.0,UNA Hotels Reggio Emilia,Speedy Smith,turnover,,0,,,,,,Abass Awudu Abass,,,,67,90
+25453,4,397.0,UNA Hotels Reggio Emilia,Jaylen Barford,foul,,0,,,,,,,,,,67,90
+25453,4,397.0,UNA Hotels Reggio Emilia,,timeout,,0,,,,,,,,,,67,90
+25453,4,396.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Troy Caupain,Abass Awudu Abass,67,90
+25453,4,396.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Tommaso Baldasso,,67,90
+25453,4,396.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Francesco Ferrari,,67,90
+25453,4,395.0,Virtus Costa Bologna,Francesco Ferrari,shot,missed,0,3pt,75.0,84.0,,,,,,,67,90
+25453,4,395.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,off,,,67,90
+25453,4,378.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Bo Klintman,Kessler Edwards,67,90
+25453,4,377.0,Virtus Costa Bologna,Bo Klintman,shot,missed,0,3pt,72.0,82.0,,,,,,,67,90
+25453,4,377.0,UNA Hotels Reggio Emilia,Derek Ogbeide,rebound,,0,,,,,,,def,,,67,90
+25453,4,362.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,missed,0,2pt,6.0,42.0,,,,,,,67,90
+25453,4,362.0,Virtus Costa Bologna,Rasheed Bello,rebound,,0,,,,,,,def,,,67,90
+25453,4,353.0,Virtus Costa Bologna,Tommaso Baldasso,shot,missed,0,3pt,71.0,31.0,,,,,,,67,90
+25453,4,353.0,Virtus Costa Bologna,,rebound,,0,,,,,,,off,,,67,90
+25453,4,350.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Trent Frazier,Rasheed Bello,67,90
+25453,4,344.0,Virtus Costa Bologna,Trent Frazier,turnover,,0,,,,,,Lorenzo Uglietti,,,,67,90
+25453,4,340.0,UNA Hotels Reggio Emilia,Jaylen Barford,shot,missed,0,2pt,8.0,56.0,,Mouhamet Rassoul Diouf,,,,,67,90
+25453,4,340.0,Virtus Costa Bologna,Trent Frazier,rebound,,0,,,,,,,def,,,67,90
+25453,4,333.0,Virtus Costa Bologna,Bo Klintman,shot,made,2,2pt,95.0,50.0,Trent Frazier,,,,,,67,92
+25453,4,312.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,shot,made,3,3pt,15.0,6.0,Jaylen Barford,,,,,,70,92
+25453,4,292.0,UNA Hotels Reggio Emilia,Derek Ogbeide,foul,,0,,,,,,,,,,70,92
+25453,4,292.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,ft,missed,0,,,,,,,,,,70,92
+25453,4,292.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,ft,missed,0,,,,,,,,,,70,92
+25453,4,292.0,UNA Hotels Reggio Emilia,Derek Ogbeide,rebound,,0,,,,,,,def,,,70,92
+25453,4,288.0,UNA Hotels Reggio Emilia,Jaylen Barford,turnover,,0,,,,,,Francesco Ferrari,,,,70,92
+25453,4,268.0,Virtus Costa Bologna,Tommaso Baldasso,shot,missed,0,3pt,68.0,51.0,,,,,,,70,94
+25453,4,268.0,Virtus Costa Bologna,,rebound,,0,,,,,,,off,,,70,94
+25453,4,268.0,UNA Hotels Reggio Emilia,Jaylen Barford,foul,,0,,,,,,,,,,70,94
+25453,4,268.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Riccardo Visconti,Mouhamet Rassoul Diouf,70,94
+25453,4,268.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Aliou Diarra,,70,94
+25453,4,268.0,Virtus Costa Bologna,Bo Klintman,ft,made,1,,,,,,,,,,70,93
+25453,4,268.0,Virtus Costa Bologna,Bo Klintman,ft,made,1,,,,,,,,,,70,94
+25453,4,268.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Achille Lonati,Bo Klintman,70,94
+25453,4,253.0,UNA Hotels Reggio Emilia,Derek Ogbeide,shot,made,2,2pt,6.0,47.0,Lorenzo Uglietti,,,,,,72,94
+25453,4,237.0,Virtus Costa Bologna,Trent Frazier,shot,made,3,3pt,69.0,40.0,,,,,,,72,97
+25453,4,217.0,UNA Hotels Reggio Emilia,Derek Ogbeide,shot,made,2,2pt,5.0,51.0,Lorenzo Uglietti,,,,,,74,97
+25453,4,203.0,Virtus Costa Bologna,Achille Lonati,shot,missed,0,3pt,94.0,98.0,,,,,,,74,97
+25453,4,203.0,Virtus Costa Bologna,Aliou Diarra,rebound,,0,,,,,,,off,,,74,97
+25453,4,188.0,Virtus Costa Bologna,Aliou Diarra,shot,made,2,2pt,95.0,50.0,Achille Lonati,,,,,,74,99
+25453,4,188.0,Virtus Costa Bologna,Aliou Diarra,foul,,0,,,,,,,,,,74,99
+25453,4,188.0,UNA Hotels Reggio Emilia,Jaylen Barford,ft,missed,0,,,,,,,,,,74,99
+25453,4,188.0,UNA Hotels Reggio Emilia,Derek Ogbeide,foul,,0,,,,,,,,,,74,99
+25453,4,188.0,Virtus Costa Bologna,Aliou Diarra,ft,made,1,,,,,,,,,,74,100
+25453,4,188.0,Virtus Costa Bologna,Aliou Diarra,ft,made,1,,,,,,,,,,74,101
+25453,4,188.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Jt Thor,Jaylen Barford,74,101
+25453,4,188.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Mouhamet Rassoul Diouf,Jaylen Barford,74,101
+25453,4,169.0,UNA Hotels Reggio Emilia,Riccardo Visconti,foul,,0,,,,,,,,,,74,101
+25453,4,169.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,ft,missed,0,,,,,,,,,,74,101
+25453,4,169.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,ft,missed,0,,,,,,,,,,74,101
+25453,4,169.0,UNA Hotels Reggio Emilia,Derek Ogbeide,rebound,,0,,,,,,,def,,,74,101
+25453,4,150.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,missed,0,3pt,26.0,13.0,,,,,,,74,101
+25453,4,150.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,rebound,,0,,,,,,,off,,,74,101
+25453,4,146.0,UNA Hotels Reggio Emilia,Riccardo Visconti,shot,made,2,2pt,9.0,48.0,,,,,,,76,101
+25453,4,133.0,Virtus Costa Bologna,Tommaso Baldasso,shot,made,2,2pt,78.0,62.0,,,,,,,76,103
+25453,4,116.0,UNA Hotels Reggio Emilia,Riccardo Visconti,turnover,,0,,,,,,Trent Frazier,,,,76,103
+25453,4,112.0,Virtus Costa Bologna,Trent Frazier,shot,missed,0,2pt,91.0,53.0,,Jt Thor,,,,,76,103
+25453,4,112.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,off,,,76,103
+25453,4,108.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,made,2,2pt,94.0,51.0,,,,,,,76,105
+25453,4,108.0,UNA Hotels Reggio Emilia,,sub,,0,,,,,,,,Luca Manfredotti,Riccardo Visconti,76,105
+25453,4,108.0,Virtus Costa Bologna,,sub,,0,,,,,,,,Bo Klintman,Trent Frazier,76,105
+25453,4,98.0,UNA Hotels Reggio Emilia,Jt Thor,shot,missed,0,3pt,30.0,49.0,,,,,,,76,105
+25453,4,98.0,Virtus Costa Bologna,Bo Klintman,rebound,,0,,,,,,,def,,,76,105
+25453,4,77.0,Virtus Costa Bologna,Achille Lonati,shot,missed,0,2pt,91.0,61.0,,Derek Ogbeide,,,,,76,105
+25453,4,77.0,UNA Hotels Reggio Emilia,Jt Thor,rebound,,0,,,,,,,def,,,76,105
+25453,4,65.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,shot,missed,0,2pt,12.0,49.0,,,,,,,76,105
+25453,4,65.0,UNA Hotels Reggio Emilia,Derek Ogbeide,rebound,,0,,,,,,,off,,,76,105
+25453,4,65.0,UNA Hotels Reggio Emilia,Derek Ogbeide,shot,made,2,2pt,12.0,49.0,,,,,,,78,105
+25453,4,51.0,Virtus Costa Bologna,Achille Lonati,shot,missed,0,3pt,67.0,48.0,,,,,,,78,105
+25453,4,51.0,UNA Hotels Reggio Emilia,Lorenzo Uglietti,rebound,,0,,,,,,,def,,,78,105
+25453,4,41.0,UNA Hotels Reggio Emilia,Luca Manfredotti,shot,missed,0,3pt,8.0,3.0,,,,,,,78,105
+25453,4,41.0,Virtus Costa Bologna,Francesco Ferrari,rebound,,0,,,,,,,def,,,78,105
+25453,4,29.0,Virtus Costa Bologna,Achille Lonati,shot,made,2,2pt,85.0,53.0,,,,,,,78,107
+25453,4,12.0,UNA Hotels Reggio Emilia,Tomas Woldetensae,shot,missed,0,3pt,32.0,64.0,,,,,,,78,107
+25453,4,12.0,UNA Hotels Reggio Emilia,Derek Ogbeide,rebound,,0,,,,,,,off,,,78,107
+25453,4,6.0,UNA Hotels Reggio Emilia,Derek Ogbeide,shot,missed,0,2pt,10.0,43.0,,,,,,,78,107
+25453,4,6.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,rebound,,0,,,,,,,def,,,78,107
+25453,4,4.0,Virtus Costa Bologna,Mouhamet Rassoul Diouf,shot,missed,0,3pt,65.0,55.0,,,,,,,78,107
+25453,4,4.0,UNA Hotels Reggio Emilia,Luca Manfredotti,rebound,,0,,,,,,,def,,,78,107
 25454,1,588.0,Dolomiti Energia Trentino,Cheickh Niang,turnover,,0,,,,,,,,,,0,0
 25454,1,574.0,Acqua S.Bernardo Cantù,Osvaldas Olisevicius,shot,missed,0,2pt,8.0,54.0,,,,,,,0,0
 25454,1,574.0,Dolomiti Energia Trentino,Charles Brown,rebound,,0,,,,,,,def,,,0,0
